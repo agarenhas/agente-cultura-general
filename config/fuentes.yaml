@@ -1,0 +1,112 @@
+# Qué fuentes valen y para qué. Los agentes solo citan dominios de esta lista.
+# Al añadir o quitar uno, regenera config/dominios_permitidos.txt con
+# `python -m cultura dominios` y pégalo en el entorno cloud: si no está allí,
+# el agente no puede abrirlo.
+
+reglas:
+  - Cada afirmación necesita dos fuentes independientes, y al menos una de nivel 1 o 2.
+  - Dos páginas que copian el mismo origen cuentan como una.
+  - Una institución vale para lo que hace, mide, conserva o cree; no para juzgarse a sí misma.
+  - Las cifras se toman de quien las produce, con su año.
+  - Los superlativos («el primero», «el mayor») exigen una fuente de nivel 1 o se quitan.
+  - El nivel 3 solo sirve para deporte y hechos recientes, con dos medios distintos.
+  - El nivel 4 orienta, identifica entidades y da imágenes. Nunca cuenta como fuente.
+
+niveles:
+  1:
+    nombre: Productor del dato o institución responsable
+    dominios:
+      # España
+      - ine.es
+      - boe.es
+      - ign.es
+      - bde.es
+      - gob.es
+      - congreso.es
+      - senado.es
+      - bne.es
+      - rae.es
+      - rah.es
+      - cervantes.es
+      - csic.es
+      - museodelprado.es
+      - museoreinasofia.es
+      - museothyssen.org
+      - patrimonionacional.es
+      - coe.es
+      - rfef.es
+      # Europa y organismos internacionales
+      - europa.eu
+      - coe.int
+      - un.org
+      - unesco.org
+      - who.int
+      - worldbank.org
+      - imf.org
+      - oecd.org
+      # Ciencia
+      - nasa.gov
+      - esa.int
+      - noaa.gov
+      - usgs.gov
+      - cern.ch
+      - home.cern
+      - nobelprize.org
+      # Museos, archivos y bibliotecas
+      - metmuseum.org
+      - britishmuseum.org
+      - louvre.fr
+      - rijksmuseum.nl
+      - nationalgallery.org.uk
+      - uffizi.it
+      - si.edu
+      - loc.gov
+      - bnf.fr
+      - nationalarchives.gov.uk
+      - vatican.va
+      # Deporte
+      - olympics.com
+      - fifa.com
+      - uefa.com
+      - fiba.basketball
+  2:
+    nombre: Obra de referencia o publicación con revisión editorial
+    dominios:
+      - britannica.com
+      - plato.stanford.edu
+      - iep.utm.edu
+      - treccani.it
+      - larousse.fr
+      - enciclopedia.cat
+      - worldhistory.org
+      - cervantesvirtual.com
+      - ourworldindata.org
+      - dialnet.unirioja.es
+      - scielo.org
+      - scielo.isciii.es
+      - doi.org
+      - crossref.org
+      - openalex.org
+      - nih.gov
+      - nature.com
+      - science.org
+      - pnas.org
+      - cambridge.org
+      - oup.com
+      - springer.com
+      - jstor.org
+  3:
+    nombre: Agencia o medio con política de correcciones
+    dominios:
+      - efe.com
+      - reuters.com
+      - apnews.com
+      - bbc.com
+      - bbc.co.uk
+      - rtve.es
+  4:
+    nombre: Orientación, entidades e imágenes
+    dominios:
+      - wikipedia.org
+      - wikidata.org
+      - wikimedia.org

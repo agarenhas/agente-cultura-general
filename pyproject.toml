@@ -1,0 +1,30 @@
+[project]
+name = "cultura"
+version = "0.1.0"
+description = "Una presentación de cultura general al día y un test a la semana"
+requires-python = ">=3.12"
+dependencies = [
+  "jinja2",
+  "numpy",
+  "pillow",
+  "pydantic>=2",
+  "python-pptx",
+  "pyyaml",
+]
+
+[project.optional-dependencies]
+dev = ["mypy", "pytest", "ruff", "types-PyYAML"]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100

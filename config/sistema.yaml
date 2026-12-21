@@ -1,0 +1,58 @@
+# Parámetros del sistema. Es el archivo que se toca para cambiar el reparto.
+
+zona_horaria: Europe/Madrid
+
+temas:
+  # Reparto por ámbito (suma 1). Europa no incluye España.
+  # Global: temas sin país, como los volcanes o la penicilina.
+  ambitos:
+    espana: 0.35
+    europa: 0.30
+    america: 0.12
+    asia_oceania: 0.10
+    africa_oriente_medio: 0.07
+    global: 0.06
+  # Reparto por categoría (suma 1).
+  categorias:
+    historia: 0.18
+    geografia: 0.12
+    arte: 0.11            # arte y arquitectura
+    ciencia: 0.11         # ciencia y tecnología
+    literatura: 0.10      # literatura y pensamiento
+    politica: 0.09        # política, instituciones y economía
+    musica_cine: 0.08     # música, cine y escena
+    deporte: 0.08
+    religion: 0.07        # religión y mitología
+    sociedad: 0.06        # costumbres, gastronomía y vida cotidiana
+  alfa: 4                 # más alto = más azar día a día y reparto menos estricto
+  descanso_categoria_dias: 1   # no repetir la categoría de ayer
+  meses_de_carencia: 12   # nada de hechos con menos de un año
+  minimo_pendientes_por_ambito: 10   # por debajo, el curador repone
+
+verificacion:
+  fuentes_minimas: 2      # independientes entre sí
+  max_descartadas: 0.25   # si se cae más, se rehace la documentación
+
+presentacion:
+  min_diapositivas: 7
+  max_diapositivas: 10    # sin contar la de referencias, que va siempre
+  max_palabras: 45        # por diapositiva, sin contar referencias ni notas
+  min_proporcion_visual: 0.6
+
+preguntas:
+  por_tema: 6
+  opciones: 4
+
+test:
+  n_preguntas: 20
+  tau_dias: 7             # mediana de antigüedad: subirlo trae más preguntas viejas
+  beta: 2
+  penalizacion_repeticion: 0.5
+  tope_por_tema: 3
+  descanso_tests: 2
+
+resultados:
+  # Dirección de la aplicación web de Google (https://script.google.com/…/exec).
+  # Vacía, los tests funcionan pero no envían nada. No es secreta; los correos y
+  # los alias sí son privados y nunca van en este repositorio.
+  url_envio: ""

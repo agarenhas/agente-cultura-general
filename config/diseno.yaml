@@ -1,0 +1,35 @@
+# Identidad visual común a presentaciones, tests y web.
+
+concepto: >
+  Un museo. Cada categoría es una sala con su color, cada tema es una pieza
+  numerada y cada diapositiva lleva una cartela con la sala, el ámbito y el número.
+
+tipografia:
+  titulares: { web: Archivo Variable, pptx: Arial, peso: 800 }
+  texto: { web: Source Serif 4 Variable, pptx: Georgia, peso: 400 }
+
+colores:
+  tinta: "#14171F"
+  secundario: "#5B6472"
+  fondo: "#FFFFFF"
+  fondo_suave: "#F4F5F7"
+  # Texto blanco sobre cualquiera de estos supera 4,5:1 de contraste.
+  salas:
+    historia: "#8A2B1D"
+    geografia: "#0F6B57"
+    arte: "#A8185A"
+    ciencia: "#1B4FA8"
+    literatura: "#5A3590"
+    politica: "#3D4756"
+    musica_cine: "#B8450A"
+    deporte: "#4B7A12"
+    religion: "#7D5A00"
+    sociedad: "#0B7189"
+
+lienzo:
+  proporcion: "16:9"
+  web_px: [1600, 900]
+  pptx_pulgadas: [13.333, 7.5]
+  margen_px: 96
+  cuerpo_minimo_px: 28
+  titular_px: [56, 80]
