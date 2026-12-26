@@ -9,6 +9,7 @@ from typing import TYPE_CHECKING
 from jinja2 import Environment
 
 from cultura.config import NOMBRES_AMBITO, NOMBRES_SALA, Config
+from cultura.construir.grafo_web import construir_pagina_grafo
 from cultura.construir.tests_web import (
     construir_test,
     crear_clave,
@@ -146,6 +147,7 @@ def construir_paginas(
             tests.append(TestConstruido(test, clave))
             print(f"Construido el test {test.id}")
     construir_portada(construidos.vistas, tests, entorno, carpeta_sitio)
+    construir_pagina_grafo(construidos.vistas, construidos.temas, entorno, carpeta_sitio)
     novedades = crear_novedades(construidos.vistas, tests, base_url)
     (carpeta_sitio / "novedades.json").write_text(
         novedades.model_dump_json(indent=1) + "\n", encoding="utf-8"

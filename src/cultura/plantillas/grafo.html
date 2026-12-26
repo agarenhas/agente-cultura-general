@@ -1,0 +1,96 @@
+{% extends "base.html" %}
+{% block titulo %}Grafo de lo aprendido{% endblock %}
+{% block cabeza %}
+<link rel="stylesheet" href="{{ raiz }}estaticos/portada.css">
+<link rel="stylesheet" href="{{ raiz }}estaticos/grafo.css">
+<meta name="description" content="Personas, lugares, obras y hechos de todos los temas publicados, y cómo se relacionan.">
+{% endblock %}
+{% block clase_cuerpo %}pagina-grafo{% endblock %}
+{% block contenido %}
+<header class="cabecera">
+  <a class="marca" href="{{ raiz }}">Cultura general</a>
+  <p class="lema">Grafo de lo aprendido</p>
+  <nav class="cabecera-enlaces" aria-label="Secciones">
+    <a href="{{ raiz }}">Portada</a>
+    <a href="{{ raiz }}#archivo">Archivo</a>
+  </nav>
+</header>
+
+<main class="grafo-principal">
+  <div class="grafo-intro">
+    <h1>Todo lo aprendido, conectado</h1>
+    {% if grafo.nodos %}
+    <p>{{ grafo.nodos | length }} entidades y {{ grafo.aristas | length }} relaciones de {{ grafo.temas | length }} {{ "tema" if grafo.temas | length == 1 else "temas" }}{% if n_puentes %}; {{ n_puentes }} {{ "aparece" if n_puentes == 1 else "aparecen" }} en más de uno y {{ "une" if n_puentes == 1 else "unen" }} temas distintos (con borde oscuro){% endif %}. Pulsa una entidad para ver sus relaciones y de qué afirmación sale cada una. Arrastra para moverte; acércate con la rueda, pellizcando o con los botones.</p>
+    {% else %}
+    <p>Todavía no hay temas publicados. El grafo crecerá con cada tema nuevo.</p>
+    {% endif %}
+  </div>
+
+  {% if grafo.nodos %}
+  <div class="grafo-controles" role="search">
+    <label class="buscar-entidad">
+      <span>Buscar</span>
+      <input id="buscar" type="search" autocomplete="off" placeholder="Una persona, un lugar, una obra…" aria-controls="sugerencias">
+    </label>
+    <ul id="sugerencias" class="sugerencias" role="listbox" hidden></ul>
+    {% if salas | length > 1 %}
+    <label class="filtro-sala">
+      <span>Sala</span>
+      <select id="sala">
+        <option value="">Todas</option>
+        {% for sala in salas %}<option value="{{ sala }}">{{ sala }}</option>{% endfor %}
+      </select>
+    </label>
+    {% endif %}
+    <div class="zoom" role="group" aria-label="Acercar o alejar">
+      <button type="button" data-zoom="acercar" aria-label="Acercar">+</button>
+      <button type="button" data-zoom="alejar" aria-label="Alejar">−</button>
+      <button type="button" data-zoom="inicio">Ver todo</button>
+    </div>
+  </div>
+
+  <div class="grafo-cuerpo">
+    <svg id="lienzo-grafo" class="lienzo-grafo{% if pocas %} cerca{% endif %}" data-pocas="{{ 'si' if pocas else 'no' }}" viewBox="0 0 {{ ancho | int }} {{ alto | int }}" role="img" aria-labelledby="titulo-svg">
+      <title id="titulo-svg">Grafo de entidades y relaciones; la misma información está en la lista de debajo.</title>
+      <g class="halos">
+        {% for t in grafo.temas.values() %}
+        <g class="halo" data-tema="{{ t.id }}" style="--color: {{ t.color }}">
+          <circle cx="{{ t.x }}" cy="{{ t.y }}" r="{{ grafo.radio_halo }}"></circle>
+          <text x="{{ t.x }}" y="{{ t.y - grafo.radio_halo - 14 }}" class="nombre-tema">Pieza {{ t.pieza }} · {{ t.titulo }}</text>
+        </g>
+        {% endfor %}
+      </g>
+      <g class="aristas">
+        {% for a in grafo.aristas %}
+        {% set o = grafo.nodos[a.origen] %}{% set d = grafo.nodos[a.destino] %}
+        <line class="arista" data-o="{{ a.origen }}" data-d="{{ a.destino }}" x1="{{ o.x }}" y1="{{ o.y }}" x2="{{ d.x }}" y2="{{ d.y }}"></line>
+        {% endfor %}
+      </g>
+      <g class="nodos">
+        {% for n in nodos %}
+        {% set color = grafo.temas[n.temas[0]].color %}
+        <g class="nodo{% if n.es_puente %} puente{% endif %}{% if n.es_puente or grado[n.id] >= 3 %} con-etiqueta{% endif %}" data-id="{{ n.id }}" data-temas="{{ n.temas | join(' ') }}" transform="translate({{ n.x }} {{ n.y }})" tabindex="0" role="button" aria-label="{{ n.nombre }}">
+          <circle r="{{ radio(n, grado[n.id]) }}" style="fill: {{ color }}"></circle>
+          <text y="{{ -(radio(n, grado[n.id]) + 6) }}">{{ n.nombre }}</text>
+        </g>
+        {% endfor %}
+      </g>
+    </svg>
+    <aside id="ficha" class="ficha-entidad" aria-live="polite">
+      <p class="ficha-vacia">Elige una entidad en el grafo o búscala por su nombre.</p>
+    </aside>
+  </div>
+
+  <details class="grafo-lista">
+    <summary>Ver todas las entidades como lista</summary>
+    <ul>
+      {% for n in por_nombre %}
+      <li><button type="button" class="enlace" data-elegir="{{ n.id }}">{{ n.nombre }}</button> <span class="tipo-lista">{{ nombres_tipo[n.tipo] }}</span> — {% for tema_id in n.temas %}{% set t = grafo.temas[tema_id] %}<a href="{{ raiz }}temas/{{ t.id }}/">Pieza {{ t.pieza }}, {{ t.titulo }}</a>{% if not loop.last %}; {% endif %}{% endfor %}</li>
+      {% endfor %}
+    </ul>
+  </details>
+  <script type="application/json" id="datos-grafo">{{ datos }}</script>
+  {% endif %}
+</main>
+<script src="{{ raiz }}estaticos/grafo.js"></script>
+{% endblock %}

@@ -156,9 +156,9 @@ def temas_publicables(
 
 
 def paginas_para_capturar(carpeta_sitio: Path, carpeta_datos: Path, crear: Any) -> list[Any]:
-    """Portada (con el archivo) y la página de cada test, si existen."""
+    """Portada (con el archivo), grafo y la página de cada test, si existen."""
     encargos = []
-    for relativa, nombre in (("index.html", "portada"),):
+    for relativa, nombre in (("index.html", "portada"), ("grafo/index.html", "grafo")):
         if (carpeta_sitio / relativa).exists():
             encargos.append(crear(carpeta_sitio, relativa, nombre))
     for carpeta in sorted((carpeta_sitio / "tests").glob("*/")):

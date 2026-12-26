@@ -1,0 +1,65 @@
+/* Grafo de lo aprendido. */
+.grafo-principal { max-width: 1400px; margin: 0 auto; padding: 24px 20px 48px; }
+.grafo-intro h1 { font: 800 2.2rem/1.1 var(--titulares); margin: 0 0 8px; }
+.grafo-intro p { max-width: 70ch; color: var(--secundario); margin: 0 0 20px; }
+
+.grafo-controles { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: end; margin-bottom: 12px; position: relative; }
+.grafo-controles label { display: grid; gap: 4px; font: 600 0.85rem var(--titulares); }
+.grafo-controles input, .grafo-controles select { min-height: 40px; padding: 4px 10px; border: 1px solid var(--linea); font: 1rem var(--texto); background: var(--fondo); color: var(--tinta); }
+.buscar-entidad input { width: min(360px, 80vw); }
+.sugerencias { position: absolute; top: 100%; left: 0; z-index: 10; margin: 4px 0 0; padding: 6px 0; list-style: none; background: var(--fondo); border: 1px solid var(--tinta); min-width: min(360px, 80vw); }
+.sugerencias li { padding: 0; }
+.sugerencias button, .sugerencias .sin-resultados { display: block; width: 100%; text-align: left; padding: 8px 12px; }
+.sugerencias button:hover, .sugerencias button:focus { background: var(--fondo-suave); }
+.zoom { display: flex; gap: 6px; }
+.zoom button { min-width: 40px; min-height: 40px; border: 1px solid var(--linea); background: var(--fondo); font: 600 1rem var(--titulares); cursor: pointer; color: var(--tinta); }
+.zoom button:hover { border-color: var(--tinta); }
+
+.grafo-cuerpo { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 20px; align-items: start; }
+.lienzo-grafo { width: 100%; height: auto; aspect-ratio: 16 / 10; border: 1px solid var(--linea); background: var(--fondo); touch-action: none; cursor: grab; user-select: none; }
+.lienzo-grafo:active { cursor: grabbing; }
+
+.halo circle { fill: var(--color); opacity: 0.08; }
+.nombre-tema { font: 800 30px var(--titulares); fill: var(--color); opacity: 0.8; text-anchor: middle; pointer-events: none; }
+.arista { stroke: #9AA1AC; stroke-width: 2; opacity: 0.7; }
+.nodo { cursor: pointer; }
+.nodo circle { stroke: #FFFFFF; stroke-width: 2; }
+.nodo.puente circle { stroke: var(--tinta); stroke-width: 3; }
+.nodo text { font: 600 19px var(--titulares); fill: var(--tinta); text-anchor: middle; paint-order: stroke; stroke: #FFFFFF; stroke-width: 4px; stroke-linejoin: round; pointer-events: none; display: none; }
+.nodo.con-etiqueta text, .cerca .nodo text, .nodo:hover text, .nodo:focus text, .nodo.activo text, .nodo.vecino text { display: inline; }
+.nodo:focus { outline: none; }
+.nodo:focus circle, .nodo.activo circle { stroke: var(--tinta); stroke-width: 4; }
+
+.con-seleccion .nodo:not(.activo):not(.vecino) { opacity: 0.18; }
+.con-seleccion .arista:not(.activa) { opacity: 0.08; }
+.arista.activa { stroke: var(--tinta); stroke-width: 3.5; opacity: 1; }
+.fuera { display: none; }
+
+.ficha-entidad { border: 1px solid var(--linea); padding: 16px 18px; max-height: 72vh; overflow-y: auto; background: var(--fondo); }
+.ficha-vacia { color: var(--secundario); margin: 0; }
+.ficha-tipo { font: 700 0.75rem var(--titulares); text-transform: uppercase; letter-spacing: 0.06em; color: var(--secundario); margin: 0 0 4px; }
+.ficha-entidad h2 { font: 800 1.5rem/1.15 var(--titulares); margin: 0 0 8px; }
+.ficha-entidad h3 { font: 700 1rem var(--titulares); margin: 18px 0 8px; }
+.ficha-temas, .ficha-wikidata { font-size: 0.95rem; }
+.ficha-wikidata { display: inline-block; margin-top: 2px; color: var(--secundario); }
+.ficha-relaciones { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.ficha-relaciones li { border-top: 1px solid var(--linea); padding-top: 10px; }
+.ficha-relaciones p { margin: 0; }
+.relacion { font: 600 0.95rem var(--titulares); }
+.frase { margin-top: 4px !important; font-size: 0.95rem; line-height: 1.45; }
+.de-donde { margin-top: 4px !important; font-size: 0.85rem; color: var(--secundario); }
+.enlace { background: none; border: 0; padding: 0; font: inherit; color: inherit; text-decoration: underline; cursor: pointer; }
+
+.grafo-lista { margin-top: 28px; }
+.grafo-lista summary { font: 700 1rem var(--titulares); cursor: pointer; }
+.grafo-lista ul { columns: 2; column-gap: 40px; padding-left: 1.2em; }
+.grafo-lista li { break-inside: avoid; margin-bottom: 6px; }
+.tipo-lista { color: var(--secundario); font-size: 0.85rem; }
+
+@media (max-width: 900px) {
+  .grafo-cuerpo { grid-template-columns: 1fr; }
+  .lienzo-grafo { aspect-ratio: 1 / 1; }
+  .ficha-entidad { max-height: none; }
+  .grafo-lista ul { columns: 1; }
+  .grafo-intro h1 { font-size: 1.7rem; }
+}
