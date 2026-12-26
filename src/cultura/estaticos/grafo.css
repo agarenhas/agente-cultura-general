@@ -63,3 +63,4 @@
   .grafo-lista ul { columns: 1; }
   .grafo-intro h1 { font-size: 1.7rem; }
 }
+.grafo-descarga { margin-top: 16px; font-size: 0.9rem; color: var(--secundario); }

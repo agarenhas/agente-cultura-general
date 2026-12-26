@@ -23,6 +23,7 @@ La especificación está en `docs/ESPECIFICACION.md`. Léela entera antes de toc
 | `config/fuentes.yaml` | Fuentes admitidas, por niveles |
 | `config/diseno.yaml` | Colores, tipografías y lienzo |
 | `datos/catalogo.csv` | Temas que se pueden sortear |
+| `datos/ontologia.json` | Clases y relaciones que pueden usar los grafos; crece con reglas (V18) |
 | `datos/temas/<id>/` | Todo lo de un tema, un JSON por paso |
 | `datos/tests.jsonl` | Tests publicados y sus preguntas |
 | `src/cultura/` | Código; `seleccion.py` ya está probado y no se cambia sin motivo |
@@ -55,6 +56,7 @@ python -m cultura test --fecha AAAA-MM-DD
 python -m cultura estado                     # reparto real, pendientes y tamaño
 python -m cultura auditar --n 30
 python -m cultura bd                         # crea cultura.db a partir de los JSON
+python -m cultura ontologia                  # clases y relaciones del grafo y su uso
 python -m cultura dominios                   # regenera dominios_permitidos.txt
 pytest -q && ruff check . && mypy --strict src
 node --test google/codigo.test.mjs

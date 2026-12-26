@@ -1,0 +1,393 @@
+{
+  "clases": [
+    {
+      "id": "persona",
+      "etiqueta": "Persona",
+      "padre": null,
+      "wikidata": "Q5",
+      "descripcion": "Un ser humano concreto.",
+      "alta": "base"
+    },
+    {
+      "id": "lugar",
+      "etiqueta": "Lugar",
+      "padre": null,
+      "wikidata": "Q17334923",
+      "descripcion": "Un sitio con ubicación: país, ciudad, edificio, río…",
+      "alta": "base"
+    },
+    {
+      "id": "obra",
+      "etiqueta": "Obra",
+      "padre": null,
+      "wikidata": "Q386724",
+      "descripcion": "Algo creado por personas: libro, cuadro, tratado, ley, edificio como obra…",
+      "alta": "base"
+    },
+    {
+      "id": "hecho",
+      "etiqueta": "Hecho",
+      "padre": null,
+      "wikidata": "Q1190554",
+      "descripcion": "Algo que ocurrió en un momento: batalla, congreso, descubrimiento…",
+      "alta": "base"
+    },
+    {
+      "id": "organizacion",
+      "etiqueta": "Organización",
+      "padre": null,
+      "wikidata": "Q43229",
+      "descripcion": "Un grupo con estructura: Estado como institución, empresa, organismo…",
+      "alta": "base"
+    },
+    {
+      "id": "concepto",
+      "etiqueta": "Concepto",
+      "padre": null,
+      "wikidata": "Q151885",
+      "descripcion": "Una idea, una sustancia o una clasificación: elemento químico, teoría…",
+      "alta": "base"
+    },
+    {
+      "id": "pais",
+      "etiqueta": "País",
+      "padre": "lugar",
+      "wikidata": "Q6256",
+      "descripcion": "Territorio con Estado propio.",
+      "alta": "base"
+    },
+    {
+      "id": "ciudad",
+      "etiqueta": "Ciudad",
+      "padre": "lugar",
+      "wikidata": "Q515",
+      "descripcion": "Población grande.",
+      "alta": "base"
+    },
+    {
+      "id": "edificio",
+      "etiqueta": "Edificio",
+      "padre": "lugar",
+      "wikidata": "Q41176",
+      "descripcion": "Construcción con techo y paredes.",
+      "alta": "base"
+    },
+    {
+      "id": "masa_de_agua",
+      "etiqueta": "Masa de agua",
+      "padre": "lugar",
+      "wikidata": "Q15324",
+      "descripcion": "Mar, lago, río u otra extensión de agua.",
+      "alta": "base"
+    },
+    {
+      "id": "organizacion_internacional",
+      "etiqueta": "Organización internacional",
+      "padre": "organizacion",
+      "wikidata": "Q484652",
+      "descripcion": "Organización formada por Estados.",
+      "alta": "base"
+    },
+    {
+      "id": "batalla",
+      "etiqueta": "Batalla",
+      "padre": "hecho",
+      "wikidata": "Q178561",
+      "descripcion": "Combate entre fuerzas armadas.",
+      "alta": "base"
+    },
+    {
+      "id": "tratado",
+      "etiqueta": "Tratado",
+      "padre": "obra",
+      "wikidata": "Q131569",
+      "descripcion": "Acuerdo escrito entre Estados u organizaciones.",
+      "alta": "base"
+    },
+    {
+      "id": "elemento_quimico",
+      "etiqueta": "Elemento químico",
+      "padre": "concepto",
+      "wikidata": "Q11344",
+      "descripcion": "Sustancia formada por átomos con el mismo número de protones.",
+      "alta": "base"
+    }
+  ],
+  "relaciones": [
+    {
+      "id": "relacionado_con",
+      "etiqueta": "está relacionado con",
+      "dominio": [
+        "persona",
+        "lugar",
+        "obra",
+        "hecho",
+        "organizacion",
+        "concepto"
+      ],
+      "rango": [
+        "persona",
+        "lugar",
+        "obra",
+        "hecho",
+        "organizacion",
+        "concepto"
+      ],
+      "wikidata": null,
+      "descripcion": "Vínculo que afirma el texto y que no recoge ninguna otra relación. Último recurso.",
+      "alta": "base"
+    },
+    {
+      "id": "situado_en",
+      "etiqueta": "está en",
+      "dominio": [
+        "lugar",
+        "organizacion",
+        "obra",
+        "hecho"
+      ],
+      "rango": [
+        "lugar"
+      ],
+      "wikidata": "P276",
+      "descripcion": "Dónde está algo o dónde ocurrió.",
+      "alta": "base"
+    },
+    {
+      "id": "a_orillas_de",
+      "etiqueta": "está a orillas de",
+      "dominio": [
+        "lugar"
+      ],
+      "rango": [
+        "masa_de_agua"
+      ],
+      "wikidata": "P206",
+      "descripcion": "Lugar junto a un mar, lago o río.",
+      "alta": "base"
+    },
+    {
+      "id": "forma_parte_de",
+      "etiqueta": "forma parte de",
+      "dominio": [
+        "persona",
+        "lugar",
+        "obra",
+        "hecho",
+        "organizacion",
+        "concepto"
+      ],
+      "rango": [
+        "persona",
+        "lugar",
+        "obra",
+        "hecho",
+        "organizacion",
+        "concepto"
+      ],
+      "wikidata": "P361",
+      "descripcion": "Algo es una parte de otra cosa mayor.",
+      "alta": "base"
+    },
+    {
+      "id": "sede_en",
+      "etiqueta": "tiene su sede en",
+      "dominio": [
+        "organizacion"
+      ],
+      "rango": [
+        "lugar"
+      ],
+      "wikidata": "P159",
+      "descripcion": "Dónde tiene su sede una organización.",
+      "alta": "base"
+    },
+    {
+      "id": "miembro_de",
+      "etiqueta": "es miembro de",
+      "dominio": [
+        "persona",
+        "organizacion",
+        "lugar"
+      ],
+      "rango": [
+        "organizacion"
+      ],
+      "wikidata": "P463",
+      "descripcion": "Pertenencia a una organización; un país cuenta como lugar.",
+      "alta": "base"
+    },
+    {
+      "id": "nacio_en",
+      "etiqueta": "nació en",
+      "dominio": [
+        "persona"
+      ],
+      "rango": [
+        "lugar"
+      ],
+      "wikidata": "P19",
+      "descripcion": "Lugar de nacimiento.",
+      "alta": "base"
+    },
+    {
+      "id": "murio_en",
+      "etiqueta": "murió en",
+      "dominio": [
+        "persona"
+      ],
+      "rango": [
+        "lugar"
+      ],
+      "wikidata": "P20",
+      "descripcion": "Lugar de muerte.",
+      "alta": "base"
+    },
+    {
+      "id": "residio_en",
+      "etiqueta": "vivió en",
+      "dominio": [
+        "persona"
+      ],
+      "rango": [
+        "lugar"
+      ],
+      "wikidata": "P551",
+      "descripcion": "Lugar donde vivió.",
+      "alta": "base"
+    },
+    {
+      "id": "trabajo_en",
+      "etiqueta": "trabajó en",
+      "dominio": [
+        "persona"
+      ],
+      "rango": [
+        "lugar"
+      ],
+      "wikidata": "P937",
+      "descripcion": "Lugar donde trabajó o hizo una obra.",
+      "alta": "base"
+    },
+    {
+      "id": "creado_por",
+      "etiqueta": "fue creado por",
+      "dominio": [
+        "obra",
+        "concepto",
+        "organizacion"
+      ],
+      "rango": [
+        "persona",
+        "organizacion"
+      ],
+      "wikidata": "P170",
+      "descripcion": "Quién creó una obra o una idea.",
+      "alta": "base"
+    },
+    {
+      "id": "escrito_por",
+      "etiqueta": "fue escrito por",
+      "dominio": [
+        "obra"
+      ],
+      "rango": [
+        "persona"
+      ],
+      "wikidata": "P50",
+      "descripcion": "Autor de un texto.",
+      "alta": "base"
+    },
+    {
+      "id": "descubierto_por",
+      "etiqueta": "fue descubierto por",
+      "dominio": [
+        "concepto",
+        "lugar",
+        "obra"
+      ],
+      "rango": [
+        "persona",
+        "organizacion"
+      ],
+      "wikidata": "P61",
+      "descripcion": "Quién lo descubrió o lo inventó.",
+      "alta": "base"
+    },
+    {
+      "id": "fundado_por",
+      "etiqueta": "fue fundado por",
+      "dominio": [
+        "organizacion",
+        "lugar"
+      ],
+      "rango": [
+        "persona",
+        "organizacion"
+      ],
+      "wikidata": "P112",
+      "descripcion": "Quién fundó una organización o una ciudad.",
+      "alta": "base"
+    },
+    {
+      "id": "creado_en",
+      "etiqueta": "se creó o se firmó en",
+      "dominio": [
+        "obra",
+        "concepto"
+      ],
+      "rango": [
+        "lugar"
+      ],
+      "wikidata": "P1071",
+      "descripcion": "Dónde se hizo o se firmó una obra.",
+      "alta": "base"
+    },
+    {
+      "id": "fundado_en",
+      "etiqueta": "se fundó en",
+      "dominio": [
+        "organizacion"
+      ],
+      "rango": [
+        "lugar"
+      ],
+      "wikidata": "P740",
+      "descripcion": "Dónde se formó una organización.",
+      "alta": "base"
+    },
+    {
+      "id": "participo_en",
+      "etiqueta": "participó en",
+      "dominio": [
+        "persona",
+        "organizacion",
+        "lugar"
+      ],
+      "rango": [
+        "hecho"
+      ],
+      "wikidata": "P1344",
+      "descripcion": "Tomó parte en un hecho.",
+      "alta": "base"
+    },
+    {
+      "id": "acontecimiento_clave",
+      "etiqueta": "tuvo como hecho clave",
+      "dominio": [
+        "persona",
+        "lugar",
+        "obra",
+        "hecho",
+        "organizacion",
+        "concepto"
+      ],
+      "rango": [
+        "hecho"
+      ],
+      "wikidata": "P793",
+      "descripcion": "Un hecho importante en la historia de algo.",
+      "alta": "base"
+    }
+  ]
+}

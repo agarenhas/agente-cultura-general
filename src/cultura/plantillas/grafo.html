@@ -85,10 +85,11 @@
     <summary>Ver todas las entidades como lista</summary>
     <ul>
       {% for n in por_nombre %}
-      <li><button type="button" class="enlace" data-elegir="{{ n.id }}">{{ n.nombre }}</button> <span class="tipo-lista">{{ nombres_tipo[n.tipo] }}</span> — {% for tema_id in n.temas %}{% set t = grafo.temas[tema_id] %}<a href="{{ raiz }}temas/{{ t.id }}/">Pieza {{ t.pieza }}, {{ t.titulo }}</a>{% if not loop.last %}; {% endif %}{% endfor %}</li>
+      <li><button type="button" class="enlace" data-elegir="{{ n.id }}">{{ n.nombre }}</button> <span class="tipo-lista">{{ nombre_clase(n) }}</span> — {% for tema_id in n.temas %}{% set t = grafo.temas[tema_id] %}<a href="{{ raiz }}temas/{{ t.id }}/">Pieza {{ t.pieza }}, {{ t.titulo }}</a>{% if not loop.last %}; {% endif %}{% endfor %}</li>
       {% endfor %}
     </ul>
   </details>
+  <p class="grafo-descarga">Los datos, con la ontología y de qué afirmación y fuente sale cada relación: <a href="{{ raiz }}datos/grafo.ttl" download>Turtle</a> · <a href="{{ raiz }}datos/grafo.jsonld" download>JSON-LD</a> · <a href="{{ raiz }}datos/ontologia.ttl" download>solo la ontología</a>.</p>
   <script type="application/json" id="datos-grafo">{{ datos }}</script>
   {% endif %}
 </main>

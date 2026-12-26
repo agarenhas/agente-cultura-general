@@ -13,7 +13,15 @@ from pathlib import Path
 import numpy as np
 
 from cultura.config import Config
-from cultura.datos import TemaCargado, leer_auditorias, leer_catalogo, leer_tests, normalizar
+from cultura.datos import (
+    TemaCargado,
+    leer_auditorias,
+    leer_catalogo,
+    leer_tests,
+    normalizar,
+    ontologia_o_vacia,
+)
+from cultura.modelos import Grafo, Ontologia, clave_global
 from cultura.seleccion import calcular_semilla
 
 LIMITE_AVISO_SITIO = 800 * 1024 * 1024
@@ -191,7 +199,16 @@ CREATE TABLE preguntas (id TEXT PRIMARY KEY, tema_id TEXT, enunciado TEXT, corre
   dificultad TEXT, diapositiva INTEGER, caduca INTEGER, retirada INTEGER);
 CREATE TABLE apariciones (test_id TEXT, fecha TEXT, pregunta_id TEXT, posicion INTEGER);
 CREATE TABLE relaciones (tema_id TEXT, origen TEXT, origen_qid TEXT, tipo TEXT, destino TEXT,
-  destino_qid TEXT, afirmacion_id TEXT);
+  destino_qid TEXT, afirmacion_id TEXT, origen_id TEXT, destino_id TEXT);
+CREATE TABLE entidades (id TEXT, tema_id TEXT, clave TEXT, qid TEXT, nombre TEXT, tipo TEXT,
+  clase TEXT, PRIMARY KEY (tema_id, clave));
+CREATE TABLE clases (id TEXT PRIMARY KEY, etiqueta TEXT, padre TEXT, wikidata TEXT,
+  descripcion TEXT, alta TEXT);
+CREATE TABLE tipos_relacion (id TEXT PRIMARY KEY, etiqueta TEXT, wikidata TEXT, dominio TEXT,
+  rango TEXT, descripcion TEXT, alta TEXT);
+CREATE INDEX entidades_por_id ON entidades (id);
+CREATE INDEX relaciones_por_origen ON relaciones (origen_id);
+CREATE INDEX relaciones_por_destino ON relaciones (destino_id);
 """
 
 
@@ -266,13 +283,26 @@ def crear_bd(ruta: Path, carpeta_datos: Path, temas: Sequence[TemaCargado]) -> N
                 )
             if cargado.grafo:
                 entidades = {e.clave: e for e in cargado.grafo.entidades}
+                for entidad in cargado.grafo.entidades:
+                    conexion.execute(
+                        "INSERT INTO entidades VALUES (?,?,?,?,?,?,?)",
+                        (
+                            clave_global(tema.id, entidad),
+                            tema.id,
+                            entidad.clave,
+                            entidad.qid,
+                            entidad.nombre,
+                            entidad.tipo,
+                            entidad.clase_efectiva,
+                        ),
+                    )
                 for relacion in cargado.grafo.relaciones:
                     origen, destino = (
                         entidades.get(relacion.origen),
                         entidades.get(relacion.destino),
                     )
                     conexion.execute(
-                        "INSERT INTO relaciones VALUES (?,?,?,?,?,?,?)",
+                        "INSERT INTO relaciones VALUES (?,?,?,?,?,?,?,?,?)",
                         (
                             tema.id,
                             origen.nombre if origen else relacion.origen,
@@ -281,8 +311,24 @@ def crear_bd(ruta: Path, carpeta_datos: Path, temas: Sequence[TemaCargado]) -> N
                             destino.nombre if destino else relacion.destino,
                             destino.qid if destino else None,
                             relacion.afirmacion,
+                            clave_global(tema.id, origen) if origen else None,
+                            clave_global(tema.id, destino) if destino else None,
                         ),
                     )
+        ontologia = ontologia_o_vacia(carpeta_datos)
+        for clase in ontologia.clases:
+            conexion.execute(
+                "INSERT INTO clases VALUES (?,?,?,?,?,?)",
+                (clase.id, clase.etiqueta, clase.padre, clase.wikidata, clase.descripcion, clase.alta),
+            )
+        for tipo in ontologia.relaciones:
+            conexion.execute(
+                "INSERT INTO tipos_relacion VALUES (?,?,?,?,?,?,?)",
+                (
+                    tipo.id, tipo.etiqueta, tipo.wikidata, ",".join(tipo.dominio),
+                    ",".join(tipo.rango), tipo.descripcion, tipo.alta,
+                ),
+            )
         for test in leer_tests(carpeta_datos):
             for posicion, pregunta_id in enumerate(test.preguntas, start=1):
                 conexion.execute(
@@ -292,3 +338,28 @@ def crear_bd(ruta: Path, carpeta_datos: Path, temas: Sequence[TemaCargado]) -> N
         conexion.commit()
     finally:
         conexion.close()
+
+
+def texto_ontologia(ontologia: Ontologia, grafos: Sequence[Grafo]) -> str:
+    """Clases en árbol y relaciones con dominio, rango, Wikidata y número de usos."""
+    usos_clase = Counter(e.clase_efectiva for g in grafos for e in g.entidades)
+    usos_relacion = Counter(r.tipo for g in grafos for r in g.relaciones)
+    lineas = ["Clases (usos):"]
+
+    def rama(padre: str | None, nivel: int) -> None:
+        for clase in sorted((c for c in ontologia.clases if c.padre == padre), key=lambda c: c.id):
+            lineas.append(
+                f"{'  ' * nivel}- {clase.id} «{clase.etiqueta}» {clase.wikidata} "
+                f"({usos_clase[clase.id]})"
+            )
+            rama(clase.id, nivel + 1)
+
+    rama(None, 1)
+    lineas += ["", "Relaciones (usos): origen → destino"]
+    for relacion in sorted(ontologia.relaciones, key=lambda r: r.id):
+        lineas.append(
+            f"  - {relacion.id} «{relacion.etiqueta}» {relacion.wikidata or 'sin Wikidata'} "
+            f"({usos_relacion[relacion.id]}): {' | '.join(relacion.dominio)} → "
+            f"{' | '.join(relacion.rango)}"
+        )
+    return "\n".join(lineas)

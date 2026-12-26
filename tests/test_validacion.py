@@ -19,6 +19,7 @@ from cultura.modelos import (
     Fuente,
     Grafo,
     Novedades,
+    Ontologia,
     Pregunta,
     Preguntas,
     Presentacion,
@@ -417,15 +418,18 @@ def test_v15_dominios_permitidos() -> None:
 
 def test_v16_grafo() -> None:
     verificacion = Verificacion.model_validate(fabrica.verificacion())
+    ontologia = Ontologia.model_validate_json(fabrica.ONTOLOGIA_BASE.read_bytes())
     datos = fabrica.grafo()
-    assert v16_grafo(Grafo.model_validate(datos), verificacion, []) == []
+    assert v16_grafo(Grafo.model_validate(datos), verificacion, [], ontologia) == []
     datos["relaciones"].append(
         {"origen": "E01", "tipo": "x", "destino": "E09", "afirmacion": "A55"}
     )
     datos["conexiones"] = [{"tema_id": "2026-12-01-otro", "por": "E01", "frase": "Algo"}]
-    fallos = v16_grafo(Grafo.model_validate(datos), verificacion, [])
-    assert len(fallos) == 3
-    assert len(v16_grafo(Grafo.model_validate(datos), verificacion, ["2026-12-01-otro"])) == 2
+    fallos = v16_grafo(Grafo.model_validate(datos), verificacion, [], ontologia)
+    # entidad que no existe, afirmación no publicada, relación fuera de la ontología y conexión
+    assert len(fallos) == 4
+    otro = ["2026-12-01-otro"]
+    assert len(v16_grafo(Grafo.model_validate(datos), verificacion, otro, ontologia)) == 3
 
 
 # V17 ------------------------------------------------------------------------

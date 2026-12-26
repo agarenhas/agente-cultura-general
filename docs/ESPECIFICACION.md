@@ -100,11 +100,34 @@ Define los modelos pydantic en `src/cultura/modelos.py` a partir de estos ejempl
 {
   "tema_id": "…",
   "entidades": [{"clave": "E01", "qid": "Q…", "nombre": "…",
-                 "tipo": "persona | lugar | obra | hecho | organizacion | concepto"}],
-  "relaciones": [{"origen": "E01", "tipo": "…", "destino": "E02", "afirmacion": "A07"}],
+                 "tipo": "persona | lugar | obra | hecho | organizacion | concepto",
+                 "clase": "ciudad (opcional, de la ontología)"}],
+  "relaciones": [{"origen": "E01", "tipo": "sede_en", "destino": "E02", "afirmacion": "A07"}],
   "conexiones": [{"tema_id": "…", "por": "E01", "frase": "…"}]
 }
 ```
+
+**ontologia.json** (en `datos/`, una para todos los temas)
+
+El vocabulario del grafo. Cada clase cuelga de otra hasta uno de los seis tipos de entidad y tiene su elemento de Wikidata. Cada relación tiene etiqueta, las clases admitidas como origen (`dominio`) y como destino (`rango`) y su propiedad de Wikidata, en el mismo sentido. La única sin propiedad es `relacionado_con`, el último recurso.
+
+```json
+{
+  "clases": [{"id": "ciudad", "etiqueta": "Ciudad", "padre": "lugar", "wikidata": "Q515",
+              "descripcion": "…", "alta": "base"}],
+  "relaciones": [{"id": "sede_en", "etiqueta": "tiene su sede en", "dominio": ["organizacion"],
+                  "rango": ["lugar"], "wikidata": "P159", "descripcion": "…", "alta": "base"}]
+}
+```
+
+Crece sola: el bibliotecario añade una clase o una relación cuando el tema del día la necesita, siempre que cumpla las reglas de V18:
+
+- tiene par en Wikidata;
+- no repite el par, la etiqueta ni el id con otro género;
+- cuelga de clases que ya existen;
+- `alta` es el tema que la usa.
+
+Nada se cambia ni se borra, porque otros temas lo usan. El riesgo de crecer sin revisión es la deriva: relaciones casi sinónimas con pares de Wikidata distintos. `python -m cultura ontologia` las lista con su uso, y conviene repasarla de vez en cuando.
 
 **presentacion.json**
 
@@ -261,6 +284,11 @@ La portada enseña el tema del día en grande, el último test y el archivo, que
 
 La página `/grafo/` junta los grafos de todos los temas: una entidad con `qid` es la misma en todos los que la nombran y hace de puente entre ellos. La disposición la calcula el código con una semilla fija, en dos niveles (primero los temas, después las entidades de cada uno) para que siga siendo rápida con miles de entidades. Se mueve, se acerca, se filtra por sala y se busca sin tildes; al elegir una entidad se ven sus relaciones, la afirmación de la que sale cada una y el enlace a su diapositiva. Debajo está la misma información como lista, para el lector de pantalla.
 
+El grafo también se publica como datos, en `/datos/`:
+
+- `ontologia.ttl`: las clases (`owl:Class`) y las relaciones (`owl:ObjectProperty`, con `schema:domainIncludes` y `schema:rangeIncludes`), unidas a Wikidata con `skos:closeMatch`.
+- `grafo.ttl` y `grafo.jsonld`: además, los temas, las afirmaciones publicadas (texto, diapositiva y fuentes) y las entidades. Una entidad con `qid` usa como IRI la de Wikidata, así que la misma entidad de dos temas es un solo nodo y se puede cruzar con Wikidata. Cada relación aparece como tripleta directa y como `rdf:Statement` con `prov:wasDerivedFrom` hacia la afirmación de la que sale.
+
 GitHub Actions publica en cada push a `main` y a mano:
 
 1. Instala, ejecuta `pytest`, `node --test google/codigo.test.mjs` y `python -m cultura validar`.
@@ -275,7 +303,7 @@ GitHub Pages admite sitios de hasta 1 GB. Con los límites de imágenes, un tema
 
 Hasta unos 50 temas no hace falta: la skill `preguntar` busca directamente en los archivos. A partir de ahí se construye una aplicación para que cualquiera pueda preguntar sin Claude.
 
-**Índice.** Cada afirmación verificada es un fragmento, con su tema, su diapositiva, sus entidades y sus fuentes. Así la respuesta cita la fuente original y no una paráfrasis. Con unas 9.000 afirmaciones al año basta similitud coseno exacta en NumPy; no hace falta base de datos vectorial.
+**Índice.** Cada afirmación verificada es un fragmento, con su tema, su diapositiva, sus entidades y sus fuentes. La unión con el grafo está en `cultura.db`: `entidades` (con `id` global, el qid si lo hay), `relaciones` (con `origen_id`, `destino_id` y `afirmacion_id`), `clases` y `tipos_relacion`. Lo mismo está en `grafo.ttl` para quien prefiera SPARQL. Para la variante 4 se detectan las entidades de la pregunta por su nombre o su qid, se toman sus relaciones a un salto y se añaden las afirmaciones que las respaldan. La ontología permite además filtrar por clase («qué organizaciones…») o por relación. Así la respuesta cita la fuente original y no una paráfrasis. Con unas 9.000 afirmaciones al año basta similitud coseno exacta en NumPy; no hace falta base de datos vectorial.
 
 **Recuperación.** Cuatro variantes que se comparan:
 
@@ -318,6 +346,7 @@ Cada una es una función con su prueba. Los límites salen de `config/sistema.ya
 | V15 | `dominios_permitidos.txt` coincide con `fuentes.yaml` |
 | V16 | Las entidades y relaciones del grafo apuntan a claves que existen |
 | V17 | `novedades.json` y cada `clave.json` siguen el formato de la sección 15 y coinciden con lo publicado |
+| V18 | La ontología cumple sus reglas de crecimiento, y cada relación y clase de los grafos existe en ella con su origen y su destino admitidos (esto último, dentro de V16) |
 
 ## 14. Particularidades del entorno cloud
 

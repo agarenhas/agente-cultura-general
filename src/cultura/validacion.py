@@ -27,10 +27,13 @@ from cultura.datos import (
     describir_error_validacion,
     leer_catalogo,
     leer_correcciones,
+    leer_ontologia,
     leer_tests,
     normalizar,
+    quitar_tildes,
 )
 from cultura.modelos import (
+    TIPOS_ENTIDAD,
     TIPOS_VISUALES,
     Afirmacion,
     Clave,
@@ -41,6 +44,7 @@ from cultura.modelos import (
     Grafo,
     Novedades,
     NovedadTema,
+    Ontologia,
     Posturas,
     Pregunta,
     Preguntas,
@@ -57,6 +61,7 @@ MAX_BYTES_IMAGENES_TEMA = int(1.2 * 1024 * 1024)
 PATRON_LICENCIA = re.compile(
     r"^(Dominio público|CC0( 1\.0)?|CC BY( [1-4]\.0)?|CC BY-SA( [1-4]\.0)?)$"
 )
+RELACION_GENERICA = "relacionado_con"
 TIPOS_FIJOS = ("portada", "contexto", "idea_clave", "resumen")
 ORDEN_INICIAL = ["portada", "contexto", "idea_clave"]
 DIFERENCIA_MAXIMA_POSTURAS = 0.25
@@ -464,13 +469,24 @@ def v15_dominios_permitidos(texto: str, fuentes: Fuentes) -> list[str]:
 
 
 def v16_grafo(
-    grafo: Grafo, verificacion: Verificacion, temas_anteriores: Sequence[str]
+    grafo: Grafo,
+    verificacion: Verificacion,
+    temas_anteriores: Sequence[str],
+    ontologia: Ontologia,
 ) -> list[str]:
-    """Entidades, relaciones y conexiones apuntan a claves que existen."""
+    """Entidades, relaciones y conexiones apuntan a claves que existen y siguen la ontología."""
     fallos = []
     claves = [e.clave for e in grafo.entidades]
     if len(claves) != len(set(claves)):
         fallos.append("hay claves de entidad repetidas")
+    entidades = {e.clave: e for e in grafo.entidades}
+    for entidad in grafo.entidades:
+        if entidad.clase is None:
+            continue
+        if ontologia.clase(entidad.clase) is None:
+            fallos.append(f"{entidad.clave}: la clase {entidad.clase} no está en la ontología")
+        elif entidad.tipo not in ontologia.ascendientes(entidad.clase):
+            fallos.append(f"{entidad.clave}: la clase {entidad.clase} no es un tipo de {entidad.tipo}")
     validas = verificacion.validas()
     for relacion in grafo.relaciones:
         for extremo in (relacion.origen, relacion.destino):
@@ -480,11 +496,92 @@ def v16_grafo(
             fallos.append(
                 f"relación {relacion.tipo}: {relacion.afirmacion} no está confirmada ni corregida"
             )
+        definida = ontologia.relacion(relacion.tipo)
+        if definida is None:
+            fallos.append(f"relación {relacion.tipo}: no está en la ontología")
+            continue
+        for extremo, admitidas, papel in (
+            (relacion.origen, definida.dominio, "origen"),
+            (relacion.destino, definida.rango, "destino"),
+        ):
+            extremo_entidad = entidades.get(extremo)
+            if extremo_entidad and not set(ontologia.ascendientes(extremo_entidad.clase_efectiva)) & set(admitidas):
+                fallos.append(
+                    f"relación {relacion.tipo} {relacion.origen}→{relacion.destino}: el {papel} es "
+                    f"{extremo_entidad.clase_efectiva} y debe ser {' o '.join(admitidas)}"
+                )
     for conexion in grafo.conexiones:
         if conexion.tema_id not in temas_anteriores:
             fallos.append(f"conexión con {conexion.tema_id}: no es un tema anterior")
         if conexion.por not in claves:
             fallos.append(f"conexión con {conexion.tema_id}: la entidad {conexion.por} no existe")
+    return fallos
+
+
+def _raiz_de_id(identificador: str) -> str:
+    """Quita el género final de cada palabra: situado_en y situada_en dan lo mismo."""
+    return re.sub(r"[ao]s?(?=_|$)", "", identificador)
+
+
+def v18_ontologia(ontologia: Ontologia, temas: Sequence[TemaCargado]) -> list[str]:
+    """La ontología crece sola, pero solo con lo que cumple estas reglas."""
+    fallos: list[str] = []
+    grafos = {t.id: t.grafo for t in temas if t.grafo is not None}
+    clases = {c.id: c for c in ontologia.clases}
+
+    for nombre, elementos in (("clase", ontologia.clases), ("relación", ontologia.relaciones)):
+        ids = [e.id for e in elementos]
+        if repetidos := sorted({i for i in ids if ids.count(i) > 1}):
+            fallos.append(f"{nombre} repetida: {', '.join(repetidos)}")
+        raices: dict[str, str] = {}
+        for elemento in elementos:
+            raiz = _raiz_de_id(elemento.id)
+            if raiz in raices and raices[raiz] != elemento.id:
+                fallos.append(f"{elemento.id} y {raices[raiz]} son casi la misma {nombre}")
+            raices.setdefault(raiz, elemento.id)
+        etiquetas: dict[str, str] = {}
+        for elemento in elementos:
+            clave = quitar_tildes(elemento.etiqueta).lower()
+            if clave in etiquetas and etiquetas[clave] != elemento.id:
+                fallos.append(f"{elemento.id} y {etiquetas[clave]} tienen la misma etiqueta")
+            etiquetas.setdefault(clave, elemento.id)
+        wikidata = [e.wikidata for e in elementos if e.wikidata]
+        if repetidos := sorted({w for w in wikidata if wikidata.count(w) > 1}):
+            fallos.append(f"dos {nombre}es con el mismo equivalente en Wikidata: {', '.join(repetidos)}")
+        for elemento in elementos:
+            if elemento.alta != "base" and elemento.alta not in grafos:
+                fallos.append(f"{elemento.id}: el tema {elemento.alta} que la dio de alta no existe")
+
+    raices_obligatorias = set(TIPOS_ENTIDAD)
+    for clase in ontologia.clases:
+        if clase.padre is None:
+            if clase.id not in raices_obligatorias or clase.alta != "base":
+                fallos.append(f"clase {clase.id}: solo los tipos de entidad van sin padre")
+        elif clase.padre not in clases:
+            fallos.append(f"clase {clase.id}: su padre {clase.padre} no existe")
+        elif ontologia.ascendientes(clase.id)[-1] not in raices_obligatorias:
+            fallos.append(f"clase {clase.id}: forma un ciclo o no llega a un tipo de entidad")
+    if faltan := raices_obligatorias - set(clases):
+        fallos.append(f"faltan las clases raíz {', '.join(sorted(faltan))}")
+
+    for relacion in ontologia.relaciones:
+        if relacion.wikidata is None and relacion.id != RELACION_GENERICA:
+            fallos.append(f"relación {relacion.id}: necesita su propiedad de Wikidata")
+        for extremo in [*relacion.dominio, *relacion.rango]:
+            if extremo not in clases:
+                fallos.append(f"relación {relacion.id}: la clase {extremo} no existe")
+    if ontologia.relacion(RELACION_GENERICA) is None:
+        fallos.append(f"falta la relación genérica {RELACION_GENERICA}")
+
+    # Lo nuevo entra con el tema que lo usa: nada se añade «por si acaso».
+    for clase in ontologia.clases:
+        grafo = grafos.get(clase.alta)
+        if grafo is not None and not any(e.clase == clase.id for e in grafo.entidades):
+            fallos.append(f"clase {clase.id}: el tema {clase.alta} no la usa")
+    for relacion in ontologia.relaciones:
+        grafo = grafos.get(relacion.alta)
+        if grafo is not None and not any(r.tipo == relacion.id for r in grafo.relaciones):
+            fallos.append(f"relación {relacion.id}: el tema {relacion.alta} no la usa")
     return fallos
 
 
@@ -637,7 +734,13 @@ def validar_tema(
     if grafo is None:
         return fallos
     anteriores = [t.id for t in todos if t.id < cargado.id]
-    fallos += _fallos("V16", f"{donde}/grafo", v16_grafo(grafo, verificacion, anteriores))
+    try:
+        ontologia = leer_ontologia(cargado.carpeta.parent.parent)
+    except ValueError as error:
+        return fallos + [Fallo("V18", "ontologia", str(error))]
+    fallos += _fallos(
+        "V16", f"{donde}/grafo", v16_grafo(grafo, verificacion, anteriores, ontologia)
+    )
 
     if presentacion is None:
         return fallos
@@ -727,6 +830,17 @@ def validar_coherencia(
     return fallos
 
 
+def validar_ontologia(carpeta_datos: Path, temas: Sequence[TemaCargado]) -> list[Fallo]:
+    """V18; sin ontologia.json solo falla si ya hay grafos."""
+    if not any(t.grafo is not None for t in temas) and not (carpeta_datos / "ontologia.json").exists():
+        return []
+    try:
+        ontologia = leer_ontologia(carpeta_datos)
+    except ValueError as error:
+        return [Fallo("V18", "ontologia", str(error))]
+    return _fallos("V18", "ontologia", v18_ontologia(ontologia, temas))
+
+
 def validar_todo(carpeta_datos: Path, config: Config) -> list[Fallo]:
     temas = cargar_temas(carpeta_datos)
     fallos: list[Fallo] = []
@@ -735,6 +849,7 @@ def validar_todo(carpeta_datos: Path, config: Config) -> list[Fallo]:
     fallos += _fallos("V14", "temas", v14_qid_unicos([t.tema for t in temas if t.tema]))
     texto = (config.raiz / "config" / "dominios_permitidos.txt").read_text(encoding="utf-8")
     fallos += _fallos("V15", "config", v15_dominios_permitidos(texto, config.fuentes))
+    fallos += validar_ontologia(carpeta_datos, temas)
     fallos += validar_coherencia(carpeta_datos, config, temas)
     return fallos
 

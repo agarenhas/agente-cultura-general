@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import copy
 import json
+import shutil
 from pathlib import Path
 from typing import Any
 
@@ -11,6 +12,8 @@ from PIL import Image
 
 TEMA_ID = "2026-12-22-tema-de-prueba"
 FECHA = "2026-12-22"
+
+ONTOLOGIA_BASE = Path(__file__).resolve().parents[1] / "datos" / "ontologia.json"
 
 
 def fuente(url: str, editor: str, nivel: int) -> dict[str, Any]:
@@ -104,7 +107,7 @@ def grafo(tema_id: str = TEMA_ID) -> dict[str, Any]:
             {"clave": "E01", "qid": "Q100", "nombre": "Segovia", "tipo": "lugar"},
             {"clave": "E02", "qid": "Q200", "nombre": "Acueducto", "tipo": "obra"},
         ],
-        "relaciones": [{"origen": "E02", "tipo": "está en", "destino": "E01", "afirmacion": "A01"}],
+        "relaciones": [{"origen": "E02", "tipo": "situado_en", "destino": "E01", "afirmacion": "A01"}],
         "conexiones": [],
     }
 
@@ -270,6 +273,8 @@ def escribir_tema(
     """Escribe un tema completo; `cambios` sustituye archivos enteros por nombre de paso."""
     carpeta = carpeta_datos / "temas" / tema_id
     (carpeta / "medios").mkdir(parents=True, exist_ok=True)
+    if not (carpeta_datos / "ontologia.json").exists():
+        shutil.copy(ONTOLOGIA_BASE, carpeta_datos / "ontologia.json")
     for numero in range(1, 5):
         Image.new("RGB", (64, 36), (138, 43, 29)).save(carpeta / "medios" / f"i{numero}.jpg", "JPEG")
     fabricas = {

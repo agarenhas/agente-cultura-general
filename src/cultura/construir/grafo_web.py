@@ -26,7 +26,7 @@ from jinja2 import Environment
 from cultura.construir.tests_web import json_para_html
 from cultura.construir.vista import VistaTema
 from cultura.datos import TemaCargado
-from cultura.modelos import Entidad, Grafo, Presentacion
+from cultura.modelos import Grafo, Ontologia, Presentacion, clave_global
 
 ANCHO_LIENZO = 1600.0
 ALTO_LIENZO = 1000.0
@@ -62,6 +62,7 @@ class NodoGrafo:
     nombre: str
     tipo: str
     qid: str | None
+    clase: str = ""  # clase de la ontología; vacía, la del tipo
     temas: list[str] = field(default_factory=list)
     x: float = 0.0
     y: float = 0.0
@@ -99,13 +100,14 @@ class EntradaGrafo:
     diapositivas: dict[str, int]    # id de afirmación → primera diapositiva que la usa
 
 
-def clave_global(tema_id: str, entidad: Entidad) -> str:
-    """El qid une la misma entidad entre temas; sin qid, la entidad es solo de su tema."""
-    return entidad.qid or f"{tema_id}/{entidad.clave}"
+def nombre_de_relacion(tipo: str, ontologia: Ontologia | None = None) -> str:
+    definida = ontologia.relacion(tipo) if ontologia else None
+    return definida.etiqueta if definida else tipo.replace("_", " ")
 
 
-def nombre_de_relacion(tipo: str) -> str:
-    return tipo.replace("_", " ")
+def nombre_de_clase(nodo: NodoGrafo, ontologia: Ontologia | None = None) -> str:
+    definida = ontologia.clase(nodo.clase) if ontologia and nodo.clase else None
+    return definida.etiqueta if definida else NOMBRES_TIPO[nodo.tipo]
 
 
 def primera_diapositiva(presentacion: Presentacion) -> dict[str, int]:
@@ -134,7 +136,7 @@ def unir_grafos(entradas: Sequence[EntradaGrafo]) -> GrafoGlobal:
             clave = clave_global(tema_id, entidad)
             por_clave[entidad.clave] = clave
             nodo = nodos.setdefault(
-                clave, NodoGrafo(clave, entidad.nombre, entidad.tipo, entidad.qid)
+                clave, NodoGrafo(clave, entidad.nombre, entidad.tipo, entidad.qid, entidad.clase_efectiva)
             )
             if tema_id not in nodo.temas:
                 nodo.temas.append(tema_id)
@@ -291,7 +293,7 @@ def entrada_de_tema(vista: VistaTema, cargado: TemaCargado) -> EntradaGrafo | No
     return EntradaGrafo(tema, cargado.grafo, textos, primera_diapositiva(cargado.presentacion))
 
 
-def datos_de_pagina(grafo: GrafoGlobal) -> dict[str, object]:
+def datos_de_pagina(grafo: GrafoGlobal, ontologia: Ontologia | None = None) -> dict[str, object]:
     """Lo que lee grafo.js: nombres cortos para que el HTML pese poco."""
     return {
         "temas": {
@@ -299,11 +301,11 @@ def datos_de_pagina(grafo: GrafoGlobal) -> dict[str, object]:
             for t in grafo.temas.values()
         },
         "nodos": {
-            n.id: {"nombre": n.nombre, "tipo": NOMBRES_TIPO[n.tipo], "temas": n.temas, "qid": n.qid}
+            n.id: {"nombre": n.nombre, "tipo": nombre_de_clase(n, ontologia), "temas": n.temas, "qid": n.qid}
             for n in grafo.nodos.values()
         },
         "aristas": [
-            {"o": a.origen, "d": a.destino, "tipo": nombre_de_relacion(a.tipo), "tema": a.tema_id,
+            {"o": a.origen, "d": a.destino, "tipo": nombre_de_relacion(a.tipo, ontologia), "tema": a.tema_id,
              "frase": a.frase, "diapositiva": a.diapositiva}
             for a in grafo.aristas
         ],
@@ -316,7 +318,7 @@ def radio_de_nodo(nodo: NodoGrafo, grado: int) -> float:
 
 def construir_pagina_grafo(
     vistas: Sequence[VistaTema], temas: Sequence[TemaCargado], entorno: Environment,
-    carpeta_sitio: Path,
+    carpeta_sitio: Path, ontologia: Ontologia | None = None,
 ) -> GrafoGlobal:
     por_id = {t.id: t for t in temas}
     entradas = [
@@ -340,10 +342,10 @@ def construir_pagina_grafo(
         salas=salas,
         ancho=ANCHO_LIENZO,
         alto=ALTO_LIENZO,
-        datos=json_para_html(datos_de_pagina(grafo)),
+        datos=json_para_html(datos_de_pagina(grafo, ontologia)),
         por_nombre=sorted(grafo.nodos.values(), key=lambda n: n.nombre.casefold()),
         n_puentes=sum(n.es_puente for n in grafo.nodos.values()),
-        nombres_tipo=NOMBRES_TIPO,
+        nombre_clase=lambda nodo: nombre_de_clase(nodo, ontologia),
         pocas=len(grafo.nodos) < MUCHAS_ENTIDADES,
     )
     destino = carpeta_sitio / "grafo"

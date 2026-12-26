@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import re
 from datetime import date
-from typing import Annotated, Literal
+from typing import Annotated, Literal, get_args
 
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 
@@ -161,16 +161,32 @@ class Verificacion(Estricto):
 # ---------------------------------------------------------------------------
 
 
+TipoEntidad = Literal["persona", "lugar", "obra", "hecho", "organizacion", "concepto"]
+TIPOS_ENTIDAD: tuple[str, ...] = get_args(TipoEntidad)
+ID_ONTOLOGIA = r"^[a-z][a-z0-9_]*$"
+
+
 class Entidad(Estricto):
     clave: str = Field(pattern=r"^E\d{2,3}$")
     qid: str | None = Field(default=None, pattern=r"^Q\d+$")
     nombre: str = Field(min_length=1)
-    tipo: Literal["persona", "lugar", "obra", "hecho", "organizacion", "concepto"]
+    tipo: TipoEntidad
+    # Subclase de la ontología, más precisa que el tipo (ciudad, tratado…). Sin ella, el tipo.
+    clase: str | None = Field(default=None, pattern=ID_ONTOLOGIA)
+
+    @property
+    def clase_efectiva(self) -> str:
+        return self.clase or self.tipo
+
+
+def clave_global(tema_id: str, entidad: Entidad) -> str:
+    """El qid une la misma entidad entre temas; sin qid, la entidad es solo de su tema."""
+    return entidad.qid or f"{tema_id}/{entidad.clave}"
 
 
 class Relacion(Estricto):
     origen: str
-    tipo: str = Field(min_length=1)
+    tipo: str = Field(pattern=ID_ONTOLOGIA)
     destino: str
     afirmacion: str
 
@@ -186,6 +202,52 @@ class Grafo(Estricto):
     entidades: list[Entidad]
     relaciones: list[Relacion]
     conexiones: list[Conexion] = Field(default=[], max_length=3)
+
+
+# ---------------------------------------------------------------------------
+# ontologia.json: clases y relaciones que pueden usar los grafos
+# ---------------------------------------------------------------------------
+
+
+class ClaseOntologia(Estricto):
+    id: str = Field(pattern=ID_ONTOLOGIA)
+    etiqueta: str = Field(min_length=1)
+    padre: str | None = None  # solo las seis clases raíz, que son los tipos de entidad, no tienen
+    wikidata: str = Field(pattern=r"^Q\d+$")
+    descripcion: str = Field(min_length=1)
+    alta: str = Field(min_length=1)  # "base" o el tema que la añadió
+
+
+class RelacionOntologia(Estricto):
+    id: str = Field(pattern=ID_ONTOLOGIA)
+    etiqueta: str = Field(min_length=1)
+    dominio: list[str] = Field(min_length=1)
+    rango: list[str] = Field(min_length=1)
+    # Propiedad de Wikidata con el mismo sentido. Solo la relación genérica va sin ella.
+    wikidata: str | None = Field(pattern=r"^P\d+$")
+    descripcion: str = Field(min_length=1)
+    alta: str = Field(min_length=1)
+
+
+class Ontologia(Estricto):
+    clases: list[ClaseOntologia]
+    relaciones: list[RelacionOntologia]
+
+    def clase(self, clase_id: str) -> ClaseOntologia | None:
+        return next((c for c in self.clases if c.id == clase_id), None)
+
+    def relacion(self, relacion_id: str) -> RelacionOntologia | None:
+        return next((r for r in self.relaciones if r.id == relacion_id), None)
+
+    def ascendientes(self, clase_id: str) -> list[str]:
+        """La clase y sus padres hasta la raíz; se corta si hay un ciclo."""
+        cadena: list[str] = []
+        actual: str | None = clase_id
+        while actual is not None and actual not in cadena:
+            cadena.append(actual)
+            encontrada = self.clase(actual)
+            actual = encontrada.padre if encontrada else None
+        return cadena
 
 
 # ---------------------------------------------------------------------------

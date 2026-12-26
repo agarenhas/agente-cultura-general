@@ -12,10 +12,11 @@ from zoneinfo import ZoneInfo
 
 from cultura import informes, red, sorteos
 from cultura.config import RAIZ, Config, cargar_config
-from cultura.datos import PASOS, cargar_temas
+from cultura.datos import PASOS, cargar_temas, leer_ontologia
 from cultura.validacion import (
     Fallo,
     lineas_dominios_permitidos,
+    validar_ontologia,
     validar_sitio,
     validar_tema,
     validar_todo,
@@ -92,7 +93,10 @@ def orden_validar(args: argparse.Namespace, config: Config) -> int:
         if tema is None:
             print(f"No existe el tema {args.tema}")
             return 1
-        return mostrar_fallos(validar_tema(tema, config, temas, args.hasta))
+        fallos = validar_tema(tema, config, temas, args.hasta)
+        if list(PASOS).index(args.hasta) >= list(PASOS).index("grafo"):
+            fallos += validar_ontologia(args.datos, temas)  # la puede haber ampliado este tema
+        return mostrar_fallos(fallos)
     if args.hasta != "preguntas":
         print("--hasta solo se usa con --tema")
         return 2
@@ -132,6 +136,14 @@ def orden_bd(args: argparse.Namespace, config: Config) -> int:
     ruta = config.raiz / "cultura.db"
     informes.crear_bd(ruta, args.datos, cargar_temas(args.datos))
     print(f"Creada {ruta}")
+    return 0
+
+
+def orden_ontologia(args: argparse.Namespace, config: Config) -> int:
+    """El vocabulario que pueden usar los grafos, con lo que se usa cada cosa."""
+    ontologia = leer_ontologia(args.datos)
+    temas = cargar_temas(args.datos)
+    print(informes.texto_ontologia(ontologia, [t.grafo for t in temas if t.grafo is not None]))
     return 0
 
 
@@ -251,6 +263,9 @@ def crear_parser() -> argparse.ArgumentParser:
 
     p = ordenes.add_parser("bd", help="crea cultura.db a partir de los JSON")
     p.set_defaults(funcion=orden_bd)
+
+    p = ordenes.add_parser("ontologia", help="clases y relaciones de la ontología y su uso")
+    p.set_defaults(funcion=orden_ontologia)
 
     p = ordenes.add_parser("dominios", help="regenera dominios_permitidos.txt")
     p.set_defaults(funcion=orden_dominios)

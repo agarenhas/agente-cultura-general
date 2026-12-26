@@ -16,6 +16,7 @@ from cultura.modelos import (
     Correccion,
     Dosier,
     Grafo,
+    Ontologia,
     Preguntas,
     Presentacion,
     Tema,
@@ -155,6 +156,24 @@ def cargar_tema(carpeta: Path) -> TemaCargado:
         except (OSError, ValueError) as error:
             cargado.errores_formato.append(f"{paso}.json: {error}")
     return cargado
+
+
+def leer_ontologia(carpeta_datos: Path) -> Ontologia:
+    """datos/ontologia.json; si no se puede leer, ValueError con el motivo."""
+    ruta = carpeta_datos / "ontologia.json"
+    if not ruta.exists():
+        raise ValueError("falta ontologia.json")
+    try:
+        return leer_modelo(ruta, Ontologia)
+    except ValidationError as error:
+        raise ValueError("; ".join(describir_error_validacion(error))) from error
+
+
+def ontologia_o_vacia(carpeta_datos: Path) -> Ontologia:
+    """Para construir sin temas todavía: sin ontologia.json, una vacía."""
+    if not (carpeta_datos / "ontologia.json").exists():
+        return Ontologia(clases=[], relaciones=[])
+    return leer_ontologia(carpeta_datos)
 
 
 def cargar_temas(carpeta_datos: Path) -> list[TemaCargado]:

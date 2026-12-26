@@ -17,25 +17,29 @@
       "clave": "E03",
       "qid": "Q1108",
       "nombre": "Polonio",
-      "tipo": "concepto"
+      "tipo": "concepto",
+      "clase": "elemento_quimico"
     },
     {
       "clave": "E04",
       "qid": "Q1128",
       "nombre": "Radio",
-      "tipo": "concepto"
+      "tipo": "concepto",
+      "clase": "elemento_quimico"
     },
     {
       "clave": "E05",
       "qid": "Q270",
       "nombre": "Varsovia",
-      "tipo": "lugar"
+      "tipo": "lugar",
+      "clase": "ciudad"
     },
     {
       "clave": "E06",
       "qid": "Q90",
       "nombre": "París",
-      "tipo": "lugar"
+      "tipo": "lugar",
+      "clase": "ciudad"
     },
     {
       "clave": "E07",
@@ -47,25 +51,25 @@
   "relaciones": [
     {
       "origen": "E01",
-      "tipo": "nació en",
+      "tipo": "nacio_en",
       "destino": "E05",
       "afirmacion": "A01"
     },
     {
-      "origen": "E01",
-      "tipo": "descubrió",
-      "destino": "E03",
+      "origen": "E03",
+      "tipo": "descubierto_por",
+      "destino": "E01",
       "afirmacion": "A03"
     },
     {
-      "origen": "E01",
-      "tipo": "descubrió",
-      "destino": "E04",
+      "origen": "E04",
+      "tipo": "descubierto_por",
+      "destino": "E01",
       "afirmacion": "A03"
     },
     {
       "origen": "E03",
-      "tipo": "ocupó un hueco de",
+      "tipo": "forma_parte_de",
       "destino": "E07",
       "afirmacion": "A15"
     }

@@ -23,37 +23,39 @@
       "clave": "E04",
       "qid": "Q1094",
       "nombre": "Galio",
-      "tipo": "concepto"
+      "tipo": "concepto",
+      "clase": "elemento_quimico"
     },
     {
       "clave": "E05",
       "qid": "Q867",
       "nombre": "Germanio",
-      "tipo": "concepto"
+      "tipo": "concepto",
+      "clase": "elemento_quimico"
     }
   ],
   "relaciones": [
     {
-      "origen": "E02",
-      "tipo": "creó",
-      "destino": "E01",
+      "origen": "E01",
+      "tipo": "creado_por",
+      "destino": "E02",
       "afirmacion": "A02"
     },
     {
       "origen": "E03",
-      "tipo": "publicó una versión de",
+      "tipo": "relacionado_con",
       "destino": "E01",
       "afirmacion": "A07"
     },
     {
       "origen": "E02",
-      "tipo": "predijo",
+      "tipo": "relacionado_con",
       "destino": "E04",
       "afirmacion": "A05"
     },
     {
       "origen": "E02",
-      "tipo": "predijo",
+      "tipo": "relacionado_con",
       "destino": "E05",
       "afirmacion": "A06"
     }
