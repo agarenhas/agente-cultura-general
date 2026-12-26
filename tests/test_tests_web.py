@@ -10,6 +10,7 @@ from pathlib import Path
 
 import pytest
 
+from cultura.cli import con_url_envio
 from cultura.config import RAIZ, cargar_config
 from cultura.construir import crear_entorno
 from cultura.construir.tests_web import (
@@ -91,7 +92,9 @@ def test_json_para_html_no_cierra_el_script() -> None:
 
 def test_se_construyen_la_pagina_y_la_clave(tmp_path: Path) -> None:
     test = crear_test_demo()
-    destino = construir_test(test, cargar_temas(DEMO), cargar_config(), crear_entorno(), tmp_path)
+    url_envio = "https://script.google.com/macros/s/prueba/exec"
+    config = con_url_envio(cargar_config(), url_envio)
+    destino = construir_test(test, cargar_temas(DEMO), config, crear_entorno(), tmp_path)
     assert destino is not None
     clave = Clave.model_validate_json((destino / "clave.json").read_text("utf-8"))
     assert len(clave.preguntas) == len(test.preguntas)
@@ -103,7 +106,7 @@ def test_se_construyen_la_pagina_y_la_clave(tmp_path: Path) -> None:
     assert incrustado is not None
     datos = json.loads(incrustado.group(1))
     assert datos["id"] == test.id
-    assert datos["url_envio"] == ""
+    assert datos["url_envio"] == url_envio
     # La página no lleva el código del correo ni nada personal.
     assert "?c=" not in html
 

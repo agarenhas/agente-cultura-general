@@ -55,4 +55,4 @@ resultados:
   # Dirección de la aplicación web de Google (https://script.google.com/…/exec).
   # Vacía, los tests funcionan pero no envían nada. No es secreta; los correos y
   # los alias sí son privados y nunca van en este repositorio.
-  url_envio: ""
+  url_envio: "https://script.google.com/macros/s/AKfycbxoHk71zuorDe6MmTbedaPBJErVDoFmrNFxFYpjFXD4tCapxMLZ0asDbITtIXDF3y0wQQ/exec"
