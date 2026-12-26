@@ -1,0 +1,308 @@
+{
+  "tema_id": "2026-12-21-demo-la-tabla-periodica",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "DEMO · La tabla periódica",
+      "gancho": "Un químico dejó huecos en su tabla y acertó qué iba a llenarlos.",
+      "imagen": "I1",
+      "notas": "DEMO: contenido de prueba que no ha pasado por el documentalista ni el verificador.",
+      "afirmaciones": [
+        "A04"
+      ]
+    },
+    {
+      "tipo": "idea_clave",
+      "titulo": "Una tabla que predecía",
+      "afirmaciones": [
+        "A01",
+        "A04"
+      ],
+      "notas": "La tabla no solo ordena: anticipa lo que falta.",
+      "frases": [
+        {
+          "texto": "Ordena los elementos por número atómico y agrupa los parecidos.",
+          "afirmaciones": [
+            "A01"
+          ]
+        },
+        {
+          "texto": "Mendeléiev la presentó en 1869 y dejó huecos para lo que faltaba.",
+          "afirmaciones": [
+            "A02",
+            "A04"
+          ]
+        },
+        {
+          "texto": "El galio y el germanio confirmaron sus predicciones.",
+          "afirmaciones": [
+            "A05",
+            "A06"
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "cronologia",
+      "titulo": "De 33 sustancias a 118 elementos",
+      "afirmaciones": [
+        "A10",
+        "A12"
+      ],
+      "notas": "Lavoisier todavía incluía en su lista la luz y el calórico.",
+      "hitos": [
+        {
+          "cuando": "1789",
+          "que": "Lavoisier enumera 33 sustancias simples",
+          "afirmaciones": [
+            "A10"
+          ]
+        },
+        {
+          "cuando": "1869",
+          "que": "Mendeléiev presenta su sistema",
+          "afirmaciones": [
+            "A02"
+          ],
+          "destacado": true
+        },
+        {
+          "cuando": "1875",
+          "que": "Se descubre el galio",
+          "afirmaciones": [
+            "A05"
+          ]
+        },
+        {
+          "cuando": "1886",
+          "que": "Se descubre el germanio",
+          "afirmaciones": [
+            "A06"
+          ]
+        },
+        {
+          "cuando": "1913",
+          "que": "Moseley: manda el número atómico",
+          "afirmaciones": [
+            "A09"
+          ]
+        },
+        {
+          "cuando": "2016",
+          "que": "Nombres de los últimos cuatro",
+          "afirmaciones": [
+            "A13"
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "grafico",
+      "titulo": "Cada vez más elementos conocidos",
+      "forma": "barras",
+      "unidad": "Elementos o sustancias simples conocidos",
+      "fuente": "Britannica y Treccani",
+      "afirmaciones": [
+        "A10",
+        "A11",
+        "A12"
+      ],
+      "notas": "",
+      "puntos": [
+        {
+          "etiqueta": "1789",
+          "valor": 33,
+          "afirmaciones": [
+            "A10"
+          ]
+        },
+        {
+          "etiqueta": "1869",
+          "valor": 63,
+          "afirmaciones": [
+            "A11"
+          ],
+          "destacado": true
+        },
+        {
+          "etiqueta": "Hoy",
+          "valor": 118,
+          "afirmaciones": [
+            "A12"
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "fichas",
+      "titulo": "Dos químicos, la misma idea",
+      "afirmaciones": [
+        "A02",
+        "A07"
+      ],
+      "notas": "",
+      "fichas": [
+        {
+          "nombre": "Dmitri Mendeléiev",
+          "texto": "Profesor en San Petersburgo. Presentó su sistema en 1869.",
+          "imagen": "I2",
+          "afirmaciones": [
+            "A17",
+            "A02"
+          ]
+        },
+        {
+          "nombre": "Lothar Meyer",
+          "texto": "Profesor en Tubinga. Publicó una tabla parecida en 1870.",
+          "afirmaciones": [
+            "A18",
+            "A07"
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "comparativa",
+      "titulo": "Frente a frente",
+      "afirmaciones": [
+        "A02",
+        "A07"
+      ],
+      "notas": "",
+      "columnas": [
+        "Mendeléiev",
+        "Meyer"
+      ],
+      "filas": [
+        {
+          "criterio": "Publicación",
+          "valores": [
+            "1869",
+            "1870"
+          ],
+          "afirmaciones": [
+            "A02",
+            "A07"
+          ]
+        },
+        {
+          "criterio": "Predijo elementos",
+          "valores": [
+            "Sí, con sus propiedades",
+            "No"
+          ],
+          "afirmaciones": [
+            "A04"
+          ]
+        },
+        {
+          "criterio": "Medalla Davy",
+          "valores": [
+            "1882",
+            "1882"
+          ],
+          "afirmaciones": [
+            "A08"
+          ]
+        },
+        {
+          "criterio": "Un elemento lleva su nombre",
+          "valores": [
+            "Mendelevio (101)",
+            "No"
+          ],
+          "afirmaciones": [
+            "A19"
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "posturas",
+      "titulo": "¿A quién se debe la tabla?",
+      "afirmaciones": [
+        "A15",
+        "A16"
+      ],
+      "notas": "",
+      "posturas": [
+        {
+          "quien": "Quienes priorizan a Mendeléiev",
+          "texto": "Sus predicciones del galio y el germanio se cumplieron.",
+          "afirmaciones": [
+            "A15",
+            "A05",
+            "A06"
+          ]
+        },
+        {
+          "quien": "Quienes reivindican a Meyer",
+          "texto": "Llegó a una ordenación parecida casi a la vez.",
+          "afirmaciones": [
+            "A16",
+            "A07"
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "resumen",
+      "titulo": "Para recordar",
+      "afirmaciones": [
+        "A01"
+      ],
+      "notas": "",
+      "puntos": [
+        {
+          "texto": "Ordena por número atómico.",
+          "afirmaciones": [
+            "A01",
+            "A09"
+          ]
+        },
+        {
+          "texto": "Mendeléiev la presentó en 1869.",
+          "afirmaciones": [
+            "A02"
+          ]
+        },
+        {
+          "texto": "Sus huecos anunciaban elementos.",
+          "afirmaciones": [
+            "A04"
+          ]
+        },
+        {
+          "texto": "Meyer llegó a una idea parecida.",
+          "afirmaciones": [
+            "A07"
+          ]
+        },
+        {
+          "texto": "Hoy tiene 118 elementos.",
+          "afirmaciones": [
+            "A12"
+          ]
+        }
+      ]
+    }
+  ],
+  "imagenes": [
+    {
+      "clave": "I1",
+      "archivo": "medios/i1.jpg",
+      "alt": "Facsímil de la tabla periódica de Mendeléiev de 1869",
+      "autor": "Dmitri Mendeleev",
+      "licencia": "Dominio público",
+      "enlace": "https://commons.wikimedia.org/wiki/File:Mendeleev%27s_1869_periodic_table.png"
+    },
+    {
+      "clave": "I2",
+      "archivo": "medios/i2.jpg",
+      "alt": "Retrato de Dmitri Mendeléiev pintado por Iliá Repin",
+      "autor": "Ilya Repin",
+      "licencia": "Dominio público",
+      "enlace": "https://commons.wikimedia.org/wiki/File:Medeleeff_by_repin.jpg"
+    }
+  ]
+}

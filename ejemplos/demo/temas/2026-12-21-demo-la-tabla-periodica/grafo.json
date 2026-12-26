@@ -1,0 +1,62 @@
+{
+  "tema_id": "2026-12-21-demo-la-tabla-periodica",
+  "entidades": [
+    {
+      "clave": "E01",
+      "qid": "Q10693",
+      "nombre": "Tabla periódica",
+      "tipo": "concepto"
+    },
+    {
+      "clave": "E02",
+      "qid": "Q9106",
+      "nombre": "Dmitri Mendeléiev",
+      "tipo": "persona"
+    },
+    {
+      "clave": "E03",
+      "qid": "Q76562",
+      "nombre": "Lothar Meyer",
+      "tipo": "persona"
+    },
+    {
+      "clave": "E04",
+      "qid": "Q1094",
+      "nombre": "Galio",
+      "tipo": "concepto"
+    },
+    {
+      "clave": "E05",
+      "qid": "Q867",
+      "nombre": "Germanio",
+      "tipo": "concepto"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "E02",
+      "tipo": "creó",
+      "destino": "E01",
+      "afirmacion": "A02"
+    },
+    {
+      "origen": "E03",
+      "tipo": "publicó una versión de",
+      "destino": "E01",
+      "afirmacion": "A07"
+    },
+    {
+      "origen": "E02",
+      "tipo": "predijo",
+      "destino": "E04",
+      "afirmacion": "A05"
+    },
+    {
+      "origen": "E02",
+      "tipo": "predijo",
+      "destino": "E05",
+      "afirmacion": "A06"
+    }
+  ],
+  "conexiones": []
+}

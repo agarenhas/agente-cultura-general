@@ -1,0 +1,412 @@
+{
+  "tema_id": "2026-12-22-demo-marie-curie",
+  "pregunta_guia": "¿Qué descubrió Marie Curie?",
+  "polemico": false,
+  "afirmaciones": [
+    {
+      "id": "A01",
+      "texto": "Marie Curie nació en Varsovia en 1867.",
+      "tipo": "fecha",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/biography/Marie-Curie",
+          "titulo": "Marie Curie",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/",
+          "titulo": "Marie Curie – Biographical",
+          "editor": "Fundación Nobel",
+          "nivel": 1,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    },
+    {
+      "id": "A02",
+      "texto": "Se trasladó a París en 1891 para estudiar en la Sorbona.",
+      "tipo": "fecha",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/biography/Marie-Curie",
+          "titulo": "Marie Curie",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/",
+          "titulo": "Marie Curie – Biographical",
+          "editor": "Fundación Nobel",
+          "nivel": 1,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    },
+    {
+      "id": "A03",
+      "texto": "En 1898 descubrió con Pierre Curie el polonio y el radio.",
+      "tipo": "fecha",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/biography/Marie-Curie",
+          "titulo": "Marie Curie",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/",
+          "titulo": "Marie Curie – Biographical",
+          "editor": "Fundación Nobel",
+          "nivel": 1,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    },
+    {
+      "id": "A04",
+      "texto": "Llamó polonio al primero de esos elementos en honor a Polonia, su país natal.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/biography/Marie-Curie",
+          "titulo": "Marie Curie",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/",
+          "titulo": "Marie Curie – Biographical",
+          "editor": "Fundación Nobel",
+          "nivel": 1,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    },
+    {
+      "id": "A05",
+      "texto": "Recibió el Nobel de Física en 1903, compartido con Pierre Curie y Henri Becquerel.",
+      "tipo": "fecha",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/biography/Marie-Curie",
+          "titulo": "Marie Curie",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/",
+          "titulo": "Marie Curie – Biographical",
+          "editor": "Fundación Nobel",
+          "nivel": 1,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    },
+    {
+      "id": "A06",
+      "texto": "Recibió el Nobel de Química en 1911, en solitario.",
+      "tipo": "fecha",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/biography/Marie-Curie",
+          "titulo": "Marie Curie",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/",
+          "titulo": "Marie Curie – Biographical",
+          "editor": "Fundación Nobel",
+          "nivel": 1,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    },
+    {
+      "id": "A07",
+      "texto": "Fue la primera mujer que ganó un premio Nobel.",
+      "tipo": "hecho",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/biography/Marie-Curie",
+          "titulo": "Marie Curie",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/",
+          "titulo": "Marie Curie – Biographical",
+          "editor": "Fundación Nobel",
+          "nivel": 1,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    },
+    {
+      "id": "A08",
+      "texto": "Es la única persona con el Nobel en dos ciencias.",
+      "tipo": "hecho",
+      "nucleo": true,
+      "caduca": true,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/biography/Marie-Curie",
+          "titulo": "Marie Curie",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/",
+          "titulo": "Marie Curie – Biographical",
+          "editor": "Fundación Nobel",
+          "nivel": 1,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    },
+    {
+      "id": "A09",
+      "texto": "Henri Becquerel descubrió la radiactividad en 1896.",
+      "tipo": "fecha",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/biography/Marie-Curie",
+          "titulo": "Marie Curie",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/",
+          "titulo": "Marie Curie – Biographical",
+          "editor": "Fundación Nobel",
+          "nivel": 1,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    },
+    {
+      "id": "A10",
+      "texto": "Marie Curie acuñó el término «radiactividad».",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/biography/Marie-Curie",
+          "titulo": "Marie Curie",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/",
+          "titulo": "Marie Curie – Biographical",
+          "editor": "Fundación Nobel",
+          "nivel": 1,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    },
+    {
+      "id": "A11",
+      "texto": "Para aislar el radio trataron toneladas de pechblenda, un mineral de uranio.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/biography/Marie-Curie",
+          "titulo": "Marie Curie",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/",
+          "titulo": "Marie Curie – Biographical",
+          "editor": "Fundación Nobel",
+          "nivel": 1,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    },
+    {
+      "id": "A12",
+      "texto": "Separaban el mineral en fracciones químicas y medían su radiactividad con un electrómetro.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/biography/Marie-Curie",
+          "titulo": "Marie Curie",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/",
+          "titulo": "Marie Curie – Biographical",
+          "editor": "Fundación Nobel",
+          "nivel": 1,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    },
+    {
+      "id": "A13",
+      "texto": "La radiactividad de cada fracción indicaba dónde se concentraban los elementos nuevos.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/biography/Marie-Curie",
+          "titulo": "Marie Curie",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/",
+          "titulo": "Marie Curie – Biographical",
+          "editor": "Fundación Nobel",
+          "nivel": 1,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    },
+    {
+      "id": "A14",
+      "texto": "Murió en 1934 de una anemia aplásica atribuida a la exposición a la radiación.",
+      "tipo": "fecha",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/biography/Marie-Curie",
+          "titulo": "Marie Curie",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/",
+          "titulo": "Marie Curie – Biographical",
+          "editor": "Fundación Nobel",
+          "nivel": 1,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    },
+    {
+      "id": "A15",
+      "texto": "El polonio y el radio ocuparon huecos de la tabla periódica.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/biography/Marie-Curie",
+          "titulo": "Marie Curie",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/",
+          "titulo": "Marie Curie – Biographical",
+          "editor": "Fundación Nobel",
+          "nivel": 1,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    },
+    {
+      "id": "A16",
+      "texto": "En la fotografía, Marie y Pierre Curie aparecen en su laboratorio con el aparato que medía la radiactividad.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/biography/Marie-Curie",
+          "titulo": "Marie Curie",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/",
+          "titulo": "Marie Curie – Biographical",
+          "editor": "Fundación Nobel",
+          "nivel": 1,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    }
+  ],
+  "posturas": [],
+  "dudas": [
+    "DEMO: contenido de prueba que no ha pasado por el documentalista ni el verificador."
+  ],
+  "dominios_que_faltan": []
+}

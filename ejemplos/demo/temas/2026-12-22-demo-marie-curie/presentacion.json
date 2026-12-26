@@ -1,0 +1,274 @@
+{
+  "tema_id": "2026-12-22-demo-marie-curie",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "DEMO · Marie Curie",
+      "gancho": "Midió lo invisible y encontró dos elementos nuevos.",
+      "imagen": "I1",
+      "notas": "DEMO: contenido de prueba que no ha pasado por el documentalista ni el verificador.",
+      "afirmaciones": [
+        "A03"
+      ]
+    },
+    {
+      "tipo": "idea_clave",
+      "titulo": "Lo esencial",
+      "afirmaciones": [
+        "A03"
+      ],
+      "notas": "",
+      "frases": [
+        {
+          "texto": "Nació en Varsovia en 1867 e investigó en París.",
+          "afirmaciones": [
+            "A01",
+            "A02"
+          ]
+        },
+        {
+          "texto": "En 1898 descubrió con Pierre Curie el polonio y el radio.",
+          "afirmaciones": [
+            "A03"
+          ]
+        },
+        {
+          "texto": "Fue la primera mujer con un Nobel, y ganó dos.",
+          "afirmaciones": [
+            "A07",
+            "A05",
+            "A06"
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "mapa",
+      "titulo": "De Varsovia a París",
+      "region": "europa",
+      "recorrido": true,
+      "afirmaciones": [
+        "A01",
+        "A02"
+      ],
+      "notas": "",
+      "lugares": [
+        {
+          "nombre": "Varsovia",
+          "lat": 52.23,
+          "lon": 21.01,
+          "texto": "Nace en 1867",
+          "afirmaciones": [
+            "A01"
+          ]
+        },
+        {
+          "nombre": "París",
+          "lat": 48.857,
+          "lon": 2.352,
+          "texto": "Llega en 1891 para estudiar en la Sorbona",
+          "destacado": true,
+          "afirmaciones": [
+            "A02"
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "cifras",
+      "titulo": "Dos premios Nobel",
+      "afirmaciones": [
+        "A05",
+        "A06",
+        "A08"
+      ],
+      "notas": "",
+      "cifras": [
+        {
+          "valor": "2",
+          "unidad": "Nobel",
+          "contexto": "en dos ciencias distintas",
+          "destacado": true,
+          "afirmaciones": [
+            "A08"
+          ]
+        },
+        {
+          "valor": "1903",
+          "contexto": "Física, compartido",
+          "afirmaciones": [
+            "A05"
+          ]
+        },
+        {
+          "valor": "1911",
+          "contexto": "Química, en solitario",
+          "afirmaciones": [
+            "A06"
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "proceso",
+      "titulo": "Cómo se aisló el radio",
+      "afirmaciones": [
+        "A11",
+        "A12",
+        "A13"
+      ],
+      "notas": "",
+      "pasos": [
+        {
+          "texto": "Tratar toneladas de pechblenda",
+          "afirmaciones": [
+            "A11"
+          ]
+        },
+        {
+          "texto": "Separar el mineral en fracciones",
+          "afirmaciones": [
+            "A12"
+          ]
+        },
+        {
+          "texto": "Medir cada fracción con un electrómetro",
+          "afirmaciones": [
+            "A12"
+          ]
+        },
+        {
+          "texto": "Seguir la fracción más radiactiva",
+          "destacado": true,
+          "afirmaciones": [
+            "A13"
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "imagen_comentada",
+      "titulo": "En el laboratorio",
+      "imagen": "I2",
+      "afirmaciones": [
+        "A16"
+      ],
+      "notas": "",
+      "llamadas": [
+        {
+          "x": 0.32,
+          "y": 0.42,
+          "texto": "Pierre Curie",
+          "afirmaciones": [
+            "A16"
+          ]
+        },
+        {
+          "x": 0.7,
+          "y": 0.4,
+          "texto": "Marie Curie maneja el aparato",
+          "afirmaciones": [
+            "A16"
+          ]
+        },
+        {
+          "x": 0.52,
+          "y": 0.72,
+          "texto": "El aparato medía la radiactividad",
+          "afirmaciones": [
+            "A16"
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "mito",
+      "titulo": "¿Descubrió la radiactividad?",
+      "afirmaciones": [
+        "A09",
+        "A10"
+      ],
+      "notas": "",
+      "se_cree": {
+        "texto": "Marie Curie descubrió la radiactividad.",
+        "afirmaciones": [
+          "A09"
+        ]
+      },
+      "se_sabe": {
+        "texto": "La descubrió Becquerel en 1896; ella acuñó el término.",
+        "afirmaciones": [
+          "A09",
+          "A10"
+        ]
+      }
+    },
+    {
+      "tipo": "conexiones",
+      "titulo": "Dos huecos de la tabla",
+      "afirmaciones": [
+        "A15"
+      ],
+      "notas": ""
+    },
+    {
+      "tipo": "resumen",
+      "titulo": "Para recordar",
+      "afirmaciones": [
+        "A03"
+      ],
+      "notas": "",
+      "puntos": [
+        {
+          "texto": "Nació en Varsovia en 1867.",
+          "afirmaciones": [
+            "A01"
+          ]
+        },
+        {
+          "texto": "Descubrió el polonio y el radio en 1898.",
+          "afirmaciones": [
+            "A03"
+          ]
+        },
+        {
+          "texto": "Ganó el Nobel en 1903 y en 1911.",
+          "afirmaciones": [
+            "A05",
+            "A06"
+          ]
+        },
+        {
+          "texto": "La radiactividad la descubrió Becquerel.",
+          "afirmaciones": [
+            "A09"
+          ]
+        },
+        {
+          "texto": "El polonio debe su nombre a Polonia.",
+          "afirmaciones": [
+            "A04"
+          ]
+        }
+      ]
+    }
+  ],
+  "imagenes": [
+    {
+      "clave": "I1",
+      "archivo": "medios/i1.jpg",
+      "alt": "Marie Curie hacia 1920",
+      "autor": "Henri Manuel",
+      "licencia": "Dominio público",
+      "enlace": "https://commons.wikimedia.org/wiki/File:Marie_Curie_c1920.jpg"
+    },
+    {
+      "clave": "I2",
+      "archivo": "medios/i2.jpg",
+      "alt": "Pierre y Marie Curie en su laboratorio",
+      "autor": "Unknown photographer",
+      "licencia": "Dominio público",
+      "enlace": "https://commons.wikimedia.org/wiki/File:Pierre_and_Marie_Curie.jpg"
+    }
+  ]
+}

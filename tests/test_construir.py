@@ -1,0 +1,148 @@
+"""Generador de presentaciones: de los JSON del tema DEMO a la web y al PPTX."""
+
+from __future__ import annotations
+
+import html
+import json
+import re
+import shutil
+from pathlib import Path
+
+import pytest
+
+from cultura.config import RAIZ, cargar_config
+from cultura.construir import construir_sitio
+from cultura.construir.diapositivas_pptx import textos_de_pptx
+from cultura.construir.mapas import encuadrar, equal_earth, equirrectangular, ruta_svg
+from cultura.construir.svg import formatear_numero
+from cultura.datos import cargar_temas
+from cultura.modelos import Presentacion
+
+DEMO = RAIZ / "ejemplos" / "demo"
+NODE = RAIZ / "node_modules"
+
+necesita_node = pytest.mark.skipif(
+    not (NODE / "reveal.js").exists(), reason="falta node_modules: ejecuta npm ci"
+)
+
+
+def texto_plano(contenido: str) -> str:
+    """HTML sin etiquetas y con los espacios normalizados."""
+    sin_etiquetas = re.sub(r"<[^>]+>", " ", contenido)
+    return " ".join(html.unescape(sin_etiquetas).split())
+
+
+@pytest.fixture(scope="module")
+def sitio(tmp_path_factory: pytest.TempPathFactory) -> Path:
+    if not (NODE / "reveal.js").exists():
+        pytest.skip("falta node_modules: ejecuta npm ci")
+    datos = tmp_path_factory.mktemp("datos")
+    shutil.copytree(DEMO, datos, dirs_exist_ok=True)
+    salida = tmp_path_factory.mktemp("sitio")
+    codigo = construir_sitio(
+        cargar_config(), datos, salida, "https://ejemplo.invalid/cultura/", None, False
+    )
+    assert codigo == 0
+    return salida
+
+
+def presentaciones() -> list[Presentacion]:
+    return [t.presentacion for t in cargar_temas(DEMO) if t.presentacion is not None]
+
+
+@necesita_node
+def test_cada_tema_tiene_web_pptx_y_medios(sitio: Path) -> None:
+    for p in presentaciones():
+        carpeta = sitio / "temas" / p.tema_id
+        assert (carpeta / "index.html").exists()
+        assert list(carpeta.glob("*.pptx"))
+        for imagen in p.imagenes:
+            assert (carpeta / imagen.archivo).exists()
+    assert (sitio / "estaticos" / "reveal" / "reveal.js").exists()
+
+
+@necesita_node
+def test_la_web_muestra_todos_los_textos_y_los_creditos(sitio: Path) -> None:
+    for p in presentaciones():
+        pagina = texto_plano((sitio / "temas" / p.tema_id / "index.html").read_text("utf-8"))
+        for diapositiva in p.diapositivas:
+            for texto in diapositiva.textos_visibles():
+                assert " ".join(texto.split()) in pagina, texto
+        for imagen in p.imagenes:
+            assert imagen.autor in pagina
+            assert imagen.licencia in pagina
+
+
+@necesita_node
+def test_el_pptx_tiene_los_mismos_textos_y_una_diapositiva_mas(sitio: Path) -> None:
+    for p in presentaciones():
+        pptx = next((sitio / "temas" / p.tema_id).glob("*.pptx"))
+        textos = textos_de_pptx(pptx)
+        assert len(textos) >= len(p.diapositivas) + 1  # más las referencias
+        todo = " ".join(" ".join(t) for t in textos)
+        todo = " ".join(todo.split())
+        for diapositiva in p.diapositivas:
+            for texto in diapositiva.textos_visibles():
+                assert " ".join(texto.split()) in todo, texto
+        assert "Referencias" in " ".join(textos[-1])
+
+
+@necesita_node
+def test_la_web_no_carga_nada_de_fuera(sitio: Path) -> None:
+    for pagina in sitio.rglob("*.html"):
+        contenido = pagina.read_text("utf-8")
+        for recurso in re.findall(r'(?:src|href)="([^"]+)"', contenido):
+            if recurso.startswith("http"):
+                # solo enlaces que se abren, nunca recursos que se cargan
+                assert not recurso.endswith((".js", ".css", ".woff2")), recurso
+
+
+def test_un_tema_que_no_valida_no_se_construye(tmp_path: Path) -> None:
+    datos = tmp_path / "datos"
+    shutil.copytree(DEMO, datos)
+    ruta = datos / "temas" / "2026-12-22-demo-marie-curie" / "presentacion.json"
+    contenido = json.loads(ruta.read_text("utf-8"))
+    contenido["diapositivas"][1]["titulo"] = "Un titular demasiado largo " * 5
+    ruta.write_text(json.dumps(contenido, ensure_ascii=False), "utf-8")
+    codigo = construir_sitio(cargar_config(), datos, tmp_path / "sitio", "https://x.invalid/", None, False)
+    assert codigo == 1
+    assert not (tmp_path / "sitio").exists()
+
+
+def test_un_tema_a_medias_no_se_publica(tmp_path: Path) -> None:
+    if not (NODE / "reveal.js").exists():
+        pytest.skip("falta node_modules: ejecuta npm ci")
+    datos = tmp_path / "datos"
+    shutil.copytree(DEMO, datos)
+    (datos / "temas" / "2026-12-22-demo-marie-curie" / "preguntas.json").unlink()
+    codigo = construir_sitio(cargar_config(), datos, tmp_path / "sitio", "https://x.invalid/", None, False)
+    assert codigo == 0
+    assert not (tmp_path / "sitio" / "temas" / "2026-12-22-demo-marie-curie").exists()
+    assert (tmp_path / "sitio" / "temas" / "2026-12-21-demo-la-tabla-periodica").exists()
+
+
+def test_formatear_numero_al_estilo_espanol() -> None:
+    assert formatear_numero(118) == "118"
+    assert formatear_numero(1234567) == "1.234.567"
+    assert formatear_numero(3.5) == "3,5"
+    assert formatear_numero(12345.75) == "12.345,8"
+
+
+def test_proyecciones() -> None:
+    assert equal_earth(0, 0) == pytest.approx((0.0, 0.0))
+    x_este, _ = equal_earth(90, 0)
+    x_oeste, _ = equal_earth(-90, 0)
+    assert x_este == pytest.approx(-x_oeste)
+    _, y_norte = equal_earth(0, 60)
+    assert y_norte < 0  # el norte queda arriba en pantalla
+    encuadre = encuadrar(equirrectangular(40), (-10.0, 35.0, 5.0, 44.0), 800, 600)
+    for lon, lat in ((-10, 35), (5, 44), (-3.7, 40.4)):
+        x, y = encuadre(lon, lat)
+        assert -0.01 <= x <= 800.01
+        assert -0.01 <= y <= 600.01
+
+
+def test_ruta_svg_cierra_cada_anillo() -> None:
+    ruta = ruta_svg([[(0.0, 0.0), (10.0, 0.0), (10.0, 10.0)]])
+    assert ruta.startswith("M")
+    assert ruta.rstrip().endswith("Z")

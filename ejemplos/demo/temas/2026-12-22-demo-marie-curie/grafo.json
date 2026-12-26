@@ -1,0 +1,80 @@
+{
+  "tema_id": "2026-12-22-demo-marie-curie",
+  "entidades": [
+    {
+      "clave": "E01",
+      "qid": "Q7186",
+      "nombre": "Marie Curie",
+      "tipo": "persona"
+    },
+    {
+      "clave": "E02",
+      "qid": "Q37463",
+      "nombre": "Pierre Curie",
+      "tipo": "persona"
+    },
+    {
+      "clave": "E03",
+      "qid": "Q1108",
+      "nombre": "Polonio",
+      "tipo": "concepto"
+    },
+    {
+      "clave": "E04",
+      "qid": "Q1128",
+      "nombre": "Radio",
+      "tipo": "concepto"
+    },
+    {
+      "clave": "E05",
+      "qid": "Q270",
+      "nombre": "Varsovia",
+      "tipo": "lugar"
+    },
+    {
+      "clave": "E06",
+      "qid": "Q90",
+      "nombre": "París",
+      "tipo": "lugar"
+    },
+    {
+      "clave": "E07",
+      "qid": "Q10693",
+      "nombre": "Tabla periódica",
+      "tipo": "concepto"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "E01",
+      "tipo": "nació en",
+      "destino": "E05",
+      "afirmacion": "A01"
+    },
+    {
+      "origen": "E01",
+      "tipo": "descubrió",
+      "destino": "E03",
+      "afirmacion": "A03"
+    },
+    {
+      "origen": "E01",
+      "tipo": "descubrió",
+      "destino": "E04",
+      "afirmacion": "A03"
+    },
+    {
+      "origen": "E03",
+      "tipo": "ocupó un hueco de",
+      "destino": "E07",
+      "afirmacion": "A15"
+    }
+  ],
+  "conexiones": [
+    {
+      "tema_id": "2026-12-21-demo-la-tabla-periodica",
+      "por": "E07",
+      "frase": "El polonio y el radio que descubrió ocuparon huecos de la tabla periódica."
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+/* Base común: colores de config/diseno.yaml, tipografías y botones. */
+:root {
+  --tinta: #14171F;
+  --secundario: #5B6472;
+  --fondo: #FFFFFF;
+  --fondo-suave: #F4F5F7;
+  --linea: #D5D9DF;
+  --sala: #14171F;
+  --titulares: "Archivo Variable", Arial, sans-serif;
+  --texto: "Source Serif 4 Variable", Georgia, serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  color: var(--tinta);
+  background: var(--fondo);
+  font-family: var(--texto);
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
+
+h1, h2, h3, button, .boton, nav, label { font-family: var(--titulares); }
+
+a { color: inherit; text-underline-offset: 0.15em; }
+
+:focus-visible { outline: 3px solid var(--tinta); outline-offset: 3px; }
+
+button, .boton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4em;
+  min-height: 44px;
+  padding: 0.55em 1em;
+  border: 2px solid var(--tinta);
+  border-radius: 0;
+  background: var(--fondo);
+  color: var(--tinta);
+  font-size: 1rem;
+  font-weight: 650;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+button:hover, .boton:hover { background: var(--fondo-suave); }
+
+.boton-principal { background: var(--tinta); color: #FFFFFF; }
+.boton-principal:hover { background: #2C313C; }
+
+.oculto {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+dialog {
+  max-width: min(640px, calc(100vw - 32px));
+  max-height: calc(100vh - 48px);
+  padding: 24px 28px;
+  border: 2px solid var(--tinta);
+  color: var(--tinta);
+}
+dialog::backdrop { background: rgba(20, 23, 31, 0.55); }
+dialog h2 { margin-top: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-delay: 0ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}

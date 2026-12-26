@@ -1,0 +1,119 @@
+{
+  "tema_id": "2026-12-22-demo-marie-curie",
+  "preguntas": [
+    {
+      "id": "2026-12-22-P1",
+      "enunciado": "¿En qué ciudad nació Marie Curie?",
+      "opciones": [
+        "París",
+        "Cracovia",
+        "Varsovia",
+        "Viena"
+      ],
+      "correcta": 2,
+      "explicacion": "La respuesta es «Varsovia». DEMO: contenido de prueba que no ha pasado por el documentalista ni el verificador.",
+      "dificultad": "facil",
+      "afirmaciones": [
+        "A01"
+      ],
+      "diapositiva": 3,
+      "caduca": false,
+      "retirada": false
+    },
+    {
+      "id": "2026-12-22-P2",
+      "enunciado": "¿Qué dos elementos descubrió Marie Curie con Pierre Curie en 1898?",
+      "opciones": [
+        "Polonio y radio",
+        "Uranio y torio",
+        "Radio y radón",
+        "Helio y neón"
+      ],
+      "correcta": 0,
+      "explicacion": "La respuesta es «Polonio y radio». DEMO: contenido de prueba que no ha pasado por el documentalista ni el verificador.",
+      "dificultad": "facil",
+      "afirmaciones": [
+        "A03"
+      ],
+      "diapositiva": 2,
+      "caduca": false,
+      "retirada": false
+    },
+    {
+      "id": "2026-12-22-P3",
+      "enunciado": "¿Quién descubrió la radiactividad en 1896, antes de los trabajos de Marie Curie?",
+      "opciones": [
+        "Wilhelm Röntgen",
+        "Henri Becquerel",
+        "Pierre Curie",
+        "Ernest Rutherford"
+      ],
+      "correcta": 1,
+      "explicacion": "La respuesta es «Henri Becquerel». DEMO: contenido de prueba que no ha pasado por el documentalista ni el verificador.",
+      "dificultad": "media",
+      "afirmaciones": [
+        "A09"
+      ],
+      "diapositiva": 7,
+      "caduca": false,
+      "retirada": false
+    },
+    {
+      "id": "2026-12-22-P4",
+      "enunciado": "¿De qué ciencia era el Nobel que Marie Curie recibió en solitario en 1911?",
+      "opciones": [
+        "Física",
+        "Medicina",
+        "Química",
+        "Biología"
+      ],
+      "correcta": 2,
+      "explicacion": "La respuesta es «Química». DEMO: contenido de prueba que no ha pasado por el documentalista ni el verificador.",
+      "dificultad": "media",
+      "afirmaciones": [
+        "A06"
+      ],
+      "diapositiva": 4,
+      "caduca": false,
+      "retirada": false
+    },
+    {
+      "id": "2026-12-22-P5",
+      "enunciado": "¿A qué debe su nombre el polonio, descubierto por Marie Curie?",
+      "opciones": [
+        "A un mineral",
+        "A Polonia",
+        "A un río",
+        "A su laboratorio"
+      ],
+      "correcta": 1,
+      "explicacion": "La respuesta es «A Polonia». DEMO: contenido de prueba que no ha pasado por el documentalista ni el verificador.",
+      "dificultad": "media",
+      "afirmaciones": [
+        "A04"
+      ],
+      "diapositiva": 9,
+      "caduca": false,
+      "retirada": false
+    },
+    {
+      "id": "2026-12-22-P6",
+      "enunciado": "¿Qué mineral de uranio trataron los Curie para aislar el radio?",
+      "opciones": [
+        "Bauxita",
+        "Pirita",
+        "Pechblenda",
+        "Casiterita"
+      ],
+      "correcta": 2,
+      "explicacion": "La respuesta es «Pechblenda». DEMO: contenido de prueba que no ha pasado por el documentalista ni el verificador.",
+      "dificultad": "dificil",
+      "afirmaciones": [
+        "A11"
+      ],
+      "diapositiva": 5,
+      "caduca": false,
+      "retirada": false
+    }
+  ]
+}

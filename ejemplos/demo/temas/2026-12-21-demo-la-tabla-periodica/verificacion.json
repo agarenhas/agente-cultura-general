@@ -1,0 +1,232 @@
+{
+  "tema_id": "2026-12-21-demo-la-tabla-periodica",
+  "rehacer": false,
+  "motivo_rehacer": null,
+  "polemico": true,
+  "afirmaciones": [
+    {
+      "id": "A01",
+      "veredicto": "confirmada",
+      "texto_final": "La tabla periódica ordena los elementos químicos por su número atómico y agrupa los de propiedades parecidas.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/science/periodic-table",
+        "https://www.treccani.it/enciclopedia/sistema-periodico/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A02",
+      "veredicto": "confirmada",
+      "texto_final": "Dmitri Mendeléiev presentó su sistema periódico en 1869.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/science/periodic-table",
+        "https://www.treccani.it/enciclopedia/sistema-periodico/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A03",
+      "veredicto": "confirmada",
+      "texto_final": "Mendeléiev ordenó los elementos por su masa atómica.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/science/periodic-table",
+        "https://www.treccani.it/enciclopedia/sistema-periodico/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A04",
+      "veredicto": "confirmada",
+      "texto_final": "Mendeléiev dejó huecos para elementos aún no descubiertos y predijo sus propiedades.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/science/periodic-table",
+        "https://www.treccani.it/enciclopedia/sistema-periodico/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A05",
+      "veredicto": "confirmada",
+      "texto_final": "El galio, previsto por Mendeléiev como «eka-aluminio», se descubrió en 1875.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/science/periodic-table",
+        "https://www.treccani.it/enciclopedia/sistema-periodico/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A06",
+      "veredicto": "confirmada",
+      "texto_final": "El germanio, previsto como «eka-silicio», se descubrió en 1886.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/science/periodic-table",
+        "https://www.treccani.it/enciclopedia/sistema-periodico/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A07",
+      "veredicto": "confirmada",
+      "texto_final": "Lothar Meyer publicó en 1870 una tabla parecida, elaborada de forma independiente.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/science/periodic-table",
+        "https://www.treccani.it/enciclopedia/sistema-periodico/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A08",
+      "veredicto": "confirmada",
+      "texto_final": "En 1882 la Royal Society concedió la Medalla Davy a Mendeléiev y a Meyer.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/science/periodic-table",
+        "https://www.treccani.it/enciclopedia/sistema-periodico/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A09",
+      "veredicto": "confirmada",
+      "texto_final": "Henry Moseley mostró en 1913 que el orden correcto lo da el número atómico.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/science/periodic-table",
+        "https://www.treccani.it/enciclopedia/sistema-periodico/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A10",
+      "veredicto": "confirmada",
+      "texto_final": "Lavoisier publicó en 1789 una lista de 33 sustancias simples.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/science/periodic-table",
+        "https://www.treccani.it/enciclopedia/sistema-periodico/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A11",
+      "veredicto": "confirmada",
+      "texto_final": "En 1869 se conocían 63 elementos.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/science/periodic-table",
+        "https://www.treccani.it/enciclopedia/sistema-periodico/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A12",
+      "veredicto": "confirmada",
+      "texto_final": "La tabla tiene hoy 118 elementos confirmados.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/science/periodic-table",
+        "https://www.treccani.it/enciclopedia/sistema-periodico/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A13",
+      "veredicto": "corregida",
+      "texto_final": "En 2016 la IUPAC aprobó los nombres de los elementos 113, 115, 117 y 118.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/science/periodic-table",
+        "https://www.treccani.it/enciclopedia/sistema-periodico/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": "Las fuentes no dicen que completaran el periodo en esa fecha."
+    },
+    {
+      "id": "A14",
+      "veredicto": "confirmada",
+      "texto_final": "Las columnas de la tabla se llaman grupos y las filas, periodos.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/science/periodic-table",
+        "https://www.treccani.it/enciclopedia/sistema-periodico/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A15",
+      "veredicto": "confirmada",
+      "texto_final": "Muchos historiadores dan la prioridad a Mendeléiev porque sus predicciones se cumplieron.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/science/periodic-table",
+        "https://www.treccani.it/enciclopedia/sistema-periodico/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A16",
+      "veredicto": "confirmada",
+      "texto_final": "Otros sostienen que Meyer merece un reconocimiento parecido porque llegó casi a la vez a una ordenación similar.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/science/periodic-table",
+        "https://www.treccani.it/enciclopedia/sistema-periodico/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A17",
+      "veredicto": "confirmada",
+      "texto_final": "Mendeléiev era profesor de química en la Universidad de San Petersburgo.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/science/periodic-table",
+        "https://www.treccani.it/enciclopedia/sistema-periodico/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A18",
+      "veredicto": "confirmada",
+      "texto_final": "Meyer fue químico alemán y profesor en la Universidad de Tubinga.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/science/periodic-table",
+        "https://www.treccani.it/enciclopedia/sistema-periodico/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A19",
+      "veredicto": "confirmada",
+      "texto_final": "El elemento 101 se llama mendelevio en honor a Mendeléiev.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/science/periodic-table",
+        "https://www.treccani.it/enciclopedia/sistema-periodico/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A20",
+      "veredicto": "descartada",
+      "texto_final": "",
+      "paginas_abiertas": [
+        "https://www.britannica.com/science/periodic-table",
+        "https://www.treccani.it/enciclopedia/sistema-periodico/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": "Ninguna fuente de la lista lo sostiene; es una anécdota sin respaldo."
+    }
+  ],
+  "neutralidad": {
+    "veredicto": "correcta",
+    "notas": []
+  }
+}

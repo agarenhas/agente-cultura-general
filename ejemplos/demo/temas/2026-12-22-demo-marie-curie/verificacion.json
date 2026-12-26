@@ -1,0 +1,188 @@
+{
+  "tema_id": "2026-12-22-demo-marie-curie",
+  "rehacer": false,
+  "motivo_rehacer": null,
+  "polemico": false,
+  "afirmaciones": [
+    {
+      "id": "A01",
+      "veredicto": "confirmada",
+      "texto_final": "Marie Curie nació en Varsovia en 1867.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/biography/Marie-Curie",
+        "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A02",
+      "veredicto": "confirmada",
+      "texto_final": "Se trasladó a París en 1891 para estudiar en la Sorbona.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/biography/Marie-Curie",
+        "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A03",
+      "veredicto": "confirmada",
+      "texto_final": "En 1898 descubrió con Pierre Curie el polonio y el radio.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/biography/Marie-Curie",
+        "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A04",
+      "veredicto": "confirmada",
+      "texto_final": "Llamó polonio al primero de esos elementos en honor a Polonia, su país natal.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/biography/Marie-Curie",
+        "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A05",
+      "veredicto": "confirmada",
+      "texto_final": "Recibió el Nobel de Física en 1903, compartido con Pierre Curie y Henri Becquerel.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/biography/Marie-Curie",
+        "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A06",
+      "veredicto": "confirmada",
+      "texto_final": "Recibió el Nobel de Química en 1911, en solitario.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/biography/Marie-Curie",
+        "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A07",
+      "veredicto": "confirmada",
+      "texto_final": "Fue la primera mujer que ganó un premio Nobel.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/biography/Marie-Curie",
+        "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A08",
+      "veredicto": "corregida",
+      "texto_final": "Es la única persona con el Nobel en dos ciencias distintas: Física y Química.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/biography/Marie-Curie",
+        "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": "Precisa cuáles son las dos ciencias."
+    },
+    {
+      "id": "A09",
+      "veredicto": "confirmada",
+      "texto_final": "Henri Becquerel descubrió la radiactividad en 1896.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/biography/Marie-Curie",
+        "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A10",
+      "veredicto": "confirmada",
+      "texto_final": "Marie Curie acuñó el término «radiactividad».",
+      "paginas_abiertas": [
+        "https://www.britannica.com/biography/Marie-Curie",
+        "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A11",
+      "veredicto": "confirmada",
+      "texto_final": "Para aislar el radio trataron toneladas de pechblenda, un mineral de uranio.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/biography/Marie-Curie",
+        "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A12",
+      "veredicto": "confirmada",
+      "texto_final": "Separaban el mineral en fracciones químicas y medían su radiactividad con un electrómetro.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/biography/Marie-Curie",
+        "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A13",
+      "veredicto": "confirmada",
+      "texto_final": "La radiactividad de cada fracción indicaba dónde se concentraban los elementos nuevos.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/biography/Marie-Curie",
+        "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A14",
+      "veredicto": "confirmada",
+      "texto_final": "Murió en 1934 de una anemia aplásica atribuida a la exposición a la radiación.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/biography/Marie-Curie",
+        "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A15",
+      "veredicto": "confirmada",
+      "texto_final": "El polonio y el radio ocuparon huecos de la tabla periódica.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/biography/Marie-Curie",
+        "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A16",
+      "veredicto": "confirmada",
+      "texto_final": "En la fotografía, Marie y Pierre Curie aparecen en su laboratorio con el aparato que medía la radiactividad.",
+      "paginas_abiertas": [
+        "https://www.britannica.com/biography/Marie-Curie",
+        "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    }
+  ],
+  "neutralidad": {
+    "veredicto": "correcta",
+    "notas": []
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "tema_id": "2026-12-21-demo-la-tabla-periodica",
+  "preguntas": [
+    {
+      "id": "2026-12-21-P1",
+      "enunciado": "¿En qué año presentó Mendeléiev su sistema periódico?",
+      "opciones": [
+        "1789",
+        "1869",
+        "1913",
+        "1886"
+      ],
+      "correcta": 1,
+      "explicacion": "La respuesta es «1869». DEMO: contenido de prueba que no ha pasado por el documentalista ni el verificador.",
+      "dificultad": "facil",
+      "afirmaciones": [
+        "A02"
+      ],
+      "diapositiva": 3,
+      "caduca": false,
+      "retirada": false
+    },
+    {
+      "id": "2026-12-21-P2",
+      "enunciado": "¿Qué criterio usó Mendeléiev para ordenar los elementos en su tabla?",
+      "opciones": [
+        "El número atómico",
+        "La masa atómica",
+        "La densidad",
+        "El año de descubrimiento"
+      ],
+      "correcta": 1,
+      "explicacion": "La respuesta es «La masa atómica». DEMO: contenido de prueba que no ha pasado por el documentalista ni el verificador.",
+      "dificultad": "media",
+      "afirmaciones": [
+        "A03"
+      ],
+      "diapositiva": 2,
+      "caduca": false,
+      "retirada": false
+    },
+    {
+      "id": "2026-12-21-P3",
+      "enunciado": "¿Qué elemento, previsto por Mendeléiev como «eka-aluminio», se descubrió en 1875?",
+      "opciones": [
+        "El germanio",
+        "El escandio",
+        "El galio",
+        "El radio"
+      ],
+      "correcta": 2,
+      "explicacion": "La respuesta es «El galio». DEMO: contenido de prueba que no ha pasado por el documentalista ni el verificador.",
+      "dificultad": "media",
+      "afirmaciones": [
+        "A05"
+      ],
+      "diapositiva": 3,
+      "caduca": false,
+      "retirada": false
+    },
+    {
+      "id": "2026-12-21-P4",
+      "enunciado": "¿Quién mostró en 1913 que el orden de la tabla periódica lo da el número atómico?",
+      "opciones": [
+        "Henry Moseley",
+        "Lothar Meyer",
+        "Antoine Lavoisier",
+        "Ernest Rutherford"
+      ],
+      "correcta": 0,
+      "explicacion": "La respuesta es «Henry Moseley». DEMO: contenido de prueba que no ha pasado por el documentalista ni el verificador.",
+      "dificultad": "dificil",
+      "afirmaciones": [
+        "A09"
+      ],
+      "diapositiva": 3,
+      "caduca": false,
+      "retirada": false
+    },
+    {
+      "id": "2026-12-21-P5",
+      "enunciado": "¿Qué químico alemán publicó en 1870 una tabla periódica parecida a la de Mendeléiev?",
+      "opciones": [
+        "Robert Bunsen",
+        "Lothar Meyer",
+        "Fritz Haber",
+        "August Kekulé"
+      ],
+      "correcta": 1,
+      "explicacion": "La respuesta es «Lothar Meyer». DEMO: contenido de prueba que no ha pasado por el documentalista ni el verificador.",
+      "dificultad": "facil",
+      "afirmaciones": [
+        "A07"
+      ],
+      "diapositiva": 5,
+      "caduca": false,
+      "retirada": false
+    },
+    {
+      "id": "2026-12-21-P6",
+      "enunciado": "En la tabla periódica, ¿cómo se llaman las columnas?",
+      "opciones": [
+        "Periodos",
+        "Series",
+        "Bloques",
+        "Grupos"
+      ],
+      "correcta": 3,
+      "explicacion": "La respuesta es «Grupos». DEMO: contenido de prueba que no ha pasado por el documentalista ni el verificador.",
+      "dificultad": "media",
+      "afirmaciones": [
+        "A14"
+      ],
+      "diapositiva": 2,
+      "caduca": false,
+      "retirada": false
+    }
+  ]
+}

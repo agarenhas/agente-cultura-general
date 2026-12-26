@@ -22,9 +22,20 @@ build-backend = "setuptools.build_meta"
 [tool.setuptools.packages.find]
 where = ["src"]
 
+[tool.setuptools.package-data]
+cultura = ["py.typed", "plantillas/*.html", "estaticos/*"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["src"]
+
+[tool.mypy]
+strict = true
+
+# python-pptx trae tipos a medias que no casan con su uso documentado.
+[[tool.mypy.overrides]]
+module = ["pptx", "pptx.*"]
+follow_imports = "skip"
 
 [tool.ruff]
 line-length = 100

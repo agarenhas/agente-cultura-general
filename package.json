@@ -1,0 +1,13 @@
+{
+  "name": "cultura-general-web",
+  "private": true,
+  "description": "JavaScript de terceros que se copia a sitio/. Versiones fijas, sin empaquetador.",
+  "dependencies": {
+    "@fontsource-variable/archivo": "6.0.0",
+    "@fontsource-variable/source-serif-4": "6.0.0",
+    "es-atlas": "0.6.0",
+    "minisearch": "7.3.0",
+    "reveal.js": "6.0.2",
+    "world-atlas": "2.0.2"
+  }
+}

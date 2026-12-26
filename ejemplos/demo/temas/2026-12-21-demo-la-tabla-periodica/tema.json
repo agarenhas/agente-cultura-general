@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-21-demo-la-tabla-periodica",
+  "numero": 1,
+  "fecha": "2026-12-21",
+  "catalogo_id": "global-ciencia-demo-1",
+  "titulo": "DEMO · La tabla periódica",
+  "pregunta": "¿Cómo se ordenan los elementos químicos?",
+  "qid": "Q10693",
+  "ambito": "global",
+  "categoria": "ciencia",
+  "prob_ambito": 0.06,
+  "prob_categoria": 0.11,
+  "semilla": 1,
+  "version_pesos": "demo0001"
+}

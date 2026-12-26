@@ -141,6 +141,35 @@ def orden_dominios(args: argparse.Namespace, config: Config) -> int:
     return 0
 
 
+def orden_imagen(args: argparse.Namespace, config: Config) -> int:
+    import json
+
+    from cultura.commons import ImagenNoValida, descargar
+    from cultura.repositorio import repositorio
+
+    carpeta = args.datos / "temas" / args.tema
+    if not (carpeta / "tema.json").exists():
+        print(f"No existe el tema {args.tema}")
+        return 1
+    archivo = f"medios/{args.clave.lower()}.jpg"
+    try:
+        metadatos = descargar(args.archivo, carpeta / archivo, repositorio())
+    except ImagenNoValida as error:
+        print(f"No vale: {error}")
+        return 1
+    entrada = {
+        "clave": args.clave,
+        "archivo": archivo,
+        "alt": args.alt or metadatos.descripcion,
+        "autor": metadatos.autor,
+        "licencia": metadatos.licencia,
+        "enlace": metadatos.enlace,
+    }
+    print("Guardada. Añade esto a `imagenes` en presentacion.json (revisa el alt):")
+    print(json.dumps(entrada, ensure_ascii=False, indent=2))
+    return 0
+
+
 def orden_construir(args: argparse.Namespace, config: Config) -> int:
     from cultura.construir import construir_sitio
 
@@ -190,6 +219,13 @@ def crear_parser() -> argparse.ArgumentParser:
         help="dirección absoluta del sitio; en Actions la da configure-pages",
     )
     p.set_defaults(funcion=orden_construir)
+
+    p = ordenes.add_parser("imagen", help="descarga una imagen de Commons con su licencia")
+    p.add_argument("--tema", required=True)
+    p.add_argument("--clave", required=True, help="I1, I2…")
+    p.add_argument("--archivo", required=True, help="título en Commons, p. ej. File:Ejemplo.jpg")
+    p.add_argument("--alt", help="texto alternativo")
+    p.set_defaults(funcion=orden_imagen)
 
     p = ordenes.add_parser("test", help="sortea el test de la semana")
     p.add_argument("--fecha")

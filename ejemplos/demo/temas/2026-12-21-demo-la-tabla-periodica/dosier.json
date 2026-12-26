@@ -1,0 +1,555 @@
+{
+  "tema_id": "2026-12-21-demo-la-tabla-periodica",
+  "pregunta_guia": "¿Cómo se ordenan los elementos químicos?",
+  "polemico": true,
+  "afirmaciones": [
+    {
+      "id": "A01",
+      "texto": "La tabla periódica ordena los elementos químicos por su número atómico y agrupa los de propiedades parecidas.",
+      "tipo": "definicion",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/science/periodic-table",
+          "titulo": "Periodic table",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/sistema-periodico/",
+          "titulo": "Sistema periodico",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    },
+    {
+      "id": "A02",
+      "texto": "Dmitri Mendeléiev presentó su sistema periódico en 1869.",
+      "tipo": "fecha",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/science/periodic-table",
+          "titulo": "Periodic table",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/sistema-periodico/",
+          "titulo": "Sistema periodico",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    },
+    {
+      "id": "A03",
+      "texto": "Mendeléiev ordenó los elementos por su masa atómica.",
+      "tipo": "hecho",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/science/periodic-table",
+          "titulo": "Periodic table",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/sistema-periodico/",
+          "titulo": "Sistema periodico",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    },
+    {
+      "id": "A04",
+      "texto": "Mendeléiev dejó huecos para elementos aún no descubiertos y predijo sus propiedades.",
+      "tipo": "hecho",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/science/periodic-table",
+          "titulo": "Periodic table",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/sistema-periodico/",
+          "titulo": "Sistema periodico",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    },
+    {
+      "id": "A05",
+      "texto": "El galio, previsto por Mendeléiev como «eka-aluminio», se descubrió en 1875.",
+      "tipo": "fecha",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/science/periodic-table",
+          "titulo": "Periodic table",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/sistema-periodico/",
+          "titulo": "Sistema periodico",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    },
+    {
+      "id": "A06",
+      "texto": "El germanio, previsto como «eka-silicio», se descubrió en 1886.",
+      "tipo": "fecha",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/science/periodic-table",
+          "titulo": "Periodic table",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/sistema-periodico/",
+          "titulo": "Sistema periodico",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    },
+    {
+      "id": "A07",
+      "texto": "Lothar Meyer publicó en 1870 una tabla parecida, elaborada de forma independiente.",
+      "tipo": "hecho",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/science/periodic-table",
+          "titulo": "Periodic table",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/sistema-periodico/",
+          "titulo": "Sistema periodico",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    },
+    {
+      "id": "A08",
+      "texto": "En 1882 la Royal Society concedió la Medalla Davy a Mendeléiev y a Meyer.",
+      "tipo": "fecha",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/science/periodic-table",
+          "titulo": "Periodic table",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/sistema-periodico/",
+          "titulo": "Sistema periodico",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    },
+    {
+      "id": "A09",
+      "texto": "Henry Moseley mostró en 1913 que el orden correcto lo da el número atómico.",
+      "tipo": "fecha",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/science/periodic-table",
+          "titulo": "Periodic table",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/sistema-periodico/",
+          "titulo": "Sistema periodico",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    },
+    {
+      "id": "A10",
+      "texto": "Lavoisier publicó en 1789 una lista de 33 sustancias simples.",
+      "tipo": "cifra",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/science/periodic-table",
+          "titulo": "Periodic table",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/sistema-periodico/",
+          "titulo": "Sistema periodico",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ],
+      "cifra": {
+        "valor": 33,
+        "unidad": "sustancias simples",
+        "anio": 1789
+      }
+    },
+    {
+      "id": "A11",
+      "texto": "En 1869 se conocían 63 elementos.",
+      "tipo": "cifra",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/science/periodic-table",
+          "titulo": "Periodic table",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/sistema-periodico/",
+          "titulo": "Sistema periodico",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ],
+      "cifra": {
+        "valor": 63,
+        "unidad": "elementos",
+        "anio": 1869
+      }
+    },
+    {
+      "id": "A12",
+      "texto": "La tabla tiene hoy 118 elementos confirmados.",
+      "tipo": "cifra",
+      "nucleo": true,
+      "caduca": true,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/science/periodic-table",
+          "titulo": "Periodic table",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/sistema-periodico/",
+          "titulo": "Sistema periodico",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ],
+      "cifra": {
+        "valor": 118,
+        "unidad": "elementos",
+        "anio": 2016
+      }
+    },
+    {
+      "id": "A13",
+      "texto": "En 2016 la IUPAC aprobó los nombres de los elementos 113, 115, 117 y 118, que completaron el séptimo periodo.",
+      "tipo": "fecha",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/science/periodic-table",
+          "titulo": "Periodic table",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/sistema-periodico/",
+          "titulo": "Sistema periodico",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    },
+    {
+      "id": "A14",
+      "texto": "Las columnas de la tabla se llaman grupos y las filas, periodos.",
+      "tipo": "definicion",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/science/periodic-table",
+          "titulo": "Periodic table",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/sistema-periodico/",
+          "titulo": "Sistema periodico",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    },
+    {
+      "id": "A15",
+      "texto": "Muchos historiadores dan la prioridad a Mendeléiev porque sus predicciones se cumplieron.",
+      "tipo": "interpretacion",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/science/periodic-table",
+          "titulo": "Periodic table",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/sistema-periodico/",
+          "titulo": "Sistema periodico",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    },
+    {
+      "id": "A16",
+      "texto": "Otros sostienen que Meyer merece un reconocimiento parecido porque llegó casi a la vez a una ordenación similar.",
+      "tipo": "interpretacion",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/science/periodic-table",
+          "titulo": "Periodic table",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/sistema-periodico/",
+          "titulo": "Sistema periodico",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    },
+    {
+      "id": "A17",
+      "texto": "Mendeléiev era profesor de química en la Universidad de San Petersburgo.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/science/periodic-table",
+          "titulo": "Periodic table",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/sistema-periodico/",
+          "titulo": "Sistema periodico",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    },
+    {
+      "id": "A18",
+      "texto": "Meyer fue químico alemán y profesor en la Universidad de Tubinga.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/science/periodic-table",
+          "titulo": "Periodic table",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/sistema-periodico/",
+          "titulo": "Sistema periodico",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    },
+    {
+      "id": "A19",
+      "texto": "El elemento 101 se llama mendelevio en honor a Mendeléiev.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/science/periodic-table",
+          "titulo": "Periodic table",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/sistema-periodico/",
+          "titulo": "Sistema periodico",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    },
+    {
+      "id": "A20",
+      "texto": "Mendeléiev vio la tabla completa en un sueño.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.britannica.com/science/periodic-table",
+          "titulo": "Periodic table",
+          "editor": "Encyclopaedia Britannica",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/sistema-periodico/",
+          "titulo": "Sistema periodico",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-20",
+          "apoyo": "Lo cuenta la página, resumido aquí."
+        }
+      ]
+    }
+  ],
+  "posturas": [
+    {
+      "quien": "Quienes dan la prioridad a Mendeléiev",
+      "que_sostiene": "Sus predicciones del galio y el germanio demostraron el valor de su tabla.",
+      "argumentos": [
+        "Dejó huecos y acertó las propiedades."
+      ],
+      "afirmaciones": [
+        "A15",
+        "A04",
+        "A05",
+        "A06"
+      ]
+    },
+    {
+      "quien": "Quienes reivindican también a Meyer",
+      "que_sostiene": "Llegó casi a la vez y por su cuenta a una ordenación muy parecida.",
+      "argumentos": [
+        "La Royal Society premió a los dos."
+      ],
+      "afirmaciones": [
+        "A16",
+        "A07",
+        "A08"
+      ]
+    }
+  ],
+  "dudas": [
+    "DEMO: contenido de prueba que no ha pasado por el documentalista ni el verificador."
+  ],
+  "dominios_que_faltan": [
+    "iupac.org"
+  ]
+}
