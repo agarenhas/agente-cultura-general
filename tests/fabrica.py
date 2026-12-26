@@ -109,6 +109,13 @@ def grafo(tema_id: str = TEMA_ID) -> dict[str, Any]:
     }
 
 
+NOTAS = (
+    "Esta explicación acompaña a la diapositiva y cuenta con calma lo que en ella aparece "
+    "resumido, con frases completas y sencillas, para que cualquiera pueda seguir el hilo "
+    "sin conocer el tema de antemano."
+)
+
+
 def presentacion(tema_id: str = TEMA_ID) -> dict[str, Any]:
     return {
         "tema_id": tema_id,
@@ -122,16 +129,25 @@ def presentacion(tema_id: str = TEMA_ID) -> dict[str, Any]:
                 "afirmaciones": ["A01"],
             },
             {
+                "tipo": "contexto",
+                "titulo": "Para situarse",
+                "notas": NOTAS,
+                "afirmaciones": ["A01"],
+                "que_es": {"texto": "Un lugar de prueba.", "afirmaciones": ["A01"]},
+                "donde_y_cuando": {"texto": "En Segovia, desde el siglo I.", "afirmaciones": ["A08"]},
+                "por_que_importa": {"texto": "Sirve para comprobar.", "afirmaciones": ["A02"]},
+            },
+            {
                 "tipo": "idea_clave",
                 "titulo": "La idea",
-                "notas": "",
+                "notas": NOTAS,
                 "afirmaciones": ["A01"],
                 "frases": [{"texto": f"Frase {i}.", "afirmaciones": [f"A0{i}"]} for i in (1, 2, 3)],
             },
             {
                 "tipo": "cronologia",
                 "titulo": "Fechas",
-                "notas": "",
+                "notas": NOTAS,
                 "afirmaciones": ["A03"],
                 "hitos": [
                     {"cuando": str(1900 + i), "que": f"Hito {i}", "afirmaciones": ["A03"]}
@@ -141,7 +157,7 @@ def presentacion(tema_id: str = TEMA_ID) -> dict[str, Any]:
             {
                 "tipo": "cifras",
                 "titulo": "Números",
-                "notas": "",
+                "notas": NOTAS,
                 "afirmaciones": ["A05"],
                 "cifras": [
                     {
@@ -157,14 +173,14 @@ def presentacion(tema_id: str = TEMA_ID) -> dict[str, Any]:
             {
                 "tipo": "proceso",
                 "titulo": "Pasos",
-                "notas": "",
+                "notas": NOTAS,
                 "afirmaciones": ["A07"],
                 "pasos": [{"texto": f"Paso {i}", "afirmaciones": ["A07"]} for i in range(3)],
             },
             {
                 "tipo": "mapa",
                 "titulo": "Dónde",
-                "notas": "",
+                "notas": NOTAS,
                 "afirmaciones": ["A08"],
                 "region": "espana",
                 "lugares": [
@@ -174,7 +190,7 @@ def presentacion(tema_id: str = TEMA_ID) -> dict[str, Any]:
             {
                 "tipo": "resumen",
                 "titulo": "Para recordar",
-                "notas": "",
+                "notas": NOTAS,
                 "afirmaciones": ["A01"],
                 "puntos": [{"texto": f"Punto {i}.", "afirmaciones": ["A09"]} for i in range(5)],
             },

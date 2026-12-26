@@ -55,7 +55,8 @@ MAX_BYTES_IMAGENES_TEMA = int(1.2 * 1024 * 1024)
 PATRON_LICENCIA = re.compile(
     r"^(Dominio público|CC0( 1\.0)?|CC BY( [1-4]\.0)?|CC BY-SA( [1-4]\.0)?)$"
 )
-TIPOS_FIJOS = ("portada", "idea_clave", "resumen")
+TIPOS_FIJOS = ("portada", "contexto", "idea_clave", "resumen")
+ORDEN_INICIAL = ["portada", "contexto", "idea_clave"]
 DIFERENCIA_MAXIMA_POSTURAS = 0.25
 SIMILITUD_MAXIMA_PREGUNTAS = 0.9
 COMODINES = ("todas las anteriores", "ninguna de las anteriores")
@@ -204,7 +205,7 @@ def palabras_visibles(presentacion: Presentacion, grafo: Grafo | None) -> list[i
 def v06_estructura(
     presentacion: Presentacion, limites: ConfigPresentacion, grafo: Grafo | None = None
 ) -> list[str]:
-    """Número de diapositivas, orden de las fijas y palabras por diapositiva."""
+    """Número de diapositivas, orden de las fijas, palabras por diapositiva y notas."""
     fallos = []
     tipos: list[str] = [d.tipo for d in presentacion.diapositivas]
     if not limites.min_diapositivas <= len(tipos) <= limites.max_diapositivas:
@@ -212,8 +213,10 @@ def v06_estructura(
             f"{len(tipos)} diapositivas; deben ser de {limites.min_diapositivas} "
             f"a {limites.max_diapositivas} sin contar las referencias"
         )
-    if tipos[:2] != ["portada", "idea_clave"] or tipos[-1] != "resumen":
-        fallos.append("la primera debe ser portada, la segunda idea_clave y la última resumen")
+    if tipos[: len(ORDEN_INICIAL)] != ORDEN_INICIAL or tipos[-1] != "resumen":
+        fallos.append(
+            "deben empezar por portada, contexto e idea_clave, en ese orden, y acabar en resumen"
+        )
     for fijo in TIPOS_FIJOS:
         if tipos.count(fijo) > 1:
             fallos.append(f"solo puede haber una diapositiva {fijo}")
@@ -221,6 +224,15 @@ def v06_estructura(
         if palabras > limites.max_palabras:
             fallos.append(
                 f"diapositiva {numero}: {palabras} palabras visibles; máximo {limites.max_palabras}"
+            )
+    for numero, diapositiva in enumerate(presentacion.diapositivas, start=1):
+        if diapositiva.tipo == "portada":
+            continue
+        en_notas = contar_palabras(diapositiva.notas)
+        if not limites.min_palabras_notas <= en_notas <= limites.max_palabras_notas:
+            fallos.append(
+                f"diapositiva {numero}: la explicación (notas) tiene {en_notas} palabras; "
+                f"deben ser de {limites.min_palabras_notas} a {limites.max_palabras_notas}"
             )
     return fallos
 
@@ -247,8 +259,10 @@ def v07_respaldo(presentacion: Presentacion, verificacion: Verificacion) -> list
 
 
 def v08_visuales(presentacion: Presentacion, minimo: float) -> list[str]:
-    total = len(presentacion.diapositivas)
-    visuales = sum(d.tipo in TIPOS_VISUALES for d in presentacion.diapositivas)
+    """Proporción de diapositivas visuales; la de contexto, obligatoria y de texto, no cuenta."""
+    contadas = [d for d in presentacion.diapositivas if d.tipo != "contexto"]
+    total = len(contadas)
+    visuales = sum(d.tipo in TIPOS_VISUALES for d in contadas)
     if total and visuales / total < minimo:
         return [f"{visuales} de {total} diapositivas son visuales; el mínimo es {minimo:.0%}"]
     return []

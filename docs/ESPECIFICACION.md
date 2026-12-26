@@ -6,7 +6,7 @@ Qué hay que construir y por qué. Los valores que se pueden ajustar están en `
 
 | Qué | Cuándo | Dónde |
 |---|---|---|
-| Presentación de un tema: de 7 a 10 diapositivas y una más de referencias | Cada día | `/temas/<id>/`, con descarga en PPTX |
+| Presentación de un tema: de 8 a 14 diapositivas, cada una con su explicación, y las de referencias | Cada día | `/temas/<id>/`, con descarga en PPTX |
 | Seis preguntas del tema | Cada día | Se acumulan en el banco |
 | Test de 20 preguntas | Cada domingo | `/tests/<año>-S<semana>/` |
 | Portada con el tema del día, archivo, buscador y tests | En cada publicación | `/` |
@@ -114,6 +114,10 @@ Define los modelos pydantic en `src/cultura/modelos.py` a partir de estos ejempl
   "diapositivas": [
     {"tipo": "portada", "titulo": "…", "gancho": "…", "imagen": "I1", "notas": "…",
      "afirmaciones": ["A01"]},
+    {"tipo": "contexto", "titulo": "…", "notas": "…", "afirmaciones": ["A01"],
+     "que_es": {"texto": "…", "afirmaciones": ["A01"]},
+     "donde_y_cuando": {"texto": "…", "afirmaciones": ["A02"]},
+     "por_que_importa": {"texto": "…", "afirmaciones": ["A05"]}},
     {"tipo": "cronologia", "titulo": "…", "notas": "…", "afirmaciones": ["A03", "A04"],
      "hitos": [{"cuando": "…", "que": "…", "afirmaciones": ["A03"]}]}
   ],
@@ -184,11 +188,12 @@ Esto reduce los errores; no los elimina. Por eso cada presentación lleva un enl
 
 ### Estructura
 
-De 7 a 10 diapositivas. La primera es `portada`, la segunda `idea_clave` y la última `resumen`. Después va siempre `referencias`, que no cuenta en el límite y la genera el código a partir de las fuentes de las afirmaciones usadas y de los créditos de las imágenes.
+De 8 a 14 diapositivas. La primera es `portada`, la segunda `contexto`, la tercera `idea_clave` y la última `resumen`. Después van siempre las de `referencias`, de 16 en 16, que no cuentan en el límite y las genera el código a partir de las fuentes de las afirmaciones usadas y de los créditos de las imágenes.
 
 | Tipo | Contenido | Visual |
 |---|---|---|
 | `portada` | Título, gancho e imagen | sí |
+| `contexto` | Para situarse: qué es, dónde y cuándo, y por qué importa | no |
 | `idea_clave` | La respuesta a la pregunta guía en tres frases | no |
 | `mapa` | Lugares o recorrido sobre un mapa | sí |
 | `cronologia` | De 4 a 7 hitos | sí |
@@ -203,11 +208,15 @@ De 7 a 10 diapositivas. La primera es `portada`, la segunda `idea_clave` y la ú
 | `conexiones` | Vínculos con temas anteriores | sí |
 | `resumen` | Cinco cosas para recordar | no |
 
-Como máximo 45 palabras visibles por diapositiva. Al menos el 60 % son visuales.
+Como máximo 80 palabras visibles por diapositiva, en frases completas. Al menos el 60 % son visuales, sin contar la de contexto.
+
+**Lenguaje llano.** Se escribe para alguien curioso que no sabe nada del tema: frases cortas y completas, sin jerga, y cada término técnico o nombre poco conocido se explica la primera vez que aparece.
+
+**Explicación.** Todas las diapositivas salvo la portada llevan en `notas` una explicación de 30 a 120 palabras que cuenta con calma lo que la diapositiva resume. Solo usa las afirmaciones de esa diapositiva. En la web se ve en un panel bajo la diapositiva, abierto salvo que se cierre, y en el móvil debajo de cada una; en el PPTX son las notas del orador.
 
 ### Versión web
 
-Con reveal.js: teclado, gestos en el móvil, pantalla completa, índice y versión para imprimir o guardar en PDF. Las animaciones son SVG y CSS, explican algo y se apagan con `prefers-reduced-motion`. Mapas del mundo de `world-atlas` y de España de `es-atlas`, con Canarias en su recuadro. Botones visibles: descargar PPTX, copiar enlace y avisar de un error, que abre una incidencia de GitHub con el id del tema.
+Con reveal.js: teclado, gestos en el móvil, pantalla completa, índice, panel de explicación y versión para imprimir o guardar en PDF. Las animaciones son SVG y CSS, explican algo y se apagan con `prefers-reduced-motion`. Mapas del mundo de `world-atlas` y de España de `es-atlas`, con Canarias en su recuadro. Botones visibles: descargar PPTX, copiar enlace y avisar de un error, que abre una incidencia de GitHub con el id del tema.
 
 ### Versión PPTX
 

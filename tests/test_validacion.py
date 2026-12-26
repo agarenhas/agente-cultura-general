@@ -207,18 +207,35 @@ def test_v06_numero_orden_y_palabras() -> None:
     assert "3 diapositivas" in v06_estructura(Presentacion.model_validate(corta), LIMITES)[0]
     desordenada = {**datos, "diapositivas": datos["diapositivas"][::-1]}
     assert any(
-        "primera" in f for f in v06_estructura(Presentacion.model_validate(desordenada), LIMITES)
+        "empezar" in f for f in v06_estructura(Presentacion.model_validate(desordenada), LIMITES)
     )
-    datos["diapositivas"][2]["titulo"] = "palabra " * 40
+    datos["diapositivas"][3]["titulo"] = "palabra " * 90
     assert any("palabras" in f for f in v06_estructura(Presentacion.model_validate(datos), LIMITES))
+
+
+def test_v06_contexto_en_su_sitio_y_explicacion_con_medida() -> None:
+    datos = fabrica.presentacion()
+    sin_contexto = {**datos, "diapositivas": [datos["diapositivas"][0], *datos["diapositivas"][2:]]}
+    assert any(
+        "contexto" in f
+        for f in v06_estructura(Presentacion.model_validate(sin_contexto), LIMITES)
+    )
+    datos["diapositivas"][4]["notas"] = "Muy corta."
+    fallos = v06_estructura(Presentacion.model_validate(datos), LIMITES)
+    assert any("diapositiva 5: la explicación" in f for f in fallos)
+    datos["diapositivas"][4]["notas"] = "palabra " * (LIMITES.max_palabras_notas + 1)
+    assert any("explicación" in f for f in v06_estructura(Presentacion.model_validate(datos), LIMITES))
+    datos["diapositivas"][4]["notas"] = fabrica.NOTAS
+    datos["diapositivas"][0]["notas"] = ""  # la portada no la necesita
+    assert v06_estructura(Presentacion.model_validate(datos), LIMITES) == []
 
 
 def test_v07_dato_sin_respaldo_o_descartado() -> None:
     verificacion = Verificacion.model_validate(fabrica.verificacion())
     datos = fabrica.presentacion()
     assert v07_respaldo(Presentacion.model_validate(datos), verificacion) == []
-    datos["diapositivas"][2]["hitos"][0]["afirmaciones"] = []
-    datos["diapositivas"][3]["afirmaciones"] = ["A99"]
+    datos["diapositivas"][3]["hitos"][0]["afirmaciones"] = []
+    datos["diapositivas"][4]["afirmaciones"] = ["A99"]
     fallos = v07_respaldo(Presentacion.model_validate(datos), verificacion)
     assert any("elemento 1" in f for f in fallos)
     assert any("A99" in f for f in fallos)
@@ -239,13 +256,13 @@ def test_v08_proporcion_visual() -> None:
         "se_cree": {"texto": "x", "afirmaciones": ["A01"]},
         "se_sabe": {"texto": "y", "afirmaciones": ["A02"]},
     }
-    datos["diapositivas"][2:5] = [mito, mito, mito]
+    datos["diapositivas"][3:6] = [mito, mito, mito]
     assert v08_visuales(Presentacion.model_validate(datos), 0.6)
 
 
 def test_un_solo_destacado() -> None:
     datos = fabrica.presentacion()
-    datos["diapositivas"][3]["cifras"][1]["destacado"] = True
+    datos["diapositivas"][4]["cifras"][1]["destacado"] = True
     with pytest.raises(ValueError, match="un solo elemento"):
         Presentacion.model_validate(datos)
 

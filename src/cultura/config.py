@@ -34,6 +34,8 @@ class ConfigPresentacion(Estricto):
     min_diapositivas: int
     max_diapositivas: int
     max_palabras: int
+    min_palabras_notas: int
+    max_palabras_notas: int
     min_proporcion_visual: float
 
 

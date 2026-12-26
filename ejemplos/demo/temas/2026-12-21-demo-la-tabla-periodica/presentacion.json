@@ -12,13 +12,39 @@
       ]
     },
     {
+      "tipo": "contexto",
+      "titulo": "Para situarse",
+      "notas": "La tabla periódica ordena los elementos químicos por su número atómico y agrupa los de propiedades parecidas. Dmitri Mendeléiev presentó su sistema periódico en 1869. Mendeléiev ordenó los elementos por su masa atómica.",
+      "afirmaciones": [
+        "A01"
+      ],
+      "que_es": {
+        "texto": "La tabla periódica ordena los elementos químicos por su número atómico y agrupa los de propiedades parecidas.",
+        "afirmaciones": [
+          "A01"
+        ]
+      },
+      "donde_y_cuando": {
+        "texto": "Dmitri Mendeléiev presentó su sistema periódico en 1869.",
+        "afirmaciones": [
+          "A02"
+        ]
+      },
+      "por_que_importa": {
+        "texto": "Mendeléiev ordenó los elementos por su masa atómica.",
+        "afirmaciones": [
+          "A03"
+        ]
+      }
+    },
+    {
       "tipo": "idea_clave",
       "titulo": "Una tabla que predecía",
       "afirmaciones": [
         "A01",
         "A04"
       ],
-      "notas": "La tabla no solo ordena: anticipa lo que falta.",
+      "notas": "La tabla periódica ordena los elementos químicos por su número atómico y agrupa los de propiedades parecidas. Mendeléiev dejó huecos para elementos aún no descubiertos y predijo sus propiedades. Dmitri Mendeléiev presentó su sistema periódico en 1869. El galio, previsto por Mendeléiev como «eka-aluminio», se descubrió en 1875. El germanio, previsto como «eka-silicio», se descubrió en 1886.",
       "frases": [
         {
           "texto": "Ordena los elementos por número atómico y agrupa los parecidos.",
@@ -49,7 +75,7 @@
         "A10",
         "A12"
       ],
-      "notas": "Lavoisier todavía incluía en su lista la luz y el calórico.",
+      "notas": "Lavoisier publicó en 1789 una lista de 33 sustancias simples. La tabla tiene hoy 118 elementos confirmados. Dmitri Mendeléiev presentó su sistema periódico en 1869. El galio, previsto por Mendeléiev como «eka-aluminio», se descubrió en 1875. El germanio, previsto como «eka-silicio», se descubrió en 1886. Henry Moseley mostró en 1913 que el orden correcto lo da el número atómico. En 2016 la IUPAC aprobó los nombres de los elementos 113, 115, 117 y 118.",
       "hitos": [
         {
           "cuando": "1789",
@@ -107,7 +133,7 @@
         "A11",
         "A12"
       ],
-      "notas": "",
+      "notas": "Lavoisier publicó en 1789 una lista de 33 sustancias simples. En 1869 se conocían 63 elementos. La tabla tiene hoy 118 elementos confirmados. La tabla periódica ordena los elementos químicos por su número atómico y agrupa los de propiedades parecidas.",
       "puntos": [
         {
           "etiqueta": "1789",
@@ -140,7 +166,7 @@
         "A02",
         "A07"
       ],
-      "notas": "",
+      "notas": "Dmitri Mendeléiev presentó su sistema periódico en 1869. Lothar Meyer publicó en 1870 una tabla parecida, elaborada de forma independiente. Mendeléiev era profesor de química en la Universidad de San Petersburgo. Meyer fue químico alemán y profesor en la Universidad de Tubinga.",
       "fichas": [
         {
           "nombre": "Dmitri Mendeléiev",
@@ -168,7 +194,7 @@
         "A02",
         "A07"
       ],
-      "notas": "",
+      "notas": "Dmitri Mendeléiev presentó su sistema periódico en 1869. Lothar Meyer publicó en 1870 una tabla parecida, elaborada de forma independiente. Mendeléiev dejó huecos para elementos aún no descubiertos y predijo sus propiedades. En 1882 la Royal Society concedió la Medalla Davy a Mendeléiev y a Meyer. El elemento 101 se llama mendelevio en honor a Mendeléiev.",
       "columnas": [
         "Mendeléiev",
         "Meyer"
@@ -224,7 +250,7 @@
         "A15",
         "A16"
       ],
-      "notas": "",
+      "notas": "Muchos historiadores dan la prioridad a Mendeléiev porque sus predicciones se cumplieron. Otros sostienen que Meyer merece un reconocimiento parecido porque llegó casi a la vez a una ordenación similar. El galio, previsto por Mendeléiev como «eka-aluminio», se descubrió en 1875. El germanio, previsto como «eka-silicio», se descubrió en 1886. Lothar Meyer publicó en 1870 una tabla parecida, elaborada de forma independiente.",
       "posturas": [
         {
           "quien": "Quienes priorizan a Mendeléiev",
@@ -251,7 +277,7 @@
       "afirmaciones": [
         "A01"
       ],
-      "notas": "",
+      "notas": "La tabla periódica ordena los elementos químicos por su número atómico y agrupa los de propiedades parecidas. Henry Moseley mostró en 1913 que el orden correcto lo da el número atómico. Dmitri Mendeléiev presentó su sistema periódico en 1869. Mendeléiev dejó huecos para elementos aún no descubiertos y predijo sus propiedades. Lothar Meyer publicó en 1870 una tabla parecida, elaborada de forma independiente. La tabla tiene hoy 118 elementos confirmados.",
       "puntos": [
         {
           "texto": "Ordena por número atómico.",

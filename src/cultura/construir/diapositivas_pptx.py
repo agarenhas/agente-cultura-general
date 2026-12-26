@@ -33,6 +33,7 @@ from cultura.modelos import (
     Cifras,
     Comparativa,
     Conexiones,
+    Contexto,
     Cronologia,
     Diapositiva,
     Fichas,
@@ -224,7 +225,14 @@ def _lista_numerada(lienzo: Lienzo, textos: Sequence[str], y: float, tamano: flo
 def dibujar(lienzo: Lienzo, d: Diapositiva, vista: VistaTema, carpeta_tema: Path, base_url: str) -> None:
     ancho_cuerpo = ANCHO - 2 * MARGEN
     sala = lienzo.sala
-    if isinstance(d, IdeaClave):
+    if isinstance(d, Contexto):
+        for indice, (etiqueta, parte) in enumerate(d.partes()):
+            arriba = 260 + indice * 185
+            lienzo.rectangulo(MARGEN, arriba, ancho_cuerpo, 2, lienzo.secundario)
+            lienzo.texto_en(MARGEN, arriba + 16, 300, 40, [etiqueta.upper()], 24, negrita=True,
+                            titular=True, tono=sala)
+            lienzo.texto_en(MARGEN + 340, arriba + 12, ancho_cuerpo - 340, 165, [parte.texto], 30)
+    elif isinstance(d, IdeaClave):
         _lista_numerada(lienzo, [f.texto for f in d.frases], 260, 38, 150)
     elif isinstance(d, Resumen):
         _lista_numerada(lienzo, [p.texto for p in d.puntos], 255, 34, 104)

@@ -52,7 +52,32 @@
     });
     reveal.initialize().then(() => {
       reveal.getSlidesElement().setAttribute("tabindex", "-1");
+      mostrarExplicacion();
     });
+    reveal.on("slidechanged", mostrarExplicacion);
+  }
+
+  // Panel bajo la diapositiva con su explicación (las notas). Abierto salvo que se haya cerrado.
+  const panel = document.getElementById("explicacion");
+  const botonExplicacion = document.querySelector('[data-accion="explicacion"]');
+  const CLAVE_EXPLICACION = "cultura:explicacion";
+
+  function explicacionAbierta() {
+    try {
+      return localStorage.getItem(CLAVE_EXPLICACION) !== "cerrada";
+    } catch {
+      return true;
+    }
+  }
+
+  function mostrarExplicacion() {
+    if (!reveal || !panel) return;
+    const notas = reveal.getCurrentSlide()?.querySelector("aside.notes p:last-child");
+    const abierta = explicacionAbierta();
+    if (botonExplicacion) botonExplicacion.setAttribute("aria-pressed", String(abierta));
+    panel.textContent = notas ? notas.textContent : "";
+    panel.hidden = imprimir || !abierta || !notas;
+    reveal.layout();
   }
 
   movilVertical.addEventListener("change", () => {
@@ -92,7 +117,14 @@
     const accion = boton.dataset.accion;
     if (accion === "imprimir") return; // el enlace abre ?view=print
     evento.preventDefault();
-    if (accion === "indice" || accion === "correcciones") {
+    if (accion === "explicacion") {
+      try {
+        localStorage.setItem(CLAVE_EXPLICACION, explicacionAbierta() ? "cerrada" : "abierta");
+      } catch {
+        // sin almacenamiento, el botón no recuerda la elección
+      }
+      mostrarExplicacion();
+    } else if (accion === "indice" || accion === "correcciones") {
       dialogos[accion].showModal();
     } else if (accion === "pantalla") {
       const objetivo = document.documentElement;

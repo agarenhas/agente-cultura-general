@@ -302,6 +302,28 @@ class IdeaClave(DiapositivaBase):
         return list(self.frases)
 
 
+class Contexto(DiapositivaBase):
+    """Para situarse: qué es, dónde y cuándo, y por qué importa."""
+
+    tipo: Literal["contexto"]
+    que_es: Texto
+    donde_y_cuando: Texto
+    por_que_importa: Texto
+
+    def partes(self) -> list[tuple[str, Texto]]:
+        return [
+            ("Qué es", self.que_es),
+            ("Dónde y cuándo", self.donde_y_cuando),
+            ("Por qué importa", self.por_que_importa),
+        ]
+
+    def textos_visibles(self) -> list[str]:
+        return [self.titulo, *(texto.texto for _, texto in self.partes())]
+
+    def elementos(self) -> list[ConFuentes]:
+        return [texto for _, texto in self.partes()]
+
+
 class Mapa(DiapositivaBase):
     tipo: Literal["mapa"]
     region: Literal["mundo", "europa", "espana"]
@@ -474,6 +496,7 @@ class Resumen(DiapositivaBase):
 
 Diapositiva = Annotated[
     Portada
+    | Contexto
     | IdeaClave
     | Mapa
     | Cronologia
