@@ -1,0 +1,117 @@
+{% extends "base.html" %}
+{% block titulo %}Una pieza al día{% endblock %}
+{% block cabeza %}
+<link rel="stylesheet" href="{{ raiz }}estaticos/portada.css">
+<meta name="description" content="Cultura general: una presentación al día sobre un tema sorteado y un test cada domingo.">
+<link rel="alternate" type="application/json" href="{{ raiz }}novedades.json" title="Novedades">
+{% endblock %}
+{% block clase_cuerpo %}pagina-portada{% endblock %}
+{% block contenido %}
+<header class="cabecera">
+  <a class="marca" href="{{ raiz }}">Cultura general</a>
+  <p class="lema">Una pieza al día y un test cada domingo</p>
+  <nav class="cabecera-enlaces" aria-label="Secciones">
+    {% if ultimo_test %}<a href="#test">Test</a>{% endif %}
+    <a href="#archivo">Archivo</a>
+  </nav>
+</header>
+
+<main>
+{% if hoy %}
+{% set img = hoy.portada %}
+<section class="hoy" style="--sala: {{ hoy.color }}" aria-labelledby="titulo-hoy">
+  <div class="hoy-imagen">
+    {% if img %}
+    <figure>
+      <img src="{{ raiz }}temas/{{ hoy.id }}/{{ img.archivo }}" alt="{{ img.alt }}">
+      <figcaption>{{ hoy.credito(img) }}</figcaption>
+    </figure>
+    {% else %}
+    <div class="hoy-sin-imagen" aria-hidden="true">{{ hoy.tema.numero }}</div>
+    {% endif %}
+  </div>
+  <div class="hoy-texto">
+    <p class="hoy-cartela"><span class="pieza">Pieza {{ hoy.tema.numero }}</span> · Sala de {{ hoy.sala }} · {{ hoy.ambito }}</p>
+    <p class="hoy-fecha"><time datetime="{{ hoy.tema.fecha.isoformat() }}">{{ hoy.tema.fecha | fecha_larga }}</time></p>
+    <h1 id="titulo-hoy">{{ hoy.tema.titulo }}</h1>
+    <p class="hoy-gancho">{{ hoy.diapositivas[0].gancho }}</p>
+    {% if hoy.resumen %}
+    <ol class="hoy-resumen">{% for frase in hoy.resumen %}<li>{{ frase }}</li>{% endfor %}</ol>
+    {% endif %}
+    <p class="hoy-acciones">
+      <a class="boton boton-principal" href="{{ raiz }}temas/{{ hoy.id }}/">Ver la presentación</a>
+      <a class="boton" href="{{ raiz }}temas/{{ hoy.id }}/{{ hoy.nombre_pptx }}" download>Descargar PPTX</a>
+    </p>
+  </div>
+</section>
+{% else %}
+<section class="vacio">
+  <h1>Todavía no hay temas</h1>
+  <p>La primera pieza saldrá pronto.</p>
+</section>
+{% endif %}
+
+{% if ultimo_test %}
+<section class="ultimo-test" id="test" aria-labelledby="titulo-test">
+  <p class="etiqueta">Test de la semana</p>
+  <h2 id="titulo-test">{{ ultimo_test.titulo }}</h2>
+  {% set repaso = ultimo_test.clave.preguntas | length - ultimo_test.n_recientes %}
+  <p>{{ ultimo_test.clave.preguntas | length }} preguntas: {{ ultimo_test.n_recientes }} de la última semana y {{ repaso }} de repaso. Publicado el {{ ultimo_test.test.fecha | fecha_larga }}.</p>
+  <a class="boton boton-principal" href="{{ raiz }}tests/{{ ultimo_test.test.id }}/">Hacer el test</a>
+</section>
+{% endif %}
+
+<section class="archivo" id="archivo" aria-labelledby="titulo-archivo">
+  <h2 id="titulo-archivo">Archivo</h2>
+  <form class="filtros" role="search" id="filtros">
+    <div class="filtro filtro-busqueda">
+      <label for="busqueda">Buscar</label>
+      <input id="busqueda" type="search" autocomplete="off" placeholder="Un nombre, un lugar, una época…">
+    </div>
+    <div class="filtro">
+      <label for="filtro-sala">Sala</label>
+      <select id="filtro-sala">
+        <option value="">Todas</option>
+        {% for clave, nombre in salas %}<option value="{{ clave }}">{{ nombre }}</option>{% endfor %}
+      </select>
+    </div>
+    <div class="filtro">
+      <label for="filtro-ambito">Ámbito</label>
+      <select id="filtro-ambito">
+        <option value="">Todos</option>
+        {% for clave, nombre in ambitos %}<option value="{{ clave }}">{{ nombre }}</option>{% endfor %}
+      </select>
+    </div>
+  </form>
+  <p class="cuenta" id="cuenta" role="status" aria-live="polite">{{ fichas | length }} {{ "tema" if fichas | length == 1 else "temas" }}</p>
+  <ul class="fichas" id="fichas">
+    {% for f in fichas %}
+    <li class="ficha" data-id="{{ f.id }}" data-sala="{{ f.sala }}" data-ambito="{{ f.ambito }}" style="--sala: {{ f.color }}">
+      <a href="{{ raiz }}{{ f.url }}">
+        {% if f.miniatura %}<img src="{{ raiz }}{{ f.miniatura }}" alt="" loading="lazy" width="320" height="200">{% else %}<span class="ficha-sin-imagen" aria-hidden="true"></span>{% endif %}
+        <span class="ficha-cartela">Pieza {{ f.pieza }} · {{ f.nombre_sala }} · {{ f.nombre_ambito }}</span>
+        <span class="ficha-titulo">{{ f.titulo }}</span>
+        <span class="ficha-gancho">{{ f.gancho }}</span>
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+  <p class="sin-resultados" id="sin-resultados" hidden>Nada coincide con la búsqueda.</p>
+</section>
+
+{% if tests %}
+<section class="tests" aria-labelledby="titulo-tests">
+  <h2 id="titulo-tests">Tests anteriores</h2>
+  <ul>{% for t in tests %}<li><a href="{{ raiz }}tests/{{ t.test.id }}/">{{ t.titulo }}</a> · {{ t.test.fecha | fecha_larga }} · {{ t.clave.preguntas | length }} preguntas</li>{% endfor %}</ul>
+</section>
+{% endif %}
+</main>
+
+<footer class="pie">
+  <p>Cada dato tiene al menos dos fuentes, que se citan al final de cada presentación. Las imágenes son de Wikimedia Commons, con su autor y su licencia.</p>
+  <p><a href="https://github.com/{{ repositorio() }}">Código y datos en GitHub</a> · <a href="https://github.com/{{ repositorio() }}/issues/new?labels=error">Avisar de un error</a> · <a href="{{ raiz }}novedades.json">novedades.json</a></p>
+</footer>
+<script type="application/json" id="datos-archivo">{{ datos }}</script>
+<script src="{{ raiz }}estaticos/minisearch/minisearch.js"></script>
+<script src="{{ raiz }}estaticos/portada.js"></script>
+{% endblock %}

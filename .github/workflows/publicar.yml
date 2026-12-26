@@ -1,0 +1,74 @@
+# Publica la web en GitHub Pages (sección 11 de la especificación).
+# Si falla una prueba o la validación, no hay despliegue y la web se queda como estaba.
+# Este flujo no envía correos ni lee resultados: eso lo hace el script de Google.
+name: Publicar
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Instalar
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+          npm ci
+
+      - name: Pruebas
+        run: |
+          pytest -q
+          node --test google/codigo.test.mjs
+
+      - name: Validar los datos
+        run: python -m cultura validar
+
+      - id: pages
+        uses: actions/configure-pages@v6
+
+      - name: Construir el sitio
+        run: python -m cultura construir --base-url "${{ steps.pages.outputs.base_url }}/"
+
+      - name: Validar el sitio (V17)
+        run: python -m cultura validar --sitio sitio --base-url "${{ steps.pages.outputs.base_url }}/"
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: sitio
+
+  desplegar:
+    needs: construir
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      - id: despliegue
+        uses: actions/deploy-pages@v5

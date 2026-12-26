@@ -485,7 +485,11 @@ def v17_publicacion(
         if clave is None:
             fallos.append(f"test {test.id}: falta clave.json")
             continue
-        if [p.id for p in clave.preguntas] != test.preguntas or clave.fecha != test.fecha:
+        # Lo publicado es el test sin las preguntas retiradas después (skill corregir).
+        publicadas = [
+            p for p in test.preguntas if p not in preguntas or not preguntas[p][1].retirada
+        ]
+        if [p.id for p in clave.preguntas] != publicadas or clave.fecha != test.fecha:
             fallos.append(f"test {test.id}: clave.json no coincide con tests.jsonl")
             continue
         for en_clave in clave.preguntas:

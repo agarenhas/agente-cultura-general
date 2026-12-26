@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 from pathlib import Path
 from typing import Any
 
@@ -454,6 +455,47 @@ def test_v17_publicacion(tmp_path: Path) -> None:
     assert v17_publicacion(novedades, {"2026-S52": clave}, temas, [test], "https://otra/", existe)
     with pytest.raises(ValueError):
         Novedades.model_validate({"elementos": [novedad_test] * 15})
+
+
+def test_v17_una_pregunta_retirada_sale_de_la_clave(tmp_path: Path) -> None:
+    base = "https://ejemplo.org/cultura/"
+    fabrica.escribir_tema(tmp_path)
+    ruta = tmp_path / "temas" / fabrica.TEMA_ID / "preguntas.json"
+    preguntas = json.loads(ruta.read_text("utf-8"))
+    preguntas["preguntas"][0]["retirada"] = True
+    ruta.write_text(json.dumps(preguntas, ensure_ascii=False), "utf-8")
+    temas = cargar_temas(tmp_path)
+    test = TestPublicado(
+        id="2026-S52",
+        fecha="2026-12-27",
+        semilla=1,  # type: ignore[arg-type]
+        preguntas=["2026-12-22-P1", "2026-12-22-P2"],
+    )
+
+    def en_clave(pregunta: dict[str, Any]) -> dict[str, Any]:
+        return {
+            "id": pregunta["id"],
+            "correcta": pregunta["correcta"],
+            "tema_id": fabrica.TEMA_ID,
+            "categoria": "historia",
+            "ambito": "espana",
+            "dificultad": pregunta["dificultad"],
+            "edad_dias": 5,
+        }
+
+    con_retirada = Clave.model_validate({
+        "id": "2026-S52", "fecha": "2026-12-27",
+        "preguntas": [en_clave(p) for p in preguntas["preguntas"][:2]],
+    })
+    sin_retirada = Clave.model_validate({
+        "id": "2026-S52", "fecha": "2026-12-27",
+        "preguntas": [en_clave(preguntas["preguntas"][1])],
+    })
+    novedades = Novedades.model_validate({"elementos": []})
+    assert v17_publicacion(novedades, {"2026-S52": sin_retirada}, temas, [test], base, {}) == []
+    assert v17_publicacion(novedades, {"2026-S52": con_retirada}, temas, [test], base, {}) == [
+        "test 2026-S52: clave.json no coincide con tests.jsonl"
+    ]
 
 
 # Coherencia y validación completa ------------------------------------------

@@ -9,6 +9,7 @@ import shutil
 import urllib.parse
 from collections.abc import Sequence
 from dataclasses import dataclass
+from datetime import date
 from pathlib import Path
 from typing import Any
 
@@ -49,8 +50,22 @@ def crear_entorno() -> Environment:
         trim_blocks=True,
         lstrip_blocks=True,
     )
-    entorno.globals.update(svg_mapa=svg_mapa, svg_grafico=svg_grafico, tiene_destacado=tiene_destacado)
+    entorno.globals.update(
+        svg_mapa=svg_mapa, svg_grafico=svg_grafico, tiene_destacado=tiene_destacado,
+        repositorio=repositorio,
+    )
+    entorno.filters["fecha_larga"] = fecha_larga
     return entorno
+
+
+MESES = (
+    "enero", "febrero", "marzo", "abril", "mayo", "junio",
+    "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre",
+)
+
+
+def fecha_larga(fecha: date) -> str:
+    return f"{fecha.day} de {MESES[fecha.month - 1]} de {fecha.year}"
 
 
 def copiar_estaticos(carpeta_sitio: Path, carpeta_node: Path) -> None:
@@ -141,9 +156,9 @@ def temas_publicables(
 
 
 def paginas_para_capturar(carpeta_sitio: Path, carpeta_datos: Path, crear: Any) -> list[Any]:
-    """Portada, archivo y la página de cada test, si existen."""
+    """Portada (con el archivo) y la página de cada test, si existen."""
     encargos = []
-    for relativa, nombre in (("index.html", "portada"), ("archivo/index.html", "archivo")):
+    for relativa, nombre in (("index.html", "portada"),):
         if (carpeta_sitio / relativa).exists():
             encargos.append(crear(carpeta_sitio, relativa, nombre))
     for carpeta in sorted((carpeta_sitio / "tests").glob("*/")):

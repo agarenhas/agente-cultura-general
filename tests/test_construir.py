@@ -146,3 +146,74 @@ def test_ruta_svg_cierra_cada_anillo() -> None:
     ruta = ruta_svg([[(0.0, 0.0), (10.0, 0.0), (10.0, 10.0)]])
     assert ruta.startswith("M")
     assert ruta.rstrip().endswith("Z")
+
+
+# Fase 4: portada, novedades.json y V17 sobre el sitio construido ----------------
+
+
+@necesita_node
+def test_el_sitio_construido_pasa_v17(sitio: Path, tmp_path: Path) -> None:
+    from cultura.validacion import validar_sitio
+
+    assert validar_sitio(sitio, DEMO, "https://ejemplo.invalid/cultura/") == []
+
+
+@necesita_node
+def test_novedades_absolutas_y_de_la_mas_nueva_a_la_mas_antigua(sitio: Path) -> None:
+    from cultura.modelos import Novedades
+
+    novedades = Novedades.model_validate_json((sitio / "novedades.json").read_bytes())
+    fechas = [e.fecha for e in novedades.elementos]
+    assert fechas == sorted(fechas, reverse=True)
+    assert {e.tipo for e in novedades.elementos} == {"tema", "test"}
+    for elemento in novedades.elementos:
+        assert elemento.url.startswith("https://ejemplo.invalid/cultura/")
+
+
+@necesita_node
+def test_la_portada_usa_rutas_relativas_y_ensena_el_ultimo_tema(sitio: Path) -> None:
+    portada = (sitio / "index.html").read_text("utf-8")
+    assert 'href="temas/2026-12-22-demo-marie-curie/"' in portada
+    assert "ejemplo.invalid" not in portada
+    assert 'id="titulo-hoy">DEMO · Marie Curie<' in portada
+    assert 'href="tests/2026-S52/"' in portada
+
+
+def test_las_novedades_se_quedan_en_catorce() -> None:
+    from datetime import date, timedelta
+
+    from cultura.construir.paginas import MAX_NOVEDADES, TestConstruido, crear_novedades
+    from cultura.modelos import Clave, TestPublicado
+
+    tests = []
+    for semana in range(1, 21):
+        fecha = date(2026, 1, 4) + timedelta(weeks=semana - 1)
+        test = TestPublicado(
+            id=f"2026-S{semana:02d}", fecha=fecha, semilla=semana, preguntas=["2026-01-01-P1"]
+        )
+        clave = Clave.model_validate({
+            "id": test.id, "fecha": fecha.isoformat(),
+            "preguntas": [{"id": "2026-01-01-P1", "correcta": 0, "tema_id": "x",
+                           "categoria": "historia", "ambito": "espana", "dificultad": "media",
+                           "edad_dias": 9}],
+        })
+        tests.append(TestConstruido(test, clave))
+    novedades = crear_novedades([], tests, "https://ejemplo.invalid/")
+    assert len(novedades.elementos) == MAX_NOVEDADES
+    assert novedades.elementos[0].id == "test:2026-S20"
+    primero = novedades.elementos[0]
+    assert primero.tipo == "test" and primero.n_recientes == 0
+
+
+def test_sin_temas_se_construye_una_portada_vacia(tmp_path: Path) -> None:
+    if not (NODE / "reveal.js").exists():
+        pytest.skip("falta node_modules: ejecuta npm ci")
+    (tmp_path / "datos").mkdir()
+    codigo = construir_sitio(
+        cargar_config(), tmp_path / "datos", tmp_path / "sitio", "https://x.invalid/", None, False
+    )
+    assert codigo == 0
+    assert "Todavía no hay temas" in (tmp_path / "sitio" / "index.html").read_text("utf-8")
+    assert json.loads((tmp_path / "sitio" / "novedades.json").read_text("utf-8")) == {
+        "elementos": []
+    }
