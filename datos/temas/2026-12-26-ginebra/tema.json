@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-26-ginebra",
+  "numero": 1,
+  "fecha": "2026-12-26",
+  "catalogo_id": "europa-geografia-009",
+  "titulo": "Ginebra",
+  "pregunta": "¿Por qué Ginebra es sede de tantos organismos internacionales?",
+  "qid": "Q71",
+  "ambito": "europa",
+  "categoria": "geografia",
+  "prob_ambito": 0.3,
+  "prob_categoria": 0.12,
+  "semilla": 55740737028503,
+  "version_pesos": "2f809cfb"
+}
