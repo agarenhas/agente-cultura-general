@@ -10,6 +10,7 @@ from __future__ import annotations
 import difflib
 import json
 import re
+from collections import Counter
 from collections.abc import Iterable, Mapping, Sequence
 from dataclasses import dataclass
 from pathlib import Path
@@ -34,6 +35,7 @@ from cultura.modelos import (
     Afirmacion,
     Clave,
     Conexiones,
+    Diapositiva,
     Dosier,
     Fuente,
     Grafo,
@@ -258,14 +260,43 @@ def v07_respaldo(presentacion: Presentacion, verificacion: Verificacion) -> list
     return fallos
 
 
-def v08_visuales(presentacion: Presentacion, minimo: float) -> list[str]:
-    """Proporción de diapositivas visuales; la de contexto, obligatoria y de texto, no cuenta."""
+def v08_visuales(presentacion: Presentacion, limites: ConfigPresentacion) -> list[str]:
+    """Proporción de visuales, variedad de tipos y diapositivas con imagen.
+
+    La de contexto, obligatoria y de texto, no cuenta en la proporción.
+    """
+    fallos = []
     contadas = [d for d in presentacion.diapositivas if d.tipo != "contexto"]
     total = len(contadas)
     visuales = sum(d.tipo in TIPOS_VISUALES for d in contadas)
+    minimo = limites.min_proporcion_visual
     if total and visuales / total < minimo:
-        return [f"{visuales} de {total} diapositivas son visuales; el mínimo es {minimo:.0%}"]
-    return []
+        fallos.append(f"{visuales} de {total} diapositivas son visuales; el mínimo es {minimo:.0%}")
+    variables = Counter(d.tipo for d in presentacion.diapositivas if d.tipo not in TIPOS_FIJOS)
+    if len(variables) < limites.min_tipos_distintos:
+        fallos.append(
+            f"solo hay {len(variables)} tipos de diapositiva además de los fijos; "
+            f"deben ser al menos {limites.min_tipos_distintos}"
+        )
+    for tipo, veces in sorted(variables.items()):
+        if veces > limites.max_repeticiones:
+            fallos.append(f"{veces} diapositivas {tipo}; como mucho {limites.max_repeticiones}")
+    if variables["cronologia"] > limites.max_cronologias:
+        fallos.append(
+            f"{variables['cronologia']} cronologías; como mucho {limites.max_cronologias}"
+        )
+    con_imagen = sum(diapositiva_con_imagen(d) for d in presentacion.diapositivas)
+    if con_imagen < limites.min_diapositivas_con_imagen:
+        fallos.append(
+            f"{con_imagen} diapositivas con imagen; deben ser al menos "
+            f"{limites.min_diapositivas_con_imagen}"
+        )
+    return fallos
+
+
+def diapositiva_con_imagen(diapositiva: Diapositiva) -> bool:
+    """Portada, foto e imagen comentada siempre la llevan; las fichas, si alguna tiene."""
+    return bool(diapositiva.claves_imagen())
 
 
 def v09_imagenes(presentacion: Presentacion, carpeta_tema: Path) -> list[str]:
@@ -614,7 +645,7 @@ def validar_tema(
     fallos += _fallos("V06", lugar, v06_estructura(presentacion, sistema.presentacion, grafo))
     fallos += _fallos("V07", lugar, v07_respaldo(presentacion, verificacion))
     fallos += _fallos(
-        "V08", lugar, v08_visuales(presentacion, sistema.presentacion.min_proporcion_visual)
+        "V08", lugar, v08_visuales(presentacion, sistema.presentacion)
     )
     fallos += _fallos("V09", lugar, v09_imagenes(presentacion, cargado.carpeta))
     if any(d.tipo == "conexiones" for d in presentacion.diapositivas) and not grafo.conexiones:

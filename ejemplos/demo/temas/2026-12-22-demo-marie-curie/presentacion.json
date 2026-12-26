@@ -238,6 +238,36 @@
       "notas": "El polonio y el radio ocuparon huecos de la tabla periódica. Marie Curie nació en Varsovia en 1867. Se trasladó a París en 1891 para estudiar en la Sorbona. En 1898 descubrió con Pierre Curie el polonio y el radio."
     },
     {
+      "tipo": "foto",
+      "titulo": "Imagen 1",
+      "notas": "Marie Curie nació en Varsovia en 1867. Se trasladó a París en 1891 para estudiar en la Sorbona. En 1898 descubrió con Pierre Curie el polonio y el radio. Llamó polonio al primero de esos elementos en honor a Polonia, su país natal. Recibió el Nobel de Física en 1903, compartido con Pierre Curie y Henri Becquerel. Recibió el Nobel",
+      "afirmaciones": [
+        "A04"
+      ],
+      "imagen": "I1",
+      "texto": {
+        "texto": "Llamó polonio al primero de esos elementos en honor a Polonia, su país natal.",
+        "afirmaciones": [
+          "A04"
+        ]
+      }
+    },
+    {
+      "tipo": "foto",
+      "titulo": "Imagen 2",
+      "notas": "Marie Curie nació en Varsovia en 1867. Se trasladó a París en 1891 para estudiar en la Sorbona. En 1898 descubrió con Pierre Curie el polonio y el radio. Llamó polonio al primero de esos elementos en honor a Polonia, su país natal. Recibió el Nobel de Física en 1903, compartido con Pierre Curie y Henri Becquerel. Recibió el Nobel",
+      "afirmaciones": [
+        "A05"
+      ],
+      "imagen": "I2",
+      "texto": {
+        "texto": "Recibió el Nobel de Física en 1903, compartido con Pierre Curie y Henri Becquerel.",
+        "afirmaciones": [
+          "A05"
+        ]
+      }
+    },
+    {
       "tipo": "resumen",
       "titulo": "Para recordar",
       "afirmaciones": [

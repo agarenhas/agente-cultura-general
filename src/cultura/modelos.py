@@ -454,6 +454,23 @@ class ImagenComentada(DiapositivaBase):
         return [self.imagen]
 
 
+class Foto(DiapositivaBase):
+    """Una imagen a toda la diapositiva, con el titular y un texto breve en una franja de color."""
+
+    tipo: Literal["foto"]
+    imagen: str
+    texto: Texto
+
+    def textos_visibles(self) -> list[str]:
+        return [self.titulo, self.texto.texto]
+
+    def elementos(self) -> list[ConFuentes]:
+        return [self.texto]
+
+    def claves_imagen(self) -> list[str]:
+        return [self.imagen]
+
+
 class Mito(DiapositivaBase):
     tipo: Literal["mito"]
     se_cree: Texto
@@ -506,6 +523,7 @@ Diapositiva = Annotated[
     | Fichas
     | Comparativa
     | ImagenComentada
+    | Foto
     | Mito
     | Posturas
     | Conexiones
@@ -524,6 +542,7 @@ TIPOS_VISUALES: frozenset[str] = frozenset(
         "fichas",
         "comparativa",
         "imagen_comentada",
+        "foto",
         "conexiones",
     }
 )

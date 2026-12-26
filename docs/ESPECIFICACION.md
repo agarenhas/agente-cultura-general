@@ -203,12 +203,13 @@ De 8 a 14 diapositivas. La primera es `portada`, la segunda `contexto`, la terce
 | `fichas` | De 2 a 4 personas, obras o lugares | sí |
 | `comparativa` | Dos columnas con los mismos criterios | sí |
 | `imagen_comentada` | Una imagen con hasta 4 llamadas | sí |
+| `foto` | Una imagen a toda la diapositiva, con el titular y un texto breve en una franja del color de la sala | sí |
 | `mito` | Lo que se cree y lo que se sabe | no |
 | `posturas` | Dos o más, con la misma extensión | no |
 | `conexiones` | Vínculos con temas anteriores | sí |
 | `resumen` | Cinco cosas para recordar | no |
 
-Como máximo 80 palabras visibles por diapositiva, en frases completas. Al menos el 60 % son visuales, sin contar la de contexto.
+Como máximo 80 palabras visibles por diapositiva, en frases completas. Al menos el 60 % son visuales, sin contar la de contexto. Para que haya variedad: al menos 5 tipos distintos además de los fijos, ningún tipo más de dos veces, una cronología como mucho y al menos 4 diapositivas con imagen. Los límites están en `config/sistema.yaml`.
 
 **Lenguaje llano.** Se escribe para alguien curioso que no sabe nada del tema: frases cortas y completas, sin jerga, y cada término técnico o nombre poco conocido se explica la primera vez que aparece. Las explicaciones salen de afirmaciones de tipo `definicion` del dosier, verificadas como las demás: entre 4 y 8 por tema.
 
@@ -227,6 +228,7 @@ Se genera del mismo JSON con python-pptx: textos y formas editables, gráficos n
 Los valores están en `config/diseno.yaml`. La idea es un museo:
 
 - La portada llena la pantalla con el color de la sala. El número de pieza, enorme, y la imagen a sangre en una mitad.
+- Las de `foto` llevan la imagen a sangre y una franja del color de la sala con el titular.
 - Las demás tienen fondo blanco, titular grande arriba a la izquierda y mucho aire. El color de la sala marca un solo elemento por diapositiva: el dato, el recorrido o el hito importante.
 - Abajo, la cartela: «Sala de Historia · España · Pieza 23», en pequeño, siempre en el mismo sitio.
 
@@ -256,6 +258,8 @@ Funciona con una mano en un móvil de 360 px, con teclado y con lector de pantal
 ## 11. Web y publicación
 
 La portada enseña el tema del día en grande, el último test y el archivo, que se filtra por sala y ámbito y se busca con MiniSearch, sin tildes ni mayúsculas. En cada tema se ven sus correcciones, si las hay.
+
+La página `/grafo/` junta los grafos de todos los temas: una entidad con `qid` es la misma en todos los que la nombran y hace de puente entre ellos. La disposición la calcula el código con una semilla fija, en dos niveles (primero los temas, después las entidades de cada uno) para que siga siendo rápida con miles de entidades. Se mueve, se acerca, se filtra por sala y se busca sin tildes; al elegir una entidad se ven sus relaciones, la afirmación de la que sale cada una y el enlace a su diapositiva. Debajo está la misma información como lista, para el lector de pantalla.
 
 GitHub Actions publica en cada push a `main` y a mano:
 
@@ -304,7 +308,7 @@ Cada una es una función con su prueba. Los límites salen de `config/sistema.ya
 | V05 | Las descartadas no pasan de `max_descartadas` |
 | V06 | Número de diapositivas, orden de las fijas y palabras por diapositiva |
 | V07 | Todo dato visible remite a afirmaciones confirmadas o corregidas |
-| V08 | Proporción mínima de diapositivas visuales |
+| V08 | Proporción mínima de diapositivas visuales, variedad de tipos y mínimo de diapositivas con imagen |
 | V09 | Las imágenes existen, pesan lo permitido y tienen autor, licencia admitida, enlace y texto alternativo |
 | V10 | Un tema polémico incluye `posturas` y sus textos no difieren más de un 25 % en longitud |
 | V11 | Número de preguntas, cuatro opciones distintas y referencias que existen |

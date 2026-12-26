@@ -248,7 +248,7 @@ def test_v07_dato_sin_respaldo_o_descartado() -> None:
 
 def test_v08_proporcion_visual() -> None:
     datos = fabrica.presentacion()
-    assert v08_visuales(Presentacion.model_validate(datos), 0.6) == []
+    assert v08_visuales(Presentacion.model_validate(datos), LIMITES) == []
     mito = {
         "tipo": "mito",
         "titulo": "Mito",
@@ -257,7 +257,34 @@ def test_v08_proporcion_visual() -> None:
         "se_sabe": {"texto": "y", "afirmaciones": ["A02"]},
     }
     datos["diapositivas"][3:6] = [mito, mito, mito]
-    assert v08_visuales(Presentacion.model_validate(datos), 0.6)
+    assert any("visuales" in f for f in v08_visuales(Presentacion.model_validate(datos), LIMITES))
+
+
+def test_v08_variedad_y_cronologias() -> None:
+    datos = fabrica.presentacion()
+    cronologia = datos["diapositivas"][3]
+    assert cronologia["tipo"] == "cronologia"
+    datos["diapositivas"].insert(4, cronologia)
+    fallos = v08_visuales(Presentacion.model_validate(datos), LIMITES)
+    assert any("cronologías" in f for f in fallos)
+    datos = fabrica.presentacion()
+    datos["diapositivas"][4:7] = [datos["diapositivas"][5]] * 3  # tres procesos, sin cifras ni mapa
+    fallos = v08_visuales(Presentacion.model_validate(datos), LIMITES)
+    assert any("3 diapositivas proceso" in f for f in fallos)
+    datos = fabrica.presentacion()
+    datos["diapositivas"] = [d for d in datos["diapositivas"] if d["tipo"] not in ("foto", "fichas", "imagen_comentada")]
+    fallos = v08_visuales(Presentacion.model_validate(datos), LIMITES)
+    assert any("tipos de diapositiva" in f for f in fallos)
+
+
+def test_v08_minimo_de_imagenes() -> None:
+    datos = fabrica.presentacion()
+    for diapositiva in datos["diapositivas"]:
+        if diapositiva["tipo"] == "fichas":
+            for ficha in diapositiva["fichas"]:
+                ficha["imagen"] = None
+    fallos = v08_visuales(Presentacion.model_validate(datos), LIMITES)
+    assert any("3 diapositivas con imagen" in f for f in fallos)
 
 
 def test_un_solo_destacado() -> None:
@@ -278,8 +305,8 @@ def test_v09_imagenes(tmp_path: Path) -> None:
     fallos = v09_imagenes(Presentacion.model_validate(datos), carpeta)
     assert len(fallos) == 3
     datos = fabrica.presentacion()
-    datos["diapositivas"][0]["imagen"] = "I2"
-    assert any("I2" in f for f in v09_imagenes(Presentacion.model_validate(datos), carpeta))
+    datos["diapositivas"][0]["imagen"] = "I9"
+    assert any("I9" in f for f in v09_imagenes(Presentacion.model_validate(datos), carpeta))
 
 
 def test_v09_peso_y_formato(tmp_path: Path) -> None:

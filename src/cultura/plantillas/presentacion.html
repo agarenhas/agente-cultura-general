@@ -41,6 +41,14 @@
   </div>
   {% if img %}<figure class="portada-imagen"><img src="{{ img.archivo }}" alt="{{ img.alt }}"><figcaption>{{ v.credito(img) }}</figcaption></figure>{% endif %}
   {{ cartela(n) }}
+{% elif d.tipo == "foto" %}
+  {% set img = v.imagenes.get(d.imagen) %}
+  {% if img %}<figure class="foto-imagen"><img src="{{ img.archivo }}" alt="{{ img.alt }}"><figcaption>{{ v.credito(img) }}</figcaption></figure>{% endif %}
+  <div class="foto-franja">
+    <h2 class="foto-titular">{{ d.titulo }}</h2>
+    <p class="foto-texto">{{ d.texto.texto }}</p>
+    {{ cartela(n) }}
+  </div>
 {% else %}
   <h2 class="titular">{{ d.titulo }}</h2>
   <div class="cuerpo">

@@ -37,6 +37,7 @@ from cultura.modelos import (
     Cronologia,
     Diapositiva,
     Fichas,
+    Foto,
     Grafico,
     IdeaClave,
     ImagenComentada,
@@ -475,6 +476,19 @@ def crear_pptx(vista: VistaTema, config: Config, carpeta_tema: Path, destino: Pa
             lienzo.texto_en(MARGEN, 420, 640, 230, [d.titulo], 72, negrita=True, titular=True,
                             tono="#FFFFFF", interlineado=1.0, anclaje=MSO_ANCHOR.BOTTOM)
             lienzo.texto_en(MARGEN, 668, 640, 110, [d.gancho], 34, tono="#FFFFFF")
+            _cartela(lienzo, vista, numero, total, sobre_color=True)
+        elif isinstance(d, Foto):
+            lienzo.rectangulo(0, 0, ANCHO, ALTO, lienzo.tinta)
+            imagen = vista.imagenes.get(d.imagen)
+            if imagen is not None:
+                lienzo.imagen(carpeta_tema / imagen.archivo, 0, 0, ANCHO, ALTO - 300)
+                lienzo.texto_en(ANCHO - 800, ALTO - 340, 784, 26, [vista.credito(imagen)], 15,
+                                tono="#FFFFFF", titular=True, alineacion=PP_ALIGN.RIGHT)
+            lienzo.rectangulo(0, ALTO - 300, ANCHO, 300, vista.color)
+            lienzo.texto_en(MARGEN, ALTO - 270, ANCHO - 2 * MARGEN, 70, [d.titulo], 50, negrita=True,
+                            titular=True, tono="#FFFFFF", interlineado=1.0)
+            lienzo.texto_en(MARGEN, ALTO - 196, ANCHO - 2 * MARGEN, 130, [d.texto.texto], 28,
+                            tono="#FFFFFF")
             _cartela(lienzo, vista, numero, total, sobre_color=True)
         else:
             _titular(lienzo, d.titulo, not tiene_destacado(d))

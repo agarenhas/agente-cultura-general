@@ -37,6 +37,10 @@ class ConfigPresentacion(Estricto):
     min_palabras_notas: int
     max_palabras_notas: int
     min_proporcion_visual: float
+    min_tipos_distintos: int
+    max_repeticiones: int
+    max_cronologias: int
+    min_diapositivas_con_imagen: int
 
 
 class ConfigPreguntas(Estricto):

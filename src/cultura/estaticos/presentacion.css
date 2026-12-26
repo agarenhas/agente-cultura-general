@@ -246,6 +246,16 @@
 .pieza-otra { display: block; font: 700 20px var(--titulares); color: var(--secundario); text-transform: uppercase; letter-spacing: 0.06em; }
 .conexiones p { margin: 8px 0 0; font-size: 28px; line-height: 1.25; }
 
+/* Foto: imagen a sangre con una franja del color de la sala */
+.reveal .d-foto { background: var(--fondo) !important; }
+.reveal .foto-imagen { position: absolute; inset: 0 0 300px 0; margin: 0; }
+.reveal .foto-imagen img { width: 100%; height: 100%; object-fit: cover; display: block; margin: 0; max-width: none; max-height: none; }
+.reveal .foto-imagen figcaption { position: absolute; right: 16px; bottom: 10px; font: 15px var(--titulares); color: #FFFFFF; background: rgba(0, 0, 0, 0.55); padding: 2px 8px; }
+.reveal .foto-franja { position: absolute; left: 0; right: 0; bottom: 0; height: 300px; background: var(--sala); color: #FFFFFF; padding: 36px 96px 0; box-sizing: border-box; }
+.reveal .foto-titular { font: 800 52px/1.05 var(--titulares); color: #FFFFFF; margin: 0; }
+.reveal .foto-texto { font-size: 30px; line-height: 1.3; margin: 14px 0 0; max-width: 1300px; }
+.reveal .d-foto .cartela { color: rgba(255, 255, 255, 0.85); border-color: rgba(255, 255, 255, 0.35); }
+
 /* Contexto: qué es, dónde y cuándo, por qué importa */
 .reveal .contexto { display: grid; gap: 34px; margin: 0; max-width: 1300px; }
 .reveal .contexto > div { display: grid; grid-template-columns: 300px 1fr; gap: 40px; align-items: baseline; padding-top: 18px; border-top: 2px solid var(--linea); }
@@ -379,6 +389,15 @@ html.reveal-print .barra, html.print-pdf .barra { display: none; }
 .lectura .d-portada .notes { color: var(--tinta); margin: 20px 20px 0; }
 .lectura .notes .etiqueta-explicacion { font: 700 0.8rem var(--titulares); text-transform: uppercase; letter-spacing: 0.06em; color: var(--secundario); margin-bottom: 6px; }
 .lectura .explicacion { display: none; }
+.lectura section.d-foto { padding: 0 0 20px; background: var(--sala); color: #FFFFFF; }
+.lectura .foto-imagen { margin: 0; }
+.lectura .foto-imagen img { width: 100%; max-height: 60vh; object-fit: cover; display: block; }
+.lectura .foto-imagen figcaption { font: 0.75rem var(--titulares); opacity: 0.85; padding: 6px 20px 0; }
+.lectura .foto-franja { padding: 16px 20px 0; }
+.lectura .foto-titular { font: 800 1.6rem/1.1 var(--titulares); margin: 0; }
+.lectura .foto-texto { font-size: 1.1rem; line-height: 1.4; margin: 10px 0 0; }
+.lectura .d-foto .cartela { color: rgba(255, 255, 255, 0.85); border-color: rgba(255, 255, 255, 0.35); }
+.lectura .d-foto .notes { color: var(--tinta); margin: 20px 20px 0; }
 .lectura .contexto { display: grid; gap: 18px; margin: 0; }
 .lectura .contexto dt { font: 700 0.85rem var(--titulares); text-transform: uppercase; letter-spacing: 0.06em; color: var(--sala); margin-bottom: 4px; }
 .lectura .contexto dd { margin: 0; font-size: 1.15rem; line-height: 1.4; }

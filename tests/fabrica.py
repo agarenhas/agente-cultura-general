@@ -188,6 +188,32 @@ def presentacion(tema_id: str = TEMA_ID) -> dict[str, Any]:
                 ],
             },
             {
+                "tipo": "foto",
+                "titulo": "Así se ve",
+                "notas": NOTAS,
+                "afirmaciones": ["A08"],
+                "imagen": "I2",
+                "texto": {"texto": "El acueducto cruza la ciudad.", "afirmaciones": ["A08"]},
+            },
+            {
+                "tipo": "imagen_comentada",
+                "titulo": "En detalle",
+                "notas": NOTAS,
+                "afirmaciones": ["A05"],
+                "imagen": "I3",
+                "llamadas": [{"x": 0.5, "y": 0.5, "texto": "Los arcos.", "afirmaciones": ["A06"]}],
+            },
+            {
+                "tipo": "fichas",
+                "titulo": "Quiénes",
+                "notas": NOTAS,
+                "afirmaciones": ["A02"],
+                "fichas": [
+                    {"nombre": "Uno", "texto": "Lo mandó hacer.", "imagen": "I4", "afirmaciones": ["A02"]},
+                    {"nombre": "Otro", "texto": "Lo reformó.", "afirmaciones": ["A04"]},
+                ],
+            },
+            {
                 "tipo": "resumen",
                 "titulo": "Para recordar",
                 "notas": NOTAS,
@@ -197,13 +223,14 @@ def presentacion(tema_id: str = TEMA_ID) -> dict[str, Any]:
         ],
         "imagenes": [
             {
-                "clave": "I1",
-                "archivo": "medios/i1.jpg",
-                "alt": "Una imagen de prueba",
+                "clave": f"I{i}",
+                "archivo": f"medios/i{i}.jpg",
+                "alt": f"Una imagen de prueba {i}",
                 "autor": "Autora de prueba",
                 "licencia": "CC BY-SA 4.0",
-                "enlace": "https://commons.wikimedia.org/wiki/File:Prueba.jpg",
+                "enlace": f"https://commons.wikimedia.org/wiki/File:Prueba{i}.jpg",
             }
+            for i in range(1, 5)
         ],
     }
 
@@ -243,7 +270,8 @@ def escribir_tema(
     """Escribe un tema completo; `cambios` sustituye archivos enteros por nombre de paso."""
     carpeta = carpeta_datos / "temas" / tema_id
     (carpeta / "medios").mkdir(parents=True, exist_ok=True)
-    Image.new("RGB", (64, 36), (138, 43, 29)).save(carpeta / "medios" / "i1.jpg", "JPEG")
+    for numero in range(1, 5):
+        Image.new("RGB", (64, 36), (138, 43, 29)).save(carpeta / "medios" / f"i{numero}.jpg", "JPEG")
     fabricas = {
         "tema": lambda: tema(tema_id),
         "dosier": lambda: dosier(tema_id),

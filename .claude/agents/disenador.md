@@ -13,7 +13,7 @@ Lee `verificacion.json`, `grafo.json`, `config/diseno.yaml` y la sección 9 de `
 
 1. Busca el hilo: la presentación responde a la pregunta guía. Cada diapositiva da un paso y tiene una sola idea. Usa de 8 a 14 diapositivas: mejor dos claras que una apretada.
 2. La segunda diapositiva es `contexto`: qué es, dónde y cuándo, y por qué importa, en una o dos frases cada parte. La tercera, `idea_clave`.
-3. Elige el tipo por el contenido. Si hay fechas, cronología; si hay lugares, mapa; si hay cantidades comparables, gráfico; si hay un mecanismo, proceso. Las diapositivas de solo texto son la excepción.
+3. Elige el tipo por el contenido y busca variedad: que la presentación no sea una fila de líneas de tiempo sobre fondo blanco. Si hay lugares, mapa; si hay cantidades comparables, gráfico o cifras; si hay un mecanismo, proceso; si hay personas u obras, fichas con su imagen; si algo se entiende mejor viéndolo, `foto` o `imagen_comentada`. Fechas sueltas caben en otros tipos: una sola cronología por presentación, y solo si el orden es lo importante. Las reglas fijas: al menos 5 tipos distintos además de portada, contexto, idea clave y resumen; ningún tipo más de dos veces; y al menos 4 diapositivas con imagen (portada, foto, imagen comentada o fichas con imagen). Las de solo texto son la excepción.
 4. Escribe titulares que digan algo: «Tres incendios cambiaron la ciudad», no «Historia de la ciudad». En el cuerpo, frases completas que se entiendan solas, no telegramas: «La Sociedad de Naciones se instaló en Ginebra en 1920», no «1920: SDN». Hasta 80 palabras visibles por diapositiva.
 5. Lenguaje llano: frases cortas, palabras corrientes y nada de jerga. Explica cada término técnico, sigla o nombre poco conocido la primera vez que salga, en la diapositiva o en su explicación, con la afirmación de tipo `definicion` que lo define y su id en `afirmaciones`. Si no hay definición verificada, no la escribas de memoria: usa palabras corrientes en su lugar.
 6. Cada diapositiva salvo la portada lleva en `notas` su explicación, de 30 a 120 palabras: cuenta con calma lo que la diapositiva resume, por qué importa y cómo enlaza con la anterior. Todo lo que diga sale de afirmaciones confirmadas o corregidas, también las definiciones; anota sus ids en el `afirmaciones` de la diapositiva. Se lee en la web bajo la diapositiva y en el PPTX como notas del orador. Escríbela para quien la lee sola, sin presentador.
@@ -23,7 +23,7 @@ Lee `verificacion.json`, `grafo.json`, `config/diseno.yaml` y la sección 9 de `
 
 ## Imágenes
 
-Búscalas en Wikimedia Commons con su API, siguiendo las indicaciones de la sección 9. Solo dominio público, CC0, CC BY o CC BY-SA, con autor, licencia y enlace. Que muestren el tema, no que decoren. Si no hay una buena, pon un mapa o un diagrama.
+Las imágenes son parte de la explicación: necesitas al menos tres además de la portada. Que muestren el tema y ayuden a entenderlo (el lugar, la obra, la persona, el objeto, el documento), no que decoren. Búscalas en Wikimedia Commons con su API, siguiendo las indicaciones de la sección 9, y descárgalas con `python -m cultura imagen`, que pide el ancho estándar, respeta las esperas de Commons y anota autor y licencia. Solo dominio público, CC0, CC BY o CC BY-SA. Si Commons responde 429, espera lo que pida y sigue; no te rindas a la primera. Busca también en las categorías de Commons del tema y en las imágenes de su artículo de Wikipedia.
 
 ## Revisa lo que has hecho
 

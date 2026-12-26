@@ -40,6 +40,10 @@ presentacion:
   min_palabras_notas: 30  # la explicación, que se ve en la web y en el PPTX
   max_palabras_notas: 120 # todas las diapositivas menos la portada la llevan
   min_proporcion_visual: 0.6
+  min_tipos_distintos: 5          # sin contar portada, contexto, idea_clave ni resumen
+  max_repeticiones: 2             # ningún tipo de diapositiva más veces que esto
+  max_cronologias: 1              # las líneas de tiempo, una como mucho
+  min_diapositivas_con_imagen: 4  # portada, foto, imagen comentada o fichas con imagen
 
 preguntas:
   por_tema: 6

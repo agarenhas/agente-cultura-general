@@ -272,6 +272,36 @@
       ]
     },
     {
+      "tipo": "foto",
+      "titulo": "Imagen 1",
+      "notas": "La tabla periódica ordena los elementos químicos por su número atómico y agrupa los de propiedades parecidas. Dmitri Mendeléiev presentó su sistema periódico en 1869. Mendeléiev ordenó los elementos por su masa atómica. Mendeléiev dejó huecos para elementos aún no descubiertos y predijo sus propiedades. El galio, previsto por Mendeléiev como «eka-aluminio», se descubrió en 1875. El germanio, previsto como",
+      "afirmaciones": [
+        "A04"
+      ],
+      "imagen": "I1",
+      "texto": {
+        "texto": "Mendeléiev dejó huecos para elementos aún no descubiertos y predijo sus propiedades.",
+        "afirmaciones": [
+          "A04"
+        ]
+      }
+    },
+    {
+      "tipo": "foto",
+      "titulo": "Imagen 2",
+      "notas": "La tabla periódica ordena los elementos químicos por su número atómico y agrupa los de propiedades parecidas. Dmitri Mendeléiev presentó su sistema periódico en 1869. Mendeléiev ordenó los elementos por su masa atómica. Mendeléiev dejó huecos para elementos aún no descubiertos y predijo sus propiedades. El galio, previsto por Mendeléiev como «eka-aluminio», se descubrió en 1875. El germanio, previsto como",
+      "afirmaciones": [
+        "A05"
+      ],
+      "imagen": "I2",
+      "texto": {
+        "texto": "El galio, previsto por Mendeléiev como «eka-aluminio», se descubrió en 1875.",
+        "afirmaciones": [
+          "A05"
+        ]
+      }
+    },
+    {
       "tipo": "resumen",
       "titulo": "Para recordar",
       "afirmaciones": [

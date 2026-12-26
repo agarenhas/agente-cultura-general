@@ -45,7 +45,7 @@
         "A20",
         "A21"
       ],
-      "notas": "Antes de buscar la respuesta conviene situarse. Ginebra está en Suiza y es la capital del cantón que lleva su mismo nombre. La historia que sigue empieza en el siglo XVI, cuando ya acogía a perseguidos, y llega hasta hoy, con la ONU y otros organismos en la ciudad."
+      "notas": "Antes de buscar la respuesta conviene situarse. Ginebra está en Suiza y es la capital del cantón que lleva su mismo nombre. La historia que sigue incluye el siglo XVI, cuando ya acogía a perseguidos, y llega hasta hoy, con la ONU y otros organismos en la ciudad."
     },
     {
       "tipo": "idea_clave",
@@ -84,6 +84,21 @@
         "A17"
       ],
       "notas": "Estas tres razones ordenan el recorrido. Primero veremos cómo la ciudad acogió a perseguidos, vio nacer una ayuda a las víctimas de guerra y fue lugar de acuerdos entre países. Después, por qué contó a su favor la neutralidad de Suiza al elegirla sede. Por último, qué organismos siguen allí."
+    },
+    {
+      "tipo": "foto",
+      "titulo": "Todo empieza junto a un lago",
+      "imagen": "I4",
+      "texto": {
+        "texto": "Ginebra está en el extremo suroeste del lago Lemán, justo donde el río Ródano sale del lago.",
+        "afirmaciones": [
+          "A01"
+        ]
+      },
+      "afirmaciones": [
+        "A01"
+      ],
+      "notas": "Antes de seguir, conviene ver el lugar. Ginebra es una ciudad de Suiza, capital del cantón del mismo nombre. Está en una punta del lago Lemán, la del suroeste, y por allí sale del lago el río Ródano. En ese sitio transcurre toda la historia que viene ahora."
     },
     {
       "tipo": "imagen_comentada",
@@ -206,7 +221,7 @@
           ]
         },
         {
-          "texto": "1872: un tribunal reunido en Ginebra resuelve el caso por arbitraje.",
+          "texto": "1872: un tribunal reunido en Ginebra decide quién tiene razón en el caso.",
           "afirmaciones": [
             "A09"
           ]
@@ -223,7 +238,7 @@
         "A09",
         "A10"
       ],
-      "notas": "Este episodio se conoce como el caso Alabama. El Alabama y otros buques sudistas, armados en territorio británico, habían causado daños, y Estados Unidos reclamó al Reino Unido. Un tribunal reunido en Ginebra resolvió la disputa por arbitraje, y el asunto se cerró sin guerra."
+      "notas": "Este episodio se conoce como el caso Alabama. El Alabama y otros buques sudistas, armados en territorio británico, habían causado daños, y Estados Unidos reclamó al Reino Unido. Un tribunal reunido en Ginebra resolvió la disputa, y el asunto se cerró sin guerra."
     },
     {
       "tipo": "cronologia",
@@ -349,34 +364,22 @@
     },
     {
       "tipo": "fichas",
-      "titulo": "Salud, comercio y derechos, hoy allí",
+      "titulo": "Salud y comercio: sus sedes están allí",
       "fichas": [
         {
           "nombre": "Salud",
-          "texto": "La Organización Mundial de la Salud tiene aquí su sede.",
+          "texto": "La Organización Mundial de la Salud, agencia de la ONU creada en 1948, tiene su sede en Ginebra.",
+          "imagen": "I6",
           "afirmaciones": [
             "A20"
           ]
         },
         {
           "nombre": "Comercio",
-          "texto": "También la Organización Mundial del Comercio.",
+          "texto": "La Organización Mundial del Comercio, heredera de un acuerdo anterior, el GATT, también tiene allí su sede.",
+          "imagen": "I7",
           "afirmaciones": [
             "A21"
-          ]
-        },
-        {
-          "nombre": "Derechos humanos",
-          "texto": "Aquí se reúne el Consejo de Derechos Humanos de la ONU.",
-          "afirmaciones": [
-            "A23"
-          ]
-        },
-        {
-          "nombre": "Y además",
-          "texto": "Agencias de telecomunicaciones, meteorología, propiedad intelectual y refugiados.",
-          "afirmaciones": [
-            "A22"
           ]
         }
       ],
@@ -386,47 +389,24 @@
         "A22",
         "A23"
       ],
-      "notas": "La Organización Mundial de la Salud es una agencia de la ONU, creada en 1948. La Organización Mundial del Comercio es heredera, desde los años noventa, del acuerdo GATT. El Consejo de Derechos Humanos, creado en 2006, lo forman 47 Estados. Y hay más agencias, como la dedicada a los refugiados."
+      "notas": "Además de la sede europea de la ONU, la ciudad reúne otros organismos. También se celebran allí las reuniones del Consejo de Derechos Humanos de la ONU, creado en 2006 y formado por 47 Estados. Y tienen allí su sede agencias dedicadas a las telecomunicaciones, la meteorología, la propiedad intelectual y los refugiados."
     },
     {
-      "tipo": "cronologia",
-      "titulo": "España entró, salió y volvió al CERN",
-      "hitos": [
-        {
-          "cuando": "1954",
-          "que": "Se funda el CERN, con sede junto a Ginebra.",
-          "destacado": true,
-          "afirmaciones": [
-            "A24"
-          ]
-        },
-        {
-          "cuando": "1961",
-          "que": "España ingresa en el laboratorio.",
-          "afirmaciones": [
-            "A25"
-          ]
-        },
-        {
-          "cuando": "Finales de los sesenta",
-          "que": "España lo abandona.",
-          "afirmaciones": [
-            "A25"
-          ]
-        },
-        {
-          "cuando": "1983",
-          "que": "España regresa.",
-          "afirmaciones": [
-            "A25"
-          ]
-        }
-      ],
+      "tipo": "foto",
+      "titulo": "También es una ciudad de ciencia",
+      "imagen": "I5",
+      "texto": {
+        "texto": "El CERN, laboratorio europeo de física de partículas, se fundó en 1954 y tiene su sede junto a Ginebra. España entró en 1961, salió a finales de los sesenta y volvió en 1983.",
+        "afirmaciones": [
+          "A24",
+          "A25"
+        ]
+      },
       "afirmaciones": [
         "A24",
         "A25"
       ],
-      "notas": "Ginebra también tiene un lugar en la ciencia. El CERN, el laboratorio europeo de física de partículas, se fundó en 1954 y tiene su sede junto a la ciudad, en la frontera entre Suiza y Francia. España ingresó en él, lo abandonó y más tarde regresó."
+      "notas": "Los organismos que reúne la zona no se dedican solo a la política. El CERN es el laboratorio europeo de física de partículas y tiene su sede junto a Ginebra, en la frontera entre Suiza y Francia. España ha tenido con él una relación de ida y vuelta: ingresó, lo abandonó y más tarde regresó."
     },
     {
       "tipo": "resumen",
@@ -506,6 +486,38 @@
       "autor": "Escuela flamenca, autor desconocido",
       "licencia": "Dominio público",
       "enlace": "https://commons.wikimedia.org/wiki/File:John_Calvin_-_Young.jpg"
+    },
+    {
+      "clave": "I4",
+      "archivo": "medios/i4.jpg",
+      "alt": "Vista de la rada de Ginebra, con el chorro de agua y la ciudad junto al lago, desde el monte Salève",
+      "autor": "Gzzz",
+      "licencia": "CC BY-SA 3.0",
+      "enlace": "https://commons.wikimedia.org/wiki/File:Rade_de_Gen%C3%A8ve_2012.jpg"
+    },
+    {
+      "clave": "I5",
+      "archivo": "medios/i5.jpg",
+      "alt": "El Globo de la Ciencia y la Innovación, una gran esfera de madera a la entrada del CERN",
+      "autor": "Roxaneweb",
+      "licencia": "CC BY-SA 4.0",
+      "enlace": "https://commons.wikimedia.org/wiki/File:CERN_globe_science_et_innovation.jpg"
+    },
+    {
+      "clave": "I6",
+      "archivo": "medios/i6.jpg",
+      "alt": "Edificio de la sede de la Organización Mundial de la Salud, en Ginebra",
+      "autor": "Yann Forget",
+      "licencia": "CC BY-SA 4.0",
+      "enlace": "https://commons.wikimedia.org/wiki/File:World_Health_Organisation_building_from_south.jpg"
+    },
+    {
+      "clave": "I7",
+      "archivo": "medios/i7.jpg",
+      "alt": "Fachada al lago del edificio de la Organización Mundial del Comercio, en Ginebra",
+      "autor": "E. Murray",
+      "licencia": "CC BY-SA 3.0",
+      "enlace": "https://commons.wikimedia.org/wiki/File:Cwr_lake_facade2.jpg"
     }
   ]
 }
