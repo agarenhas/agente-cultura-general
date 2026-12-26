@@ -1,0 +1,731 @@
+{
+  "tema_id": "2026-12-26-ginebra",
+  "pregunta_guia": "¿Por qué Ginebra es sede de tantos organismos internacionales?",
+  "polemico": false,
+  "afirmaciones": [
+    {
+      "id": "A01",
+      "texto": "Ginebra es una ciudad de Suiza, capital del cantón del mismo nombre, situada en el extremo suroeste del lago Lemán, donde el Ródano sale del lago.",
+      "tipo": "definicion",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/ginebra-2",
+          "titulo": "Ginebra",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "Capital del cantón homónimo, en el extremo suroeste del Lemán; el Ródano sale del lago y divide la ciudad."
+        },
+        {
+          "url": "https://www.larousse.fr/encyclopedie/ville/Gen%C3%A8ve/121087",
+          "titulo": "Genève",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "Ciudad suiza, capital de cantón, en el extremo del lago Lemán donde sale el Ródano."
+        }
+      ]
+    },
+    {
+      "id": "A02",
+      "texto": "En el siglo XVI, con Calvino, Ginebra se convirtió en refugio de protestantes perseguidos, sobre todo franceses, y en un foco del protestantismo llamado «la Roma protestante».",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/ville/Gen%C3%A8ve/121087",
+          "titulo": "Genève",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "Calvino hizo de Ginebra la «Roma del protestantismo», centro de difusión de su fe por Francia y Europa."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/ginevra_(Enciclopedia-Italiana)/",
+          "titulo": "Ginevra (Enciclopedia Italiana)",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "La Ginebra de Calvino atrajo a perseguidos religiosos, sobre todo franceses, también italianos y otros."
+        },
+        {
+          "url": "https://www.cambridge.org/core/books/abs/john-calvin-in-context/refugees/FC26443A1BFB15815811E53F508CF90E",
+          "titulo": "John Calvin in Context: Refugees",
+          "editor": "Cambridge University Press",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "Ginebra, de unos 10.000 habitantes, duplicó su población con los refugiados protestantes franceses."
+        }
+      ]
+    },
+    {
+      "id": "A03",
+      "texto": "Ginebra entró en la Confederación Suiza en tiempos del Congreso de Viena: en 1814 o en 1815, según la fuente.",
+      "tipo": "fecha",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/ville/Gen%C3%A8ve/121087",
+          "titulo": "Genève",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "Ginebra se unió a la Confederación en 1814 y en 1815 amplió su territorio hasta formar el cantón actual."
+        },
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/ginebra-2",
+          "titulo": "Ginebra",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "Fecha en 1815 la adhesión de Ginebra a la Confederación Helvética."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/svizzera/",
+          "titulo": "Svizzera",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "Ginebra entró en la Confederación en la época del Congreso de Viena, junto con Neuchâtel y Valais."
+        }
+      ]
+    },
+    {
+      "id": "A04",
+      "texto": "En 1815 el Congreso de Viena reconoció la neutralidad permanente de Suiza.",
+      "tipo": "hecho",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.cambridge.org/core/books/abs/politics-of-switzerland/neutrality/404ABF58BFCF304C254F215C0E4295CF",
+          "titulo": "The Politics of Switzerland: Neutrality",
+          "editor": "Cambridge University Press",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "El enviado suizo Pictet de Rochemont logró en Viena que las potencias reconocieran la neutralidad permanente y armada."
+        },
+        {
+          "url": "https://www.enciclopedia.cat/ec-gec-0064490.xml",
+          "titulo": "Suïssa",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "El Congreso de Viena reconoció en 1815 las fronteras suizas y su neutralidad permanente."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/svizzera/",
+          "titulo": "Svizzera",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "El Congreso de Viena de 1815 reconoció solemnemente la neutralidad perpetua de Suiza."
+        }
+      ]
+    },
+    {
+      "id": "A05",
+      "texto": "El ginebrino Henry Dunant presenció las consecuencias de la batalla de Solferino (1859) y en 1862 publicó un libro que proponía sociedades de socorro y un acuerdo internacional para proteger a las víctimas de guerra.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/personnage/Henry_Dunant/117351",
+          "titulo": "Henry Dunant",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "Tras ver a los heridos de Solferino, publicó en 1862 un libro proponiendo sociedades de socorro y un tratado internacional."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/henry-dunant_(Dizionario-di-Storia)/",
+          "titulo": "Henry Dunant",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "Nacido en Ginebra en 1828, escribió tras Solferino «Un recuerdo de Solferino» (1862) sobre el sufrimiento de los heridos."
+        }
+      ]
+    },
+    {
+      "id": "A06",
+      "texto": "En 1863 se formó en Ginebra un comité para socorrer a los heridos de guerra, origen de la Cruz Roja; desde 1875 se llama Comité Internacional de la Cruz Roja.",
+      "tipo": "fecha",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/personnage/Henry_Dunant/117351",
+          "titulo": "Henry Dunant",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "En febrero de 1863 se creó el comité de socorro a militares heridos, rebautizado CICR en 1875."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/henry-dunant_(Dizionario-di-Storia)/",
+          "titulo": "Henry Dunant",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "El libro de Dunant inspiró la conferencia de Ginebra de 1863, que condujo a la fundación de la Cruz Roja."
+        }
+      ]
+    },
+    {
+      "id": "A07",
+      "texto": "El 22 de agosto de 1864 se firmó en Ginebra el primer Convenio de Ginebra, para proteger a los militares heridos en campaña.",
+      "tipo": "fecha",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/personnage/Henry_Dunant/117351",
+          "titulo": "Henry Dunant",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "El 22 de agosto de 1864 doce gobiernos europeos firmaron el primer Convenio de Ginebra sobre militares heridos."
+        },
+        {
+          "url": "https://blogs.loc.gov/law/2023/10/the-alabama-arbitration-geneva-1872-pic-of-the-week/",
+          "titulo": "The Alabama Arbitration, Geneva 1872",
+          "editor": "Library of Congress",
+          "nivel": 1,
+          "consultada": "2026-12-26",
+          "apoyo": "La sala del ayuntamiento de Ginebra llamada Alabama fue donde se concluyó en 1864 el primer Convenio de Ginebra."
+        }
+      ]
+    },
+    {
+      "id": "A08",
+      "texto": "Los cuatro Convenios de Ginebra del 12 de agosto de 1949 protegen a heridos y enfermos en campaña, a heridos y náufragos en el mar, a prisioneros de guerra y a civiles.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/divers/conventions_de_Gen%C3%A8ve/121091",
+          "titulo": "Conventions de Genève",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "La conferencia de 1949 adoptó cuatro convenios: heridos en campaña, en el mar, prisioneros y civiles."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/ginevra/",
+          "titulo": "Ginevra",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "Sitúa en Ginebra, el 12 de agosto de 1949, los convenios de derecho humanitario, completados en 1977."
+        }
+      ]
+    },
+    {
+      "id": "A09",
+      "texto": "En 1872 un tribunal reunido en Ginebra resolvió por arbitraje la reclamación de Estados Unidos contra el Reino Unido por los daños del Alabama y otros buques sudistas armados en territorio británico.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://blogs.loc.gov/law/2023/10/the-alabama-arbitration-geneva-1872-pic-of-the-week/",
+          "titulo": "The Alabama Arbitration, Geneva 1872",
+          "editor": "Library of Congress",
+          "nivel": 1,
+          "consultada": "2026-12-26",
+          "apoyo": "El Tratado de Washington de 1871 remitió las reclamaciones del Alabama a un tribunal en Ginebra, que falló en 1872."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/questione-dell-alabama_(Enciclopedia-Italiana)/",
+          "titulo": "Alabama, Questione dell'",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "El arbitraje de Ginebra falló el 14 de septiembre de 1872 sobre daños del Alabama y otros buques."
+        }
+      ]
+    },
+    {
+      "id": "A10",
+      "texto": "El tribunal de Ginebra condenó al Reino Unido a pagar 15,5 millones de dólares a Estados Unidos en 1872, y la controversia se resolvió sin guerra.",
+      "tipo": "cifra",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://blogs.loc.gov/law/2023/10/the-alabama-arbitration-geneva-1872-pic-of-the-week/",
+          "titulo": "The Alabama Arbitration, Geneva 1872",
+          "editor": "Library of Congress",
+          "nivel": 1,
+          "consultada": "2026-12-26",
+          "apoyo": "El laudo ordenó al Reino Unido pagar 15,5 millones de dólares, intereses incluidos."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/questione-dell-alabama_(Enciclopedia-Italiana)/",
+          "titulo": "Alabama, Questione dell'",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "Indemnización de 15.500.000 dólares; reforzó el arbitraje como alternativa a la guerra."
+        }
+      ],
+      "cifra": {
+        "valor": 15.5,
+        "unidad": "millones de dólares",
+        "anio": 1872
+      }
+    },
+    {
+      "id": "A11",
+      "texto": "Ginebra se eligió para el arbitraje del Alabama, entre otras razones, porque Suiza se mantenía neutral en una Europa en conflicto y la ciudad tenía buenas comunicaciones internacionales.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://blogs.loc.gov/law/2023/10/the-alabama-arbitration-geneva-1872-pic-of-the-week/",
+          "titulo": "The Alabama Arbitration, Geneva 1872",
+          "editor": "Library of Congress",
+          "nivel": 1,
+          "consultada": "2026-12-26",
+          "apoyo": "Europa estaba en conflicto y Suiza era neutral; además Ginebra tenía buenas comunicaciones internacionales."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/questione-dell-alabama_(Enciclopedia-Italiana)/",
+          "titulo": "Alabama, Questione dell'",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "Confirma que el arbitraje se celebró en Ginebra y dictó sentencia en 1872."
+        }
+      ]
+    },
+    {
+      "id": "A12",
+      "texto": "En abril de 1919, durante las negociaciones de paz tras la Primera Guerra Mundial, se eligió Ginebra como sede de la futura Sociedad de Naciones.",
+      "tipo": "fecha",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://guides.loc.gov/chronicling-america-league-of-nations",
+          "titulo": "League of Nations: Topics in Chronicling America",
+          "editor": "Library of Congress",
+          "nivel": 1,
+          "consultada": "2026-12-26",
+          "apoyo": "La cronología fecha el 11 de abril de 1919 la elección de Ginebra como sede de la Sociedad de Naciones."
+        },
+        {
+          "url": "https://www.larousse.fr/archives/histoire_de_france/page/1158",
+          "titulo": "Dictionnaire de l'Histoire de France: SDN",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "La SDN, creada en 1919, tuvo su sede en Ginebra, en un país neutral."
+        }
+      ]
+    },
+    {
+      "id": "A13",
+      "texto": "La neutralidad suiza pesó en la elección: Ginebra se impuso a la candidatura de Bruselas, capital de una Bélgica recién invadida, con el apoyo del presidente estadounidense Woodrow Wilson.",
+      "tipo": "interpretacion",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.cambridge.org/core/books/ways-of-seeing-international-organisations/placeholders/FB478330D9A7D65F79C4FEA952EE545B",
+          "titulo": "Ways of Seeing International Organisations: Placeholders",
+          "editor": "Cambridge University Press",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "Bruselas casi superó a Ginebra; Wilson prefirió la Suiza neutral a la Bélgica recién invadida."
+        },
+        {
+          "url": "https://www.larousse.fr/archives/histoire_de_france/page/1158",
+          "titulo": "Dictionnaire de l'Histoire de France: SDN",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "Destaca que la sede estaba en Ginebra, es decir, en un país neutral."
+        }
+      ]
+    },
+    {
+      "id": "A14",
+      "texto": "La Sociedad de Naciones funcionó en Ginebra desde 1920 hasta su desaparición en 1946.",
+      "tipo": "fecha",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/divers/SDN/144659",
+          "titulo": "SDN",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "La SDN tuvo su sede en Ginebra de 1920 a 1946 y en abril de 1946 dejó paso a la ONU."
+        },
+        {
+          "url": "https://www.larousse.fr/archives/histoire_de_france/page/1158",
+          "titulo": "Dictionnaire de l'Histoire de France: SDN",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "La SDN, creada en 1919, tenía su sede en Ginebra."
+        },
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/ginebra-2",
+          "titulo": "Ginebra",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "Ginebra acogió la Sociedad de Naciones en 1920, sustituida en 1946 por la delegación europea de la ONU."
+        }
+      ]
+    },
+    {
+      "id": "A15",
+      "texto": "La Organización Internacional del Trabajo, creada en 1919 con la Sociedad de Naciones, tiene su sede en Ginebra y es un organismo especializado de la ONU desde 1946.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/organitzacio-internacional-del-treball",
+          "titulo": "Organització Internacional del Treball",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "Creada en la Conferencia de Paz de 1919; desde 1946 agencia de la ONU, con sede en Ginebra."
+        },
+        {
+          "url": "https://knowledge-centre-translation-interpretation.ec.europa.eu/en/international-organisations",
+          "titulo": "International organisations",
+          "editor": "Comisión Europea",
+          "nivel": 1,
+          "consultada": "2026-12-26",
+          "apoyo": "Incluye la OIT entre las organizaciones con sede en Ginebra."
+        }
+      ]
+    },
+    {
+      "id": "A16",
+      "texto": "El Palacio de las Naciones se construyó como sede propia de la Sociedad de Naciones y se terminó en 1936 o 1937, según la fuente, poco antes de la Segunda Guerra Mundial.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.cambridge.org/core/journals/leiden-journal-of-international-law/article/designing-for-international-law-the-architecture-of-international-organizations-19221952/856D3FA00FA16A1FCF1E4FF7DF414B2A",
+          "titulo": "Designing for international law",
+          "editor": "Cambridge University Press",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "Sede de la SDN construida entre 1927 y 1936; la ocupó apenas tres años antes de la guerra."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/ginevra/",
+          "titulo": "Ginevra",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "La Sociedad de Naciones se alojó en un palacio construido entre 1929 y 1937."
+        }
+      ]
+    },
+    {
+      "id": "A17",
+      "texto": "Tras la Segunda Guerra Mundial, la ONU fijó su sede central en Nueva York, pero mantuvo en Ginebra, en el Palacio de las Naciones, su sede europea.",
+      "tipo": "hecho",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://news.un.org/en/story/2002/09/44772-switzerland-admitted-190th-member-united-nations",
+          "titulo": "Switzerland admitted as 190th member of United Nations",
+          "editor": "Naciones Unidas",
+          "nivel": 1,
+          "consultada": "2026-12-26",
+          "apoyo": "Sitúa la sede de la ONU en Nueva York y en Ginebra su sede europea, el Palacio de las Naciones."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/ginevra/",
+          "titulo": "Ginevra",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "Desde 1945 Ginebra es la sede europea de la ONU."
+        },
+        {
+          "url": "https://www.larousse.fr/encyclopedie/ville/Gen%C3%A8ve/121087",
+          "titulo": "Genève",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "Desde la creación de la ONU, Ginebra alberga su sede europea."
+        }
+      ]
+    },
+    {
+      "id": "A18",
+      "texto": "Aunque Ginebra albergaba la sede europea de la ONU, Suiza no ingresó en la organización hasta el 10 de septiembre de 2002, como su miembro número 190.",
+      "tipo": "fecha",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://news.un.org/en/story/2002/09/44772-switzerland-admitted-190th-member-united-nations",
+          "titulo": "Switzerland admitted as 190th member of United Nations",
+          "editor": "Naciones Unidas",
+          "nivel": 1,
+          "consultada": "2026-12-26",
+          "apoyo": "El 10 de septiembre de 2002 la Asamblea General admitió a Suiza como miembro número 190."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/svizzera/",
+          "titulo": "Svizzera",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "Suiza permaneció casi seis décadas fuera de la ONU y se adhirió en 2002."
+        }
+      ]
+    },
+    {
+      "id": "A19",
+      "texto": "Los suizos rechazaron en referéndum entrar en la ONU en 1986 y lo aprobaron en 2002, con un 54 % de votos a favor.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.enciclopedia.cat/ec-gec-0064490.xml",
+          "titulo": "Suïssa",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "Referéndum de 1986 contrario al ingreso en la ONU y de 2002 favorable, con un 54 %."
+        },
+        {
+          "url": "https://news.un.org/en/story/2002/09/44772-switzerland-admitted-190th-member-united-nations",
+          "titulo": "Switzerland admitted as 190th member of United Nations",
+          "editor": "Naciones Unidas",
+          "nivel": 1,
+          "consultada": "2026-12-26",
+          "apoyo": "Recoge el ingreso de Suiza en la ONU en septiembre de 2002."
+        }
+      ]
+    },
+    {
+      "id": "A20",
+      "texto": "La Organización Mundial de la Salud, agencia de la ONU creada en 1948, tiene su sede en Ginebra.",
+      "tipo": "hecho",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/organitzacio-mundial-de-la-salut",
+          "titulo": "Organització Mundial de la Salut",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "Agencia de la ONU creada en 1948, con sede en Ginebra."
+        },
+        {
+          "url": "https://knowledge-centre-translation-interpretation.ec.europa.eu/en/international-organisations",
+          "titulo": "International organisations",
+          "editor": "Comisión Europea",
+          "nivel": 1,
+          "consultada": "2026-12-26",
+          "apoyo": "Incluye la OMS entre las organizaciones con sede en Ginebra."
+        }
+      ]
+    },
+    {
+      "id": "A21",
+      "texto": "La Organización Mundial del Comercio, heredera desde los años noventa del acuerdo GATT, tiene su sede en Ginebra.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/ginebra-2",
+          "titulo": "Ginebra",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "Ginebra acoge el antiguo GATT, desde 1994 Organización Mundial del Comercio."
+        },
+        {
+          "url": "https://knowledge-centre-translation-interpretation.ec.europa.eu/en/international-organisations",
+          "titulo": "International organisations",
+          "editor": "Comisión Europea",
+          "nivel": 1,
+          "consultada": "2026-12-26",
+          "apoyo": "Sitúa en Ginebra la Organización Mundial del Comercio."
+        }
+      ]
+    },
+    {
+      "id": "A22",
+      "texto": "En Ginebra tienen también su sede agencias dedicadas a las telecomunicaciones (UIT), la meteorología (OMM), la propiedad intelectual (OMPI) y los refugiados (ACNUR).",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": true,
+      "fuentes": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/ville/Gen%C3%A8ve/121087",
+          "titulo": "Genève",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "Cita entre las agencias de Ginebra la UIT, la OMM, la OMPI y el ACNUR."
+        },
+        {
+          "url": "https://www.eeas.europa.eu/un-geneva/who-we-are_en?s=62",
+          "titulo": "EU Delegation to the UN in Geneva: Who we are",
+          "editor": "Servicio Europeo de Acción Exterior",
+          "nivel": 1,
+          "consultada": "2026-12-26",
+          "apoyo": "La delegación de la UE en Ginebra sigue, entre otros, ACNUR, OMPI, UIT y OMM."
+        }
+      ]
+    },
+    {
+      "id": "A23",
+      "texto": "El Consejo de Derechos Humanos de la ONU, creado en 2006 y formado por 47 Estados, celebra sus reuniones en Ginebra.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": true,
+      "fuentes": [
+        {
+          "url": "https://www.exteriores.gob.es/RepresentacionesPermanentes/oficinadelasnacionesunidas/es/Organismo/Paginas/Otros/CDH.aspx",
+          "titulo": "Consejo de Derechos Humanos",
+          "editor": "Ministerio de Asuntos Exteriores de España",
+          "nivel": 1,
+          "consultada": "2026-12-26",
+          "apoyo": "Órgano creado en 2006, con 47 Estados miembros y sede en Ginebra; tres sesiones ordinarias al año."
+        },
+        {
+          "url": "https://www.eeas.europa.eu/un-geneva/who-we-are_en?s=62",
+          "titulo": "EU Delegation to the UN in Geneva: Who we are",
+          "editor": "Servicio Europeo de Acción Exterior",
+          "nivel": 1,
+          "consultada": "2026-12-26",
+          "apoyo": "La delegación de la UE en Ginebra sigue el Consejo de Derechos Humanos."
+        }
+      ]
+    },
+    {
+      "id": "A24",
+      "texto": "El CERN, el laboratorio europeo de física de partículas, fundado en 1954, tiene su sede junto a Ginebra, en la frontera entre Suiza y Francia.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.exteriores.gob.es/RepresentacionesPermanentes/oficinadelasnacionesunidas/es/Organismo/Paginas/Convenios-y-otras-OOII/CERN.aspx",
+          "titulo": "CERN",
+          "editor": "Ministerio de Asuntos Exteriores de España",
+          "nivel": 1,
+          "consultada": "2026-12-26",
+          "apoyo": "Fundado en 1954 por 12 países; en Ginebra, con la mayoría de instalaciones en territorio francés."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/cern/",
+          "titulo": "CERN",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-26",
+          "apoyo": "Sede en Ginebra, con laboratorios en la frontera franco-suiza junto a Meyrin y en Francia."
+        },
+        {
+          "url": "https://home.cern/cern-celebrates-40th-anniversary/",
+          "titulo": "CERN celebrates 40th Anniversary",
+          "editor": "CERN",
+          "nivel": 1,
+          "consultada": "2026-12-26",
+          "apoyo": "En 1952 el Consejo eligió un lugar junto a Ginebra; el CERN quedó establecido el 29 de septiembre de 1954."
+        }
+      ]
+    },
+    {
+      "id": "A25",
+      "texto": "España ingresó en el CERN en 1961, lo abandonó a finales de los años sesenta y regresó en 1983.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.exteriores.gob.es/RepresentacionesPermanentes/oficinadelasnacionesunidas/es/Organismo/Paginas/Convenios-y-otras-OOII/CERN.aspx",
+          "titulo": "CERN",
+          "editor": "Ministerio de Asuntos Exteriores de España",
+          "nivel": 1,
+          "consultada": "2026-12-26",
+          "apoyo": "España ingresó en 1961, salió en 1969 por motivos financieros y volvió en 1983."
+        },
+        {
+          "url": "https://aei.gob.es/noticias/70o-aniversario-cern-espana-120924-0900-h",
+          "titulo": "70º Aniversario del CERN en España",
+          "editor": "Agencia Estatal de Investigación",
+          "nivel": 1,
+          "consultada": "2026-12-26",
+          "apoyo": "Primer periodo de adhesión 1961-1968 y reingreso como miembro en 1983."
+        }
+      ]
+    },
+    {
+      "id": "A26",
+      "texto": "La Sala de los Derechos Humanos y de la Alianza de Civilizaciones del Palacio de las Naciones, renovada con dinero español, tiene una cúpula pintada por Miquel Barceló y se inauguró en 2008.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://media.un.org/unifeed/en/asset/u081/u081118c",
+          "titulo": "Geneva / Miguel Barcelo Ceiling",
+          "editor": "Naciones Unidas",
+          "nivel": 1,
+          "consultada": "2026-12-26",
+          "apoyo": "El 18 de noviembre de 2008 el rey presentó la sala con techo de Barceló; su coste y financiación fueron criticados."
+        },
+        {
+          "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/2008/refc20080801.aspx",
+          "titulo": "Referencia del Consejo de Ministros, 1 de agosto de 2008",
+          "editor": "Gobierno de España",
+          "nivel": 1,
+          "consultada": "2026-12-26",
+          "apoyo": "Aprobó 2.037.200 euros a la Fundación ONUART para renovar la Sala XX de la ONU en Ginebra."
+        }
+      ]
+    }
+  ],
+  "posturas": [],
+  "dudas": [
+    "No hallé una fuente abierta que explique por completo la elección de 1919; A13 se apoya en un capítulo de Cambridge y la segunda fuente solo confirma la sede en país neutral.",
+    "El mismo capítulo fecha en 1920 el gesto de Wilson (primera Asamblea); la guía de la Library of Congress fecha la elección el 11 de abril de 1919.",
+    "A11: solo la Library of Congress da las razones; Treccani solo confirma el lugar. A12: Larousse no confirma el mes ni el acto de elección. A07: la segunda fuente solo confirma que se concluyó en 1864.",
+    "Las razones de elegir Ginebra para el CERN (posición central, neutralidad, organismos ya presentes) solo las leí en home.cern (https://home.cern/opportunity-guest-edit-le-temps/); falta un segundo editor y se han dejado fuera.",
+    "A25: CERN y otras fuentes difieren en la fecha de salida de España (1968 o 1969).",
+    "A26: la financiación de la sala fue polémica en España; la cifra total no se ha verificado y queda fuera.",
+    "No encontré cifras actuales y fiables del número de organizaciones, misiones o reuniones en Ginebra; tampoco población reciente.",
+    "No encontré un mito extendido documentado; A18 (Suiza no entró en la ONU hasta 2002) puede servir como dato sorprendente.",
+    "Varias páginas de nobelprize.org, un.org y worldhistory.org devolvieron 403; britannica.com no se pudo abrir."
+  ],
+  "dominios_que_faltan": [
+    "ungeneva.org",
+    "icrc.org",
+    "hls-dhs-dss.ch",
+    "eda.admin.ch",
+    "ge.ch",
+    "public-archive.web.cern.ch",
+    "cern-courier.web.cern.ch"
+  ]
+}

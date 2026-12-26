@@ -1,0 +1,340 @@
+{
+  "tema_id": "2026-12-26-ginebra",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "Ginebra",
+      "gancho": "¿Por qué una ciudad junto a un lago alberga tantos organismos internacionales?",
+      "imagen": "I2",
+      "afirmaciones": [
+        "A01",
+        "A17"
+      ],
+      "notas": "Ginebra es una ciudad de Suiza, capital del cantón del mismo nombre, en el extremo suroeste del lago Lemán, donde el Ródano sale del lago. La foto muestra la avenida de banderas ante el Palacio de las Naciones, sede europea de la ONU."
+    },
+    {
+      "tipo": "idea_clave",
+      "titulo": "Tradición, neutralidad y herencia",
+      "afirmaciones": [
+        "A02",
+        "A06",
+        "A13",
+        "A17"
+      ],
+      "frases": [
+        {
+          "texto": "La ciudad ya acogía perseguidos y pactos internacionales antes del siglo XX.",
+          "afirmaciones": [
+            "A02",
+            "A07",
+            "A09"
+          ]
+        },
+        {
+          "texto": "La neutralidad suiza contó a favor al elegirla sede en 1919.",
+          "afirmaciones": [
+            "A12",
+            "A13"
+          ]
+        },
+        {
+          "texto": "La ONU heredó y mantuvo allí su sede europea.",
+          "afirmaciones": [
+            "A17"
+          ]
+        }
+      ],
+      "notas": "En el siglo XVI, con Calvino, Ginebra acogió a muchos perseguidos por motivos religiosos, sobre todo franceses, y se convirtió en un foco del protestantismo, llamada «la Roma del protestantismo»."
+    },
+    {
+      "tipo": "mapa",
+      "titulo": "En Viena, Suiza quedó neutral",
+      "region": "europa",
+      "afirmaciones": [
+        "A01",
+        "A04",
+        "A03"
+      ],
+      "lugares": [
+        {
+          "nombre": "Ginebra",
+          "lat": 46.2044,
+          "lon": 6.1432,
+          "texto": "En Suiza, a orillas del lago Lemán",
+          "destacado": true,
+          "afirmaciones": [
+            "A01"
+          ]
+        },
+        {
+          "nombre": "Viena",
+          "lat": 48.2082,
+          "lon": 16.3738,
+          "texto": "Congreso de 1815: neutralidad permanente",
+          "afirmaciones": [
+            "A04"
+          ]
+        }
+      ],
+      "notas": "En 1815 el Congreso de Viena reconoció la neutralidad permanente de Suiza. Ginebra había entrado en la Confederación Suiza en esos mismos años: Larousse lo fecha el 12 de septiembre de 1814 y otras obras en 1815, cuando el Congreso fijó el territorio del cantón."
+    },
+    {
+      "tipo": "proceso",
+      "titulo": "Un ginebrino impulsó la ayuda a los heridos",
+      "afirmaciones": [
+        "A05",
+        "A06",
+        "A07"
+      ],
+      "pasos": [
+        {
+          "texto": "1859: Henry Dunant ve las consecuencias de Solferino",
+          "afirmaciones": [
+            "A05"
+          ]
+        },
+        {
+          "texto": "1862: propone en un libro sociedades de socorro y un acuerdo",
+          "afirmaciones": [
+            "A05"
+          ]
+        },
+        {
+          "texto": "1863: nace en Ginebra el comité de la Cruz Roja",
+          "afirmaciones": [
+            "A06"
+          ]
+        },
+        {
+          "texto": "1864: primer Convenio de Ginebra, para militares heridos",
+          "destacado": true,
+          "afirmaciones": [
+            "A07"
+          ]
+        }
+      ],
+      "notas": "El libro proponía sociedades de socorro y un acuerdo internacional para proteger a las víctimas de guerra. Del comité fundador de 1863 procede el actual Comité Internacional de la Cruz Roja. El primer Convenio se firmó en Ginebra el 22 de agosto de 1864."
+    },
+    {
+      "tipo": "cronologia",
+      "titulo": "Después llegaron más acuerdos y organismos",
+      "afirmaciones": [
+        "A09",
+        "A12",
+        "A15",
+        "A08",
+        "A10",
+        "A13"
+      ],
+      "hitos": [
+        {
+          "cuando": "1872",
+          "que": "Un arbitraje cierra sin guerra el caso Alabama",
+          "afirmaciones": [
+            "A09",
+            "A10"
+          ]
+        },
+        {
+          "cuando": "1919",
+          "que": "Se elige Ginebra para la Sociedad de Naciones",
+          "destacado": true,
+          "afirmaciones": [
+            "A12"
+          ]
+        },
+        {
+          "cuando": "1919",
+          "que": "Nace la OIT, con sede en Ginebra",
+          "afirmaciones": [
+            "A15"
+          ]
+        },
+        {
+          "cuando": "1949",
+          "que": "Cuatro Convenios protegen a las víctimas de guerra",
+          "afirmaciones": [
+            "A08"
+          ]
+        }
+      ],
+      "notas": "En 1872 el tribunal resolvió la reclamación de Estados Unidos contra el Reino Unido por los daños del Alabama y otros buques sudistas armados en territorio británico, y condenó al Reino Unido a pagar 15,5 millones de dólares. En 1919, la neutralidad contó a favor: la Sociedad de Naciones tendría su sede en un país neutral, y el presidente Woodrow Wilson prefirió la Suiza neutral a Bélgica, recién invadida. Los cuatro Convenios del 12 de agosto de 1949 protegen a heridos y enfermos en campaña, a heridos y náufragos en el mar, a prisioneros de guerra y a civiles. La OIT es la Organización Internacional del Trabajo, hoy organismo especializado de la ONU."
+    },
+    {
+      "tipo": "imagen_comentada",
+      "titulo": "Un palacio, dos organizaciones",
+      "imagen": "I1",
+      "afirmaciones": [
+        "A16",
+        "A14",
+        "A17"
+      ],
+      "llamadas": [
+        {
+          "x": 0.37,
+          "y": 0.36,
+          "texto": "Construido para la Sociedad de Naciones, terminado en 1936 o 1937",
+          "afirmaciones": [
+            "A16"
+          ]
+        },
+        {
+          "x": 0.14,
+          "y": 0.5,
+          "texto": "La Sociedad funcionó en Ginebra de 1920 a 1946",
+          "afirmaciones": [
+            "A14"
+          ]
+        },
+        {
+          "x": 0.78,
+          "y": 0.56,
+          "texto": "Hoy, sede europea de la ONU",
+          "afirmaciones": [
+            "A17"
+          ]
+        }
+      ],
+      "notas": "El Palacio de las Naciones se construyó como sede propia de la Sociedad de Naciones y se terminó poco antes de la Segunda Guerra Mundial. Tras la guerra, la ONU fijó su sede central en Nueva York, pero mantuvo en Ginebra su sede europea."
+    },
+    {
+      "tipo": "cifras",
+      "titulo": "Suiza acogió a la ONU antes de ingresar",
+      "afirmaciones": [
+        "A17",
+        "A18",
+        "A19"
+      ],
+      "cifras": [
+        {
+          "valor": "1986",
+          "contexto": "Los suizos rechazan en referéndum entrar en la ONU",
+          "afirmaciones": [
+            "A19"
+          ]
+        },
+        {
+          "valor": "54 %",
+          "contexto": "Algo más de este porcentaje aprueba el ingreso en marzo de 2002",
+          "afirmaciones": [
+            "A19"
+          ]
+        },
+        {
+          "valor": "2002",
+          "contexto": "Suiza ingresa como miembro número 190",
+          "destacado": true,
+          "afirmaciones": [
+            "A18"
+          ]
+        }
+      ],
+      "notas": "El ingreso se aprobó en referéndum el 3 de marzo de 2002 y se produjo el 10 de septiembre de 2002."
+    },
+    {
+      "tipo": "cifras",
+      "titulo": "Salud, física, comercio y derechos, hoy allí",
+      "notas": "En Ginebra tienen también su sede agencias dedicadas a las telecomunicaciones (UIT), la meteorología (OMM), la propiedad intelectual (OMPI) y los refugiados (ACNUR). El CERN se fundó en 1954; España ingresó en 1961, lo abandonó a finales de los años sesenta y regresó en 1983. El Consejo de Derechos Humanos, creado en 2006, se reúne en Ginebra.",
+      "afirmaciones": [
+        "A20",
+        "A21",
+        "A23",
+        "A24",
+        "A22",
+        "A25"
+      ],
+      "cifras": [
+        {
+          "valor": "1948",
+          "contexto": "Nace la Organización Mundial de la Salud",
+          "afirmaciones": [
+            "A20"
+          ]
+        },
+        {
+          "valor": "1954",
+          "contexto": "Se funda el CERN, laboratorio de física",
+          "afirmaciones": [
+            "A24"
+          ]
+        },
+        {
+          "valor": "Años 90",
+          "contexto": "La Organización Mundial del Comercio hereda el GATT",
+          "afirmaciones": [
+            "A21"
+          ]
+        },
+        {
+          "valor": "47",
+          "contexto": "Estados en el Consejo de Derechos Humanos",
+          "afirmaciones": [
+            "A23"
+          ],
+          "destacado": true
+        }
+      ]
+    },
+    {
+      "tipo": "resumen",
+      "titulo": "Cinco claves para recordar",
+      "afirmaciones": [
+        "A06",
+        "A13",
+        "A17"
+      ],
+      "puntos": [
+        {
+          "texto": "Ya en el siglo XVI acogía a perseguidos.",
+          "afirmaciones": [
+            "A02"
+          ]
+        },
+        {
+          "texto": "Allí se gestaron la Cruz Roja y el primer Convenio.",
+          "afirmaciones": [
+            "A06",
+            "A07"
+          ]
+        },
+        {
+          "texto": "La neutralidad suiza jugó a su favor.",
+          "afirmaciones": [
+            "A04",
+            "A13"
+          ]
+        },
+        {
+          "texto": "Fue sede de la Sociedad de Naciones.",
+          "afirmaciones": [
+            "A14"
+          ]
+        },
+        {
+          "texto": "La ONU mantiene allí su sede europea.",
+          "afirmaciones": [
+            "A17"
+          ]
+        }
+      ]
+    }
+  ],
+  "imagenes": [
+    {
+      "clave": "I1",
+      "archivo": "medios/i1.jpg",
+      "alt": "Fachada y patio del Palacio de las Naciones, en Ginebra",
+      "autor": "Vassil",
+      "licencia": "CC0",
+      "enlace": "https://commons.wikimedia.org/wiki/File:Palace_of_Nations_Geneva_20102014_02.jpg"
+    },
+    {
+      "clave": "I2",
+      "archivo": "medios/i2.jpg",
+      "alt": "Avenida de banderas ante el Palacio de las Naciones, en Ginebra",
+      "autor": "Gryffindor",
+      "licencia": "CC BY-SA 3.0",
+      "enlace": "https://commons.wikimedia.org/wiki/File:Palais_des_Nations_5.jpg"
+    }
+  ]
+}

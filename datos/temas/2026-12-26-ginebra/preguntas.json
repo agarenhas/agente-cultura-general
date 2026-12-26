@@ -1,0 +1,123 @@
+{
+  "tema_id": "2026-12-26-ginebra",
+  "preguntas": [
+    {
+      "id": "2026-12-26-P1",
+      "enunciado": "¿Qué organización humanitaria tiene su origen en un comité formado en Ginebra en 1863, tras la experiencia de Henry Dunant en Solferino?",
+      "opciones": [
+        "Médicos Sin Fronteras",
+        "La Cruz Roja",
+        "Amnistía Internacional",
+        "Save the Children"
+      ],
+      "correcta": 1,
+      "explicacion": "El comité fundador de 1863, ligado a Henry Dunant, dio origen al actual Comité Internacional de la Cruz Roja. Médicos Sin Fronteras puede tentar por su ayuda sanitaria en los conflictos, pero no procede de aquel comité.",
+      "dificultad": "facil",
+      "afirmaciones": [
+        "A05",
+        "A06"
+      ],
+      "diapositiva": 4,
+      "caduca": false,
+      "retirada": false
+    },
+    {
+      "id": "2026-12-26-P2",
+      "enunciado": "¿Para qué organización se construyó como sede propia el Palacio de las Naciones de Ginebra?",
+      "opciones": [
+        "La Organización de las Naciones Unidas",
+        "La Organización Mundial del Comercio",
+        "La Sociedad de Naciones",
+        "El Comité Internacional de la Cruz Roja"
+      ],
+      "correcta": 2,
+      "explicacion": "El palacio se levantó en los años treinta para la Sociedad de Naciones, que funcionó en Ginebra de 1920 a 1946. La ONU es la confusión habitual porque hoy tiene allí su sede europea, pero heredó un edificio pensado para su predecesora.",
+      "dificultad": "facil",
+      "afirmaciones": [
+        "A16",
+        "A14"
+      ],
+      "diapositiva": 6,
+      "caduca": false,
+      "retirada": false
+    },
+    {
+      "id": "2026-12-26-P3",
+      "enunciado": "¿Qué reunión internacional reconoció en 1815 la neutralidad permanente de Suiza, el país de Ginebra?",
+      "opciones": [
+        "El Congreso de Viena",
+        "El Congreso de Berlín",
+        "El Congreso de Verona",
+        "El Congreso de Aquisgrán"
+      ],
+      "correcta": 0,
+      "explicacion": "El Congreso de Viena reconoció en 1815 la neutralidad permanente de Suiza. El Congreso de Berlín puede confundir por ser otra gran cita diplomática del siglo XIX, pero el reconocimiento de la neutralidad suiza se hizo en Viena.",
+      "dificultad": "media",
+      "afirmaciones": [
+        "A04"
+      ],
+      "diapositiva": 3,
+      "caduca": false,
+      "retirada": false
+    },
+    {
+      "id": "2026-12-26-P4",
+      "enunciado": "¿A quiénes se propuso proteger el primer Convenio de Ginebra, firmado en 1864?",
+      "opciones": [
+        "A los prisioneros capturados en combate",
+        "A los civiles de las zonas ocupadas",
+        "A los náufragos de los buques de guerra",
+        "A los militares heridos en campaña"
+      ],
+      "correcta": 3,
+      "explicacion": "El convenio de 1864 se centró en los militares heridos en campaña. La protección de los civiles, que hoy se asocia mucho a Ginebra, figura entre los cuatro Convenios de 1949.",
+      "dificultad": "media",
+      "afirmaciones": [
+        "A07"
+      ],
+      "diapositiva": 4,
+      "caduca": false,
+      "retirada": false
+    },
+    {
+      "id": "2026-12-26-P5",
+      "enunciado": "Aunque Ginebra albergaba desde hacía décadas su sede europea, ¿en qué año ingresó Suiza en la ONU?",
+      "opciones": [
+        "1945",
+        "2002",
+        "1986",
+        "1955"
+      ],
+      "correcta": 1,
+      "explicacion": "Suiza ingresó en septiembre de 2002, después de aprobarlo en referéndum ese mismo año. En 1986 también se votó la entrada, pero los suizos la rechazaron.",
+      "dificultad": "media",
+      "afirmaciones": [
+        "A18",
+        "A19"
+      ],
+      "diapositiva": 7,
+      "caduca": false,
+      "retirada": false
+    },
+    {
+      "id": "2026-12-26-P6",
+      "enunciado": "¿Qué originó la reclamación de Estados Unidos contra el Reino Unido en el caso Alabama, resuelto por arbitraje en Ginebra en 1872?",
+      "opciones": [
+        "La captura de enviados sudistas a bordo de un barco británico",
+        "Los préstamos concedidos por bancos británicos al bando sudista",
+        "Los daños de buques sudistas armados en territorio británico",
+        "Los derechos de pesca de ambos países en el Atlántico norte"
+      ],
+      "correcta": 2,
+      "explicacion": "Estados Unidos reclamó por los daños del Alabama y otros buques sudistas armados en territorio británico, y el tribunal condenó al Reino Unido a pagar 15,5 millones de dólares. La captura de enviados sudistas en un barco británico suena propia de la misma época, pero lo que se juzgó en Ginebra fueron los daños causados por esos buques.",
+      "dificultad": "dificil",
+      "afirmaciones": [
+        "A09",
+        "A10"
+      ],
+      "diapositiva": 5,
+      "caduca": false,
+      "retirada": false
+    }
+  ]
+}
