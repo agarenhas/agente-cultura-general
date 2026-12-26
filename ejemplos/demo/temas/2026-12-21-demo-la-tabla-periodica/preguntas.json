@@ -16,7 +16,7 @@
       "afirmaciones": [
         "A02"
       ],
-      "diapositiva": 3,
+      "diapositiva": 4,
       "caduca": false,
       "retirada": false
     },
@@ -35,7 +35,7 @@
       "afirmaciones": [
         "A03"
       ],
-      "diapositiva": 2,
+      "diapositiva": 3,
       "caduca": false,
       "retirada": false
     },
@@ -54,7 +54,7 @@
       "afirmaciones": [
         "A05"
       ],
-      "diapositiva": 3,
+      "diapositiva": 4,
       "caduca": false,
       "retirada": false
     },
@@ -73,7 +73,7 @@
       "afirmaciones": [
         "A09"
       ],
-      "diapositiva": 3,
+      "diapositiva": 4,
       "caduca": false,
       "retirada": false
     },
@@ -92,7 +92,7 @@
       "afirmaciones": [
         "A07"
       ],
-      "diapositiva": 5,
+      "diapositiva": 6,
       "caduca": false,
       "retirada": false
     },
@@ -111,7 +111,7 @@
       "afirmaciones": [
         "A14"
       ],
-      "diapositiva": 2,
+      "diapositiva": 3,
       "caduca": false,
       "retirada": false
     }

@@ -12,12 +12,38 @@
       ]
     },
     {
+      "tipo": "contexto",
+      "titulo": "Para situarse",
+      "notas": "Marie Curie nació en Varsovia en 1867. Se trasladó a París en 1891 para estudiar en la Sorbona. En 1898 descubrió con Pierre Curie el polonio y el radio. Llamó polonio al primero de esos elementos en honor a Polonia, su país natal.",
+      "afirmaciones": [
+        "A01"
+      ],
+      "que_es": {
+        "texto": "Marie Curie nació en Varsovia en 1867.",
+        "afirmaciones": [
+          "A01"
+        ]
+      },
+      "donde_y_cuando": {
+        "texto": "Se trasladó a París en 1891 para estudiar en la Sorbona.",
+        "afirmaciones": [
+          "A02"
+        ]
+      },
+      "por_que_importa": {
+        "texto": "En 1898 descubrió con Pierre Curie el polonio y el radio.",
+        "afirmaciones": [
+          "A03"
+        ]
+      }
+    },
+    {
       "tipo": "idea_clave",
       "titulo": "Lo esencial",
       "afirmaciones": [
         "A03"
       ],
-      "notas": "",
+      "notas": "En 1898 descubrió con Pierre Curie el polonio y el radio. Marie Curie nació en Varsovia en 1867. Se trasladó a París en 1891 para estudiar en la Sorbona. Fue la primera mujer que ganó un premio Nobel. Recibió el Nobel de Física en 1903, compartido con Pierre Curie y Henri Becquerel. Recibió el Nobel de Química en 1911, en solitario.",
       "frases": [
         {
           "texto": "Nació en Varsovia en 1867 e investigó en París.",
@@ -51,7 +77,7 @@
         "A01",
         "A02"
       ],
-      "notas": "",
+      "notas": "Marie Curie nació en Varsovia en 1867. Se trasladó a París en 1891 para estudiar en la Sorbona. En 1898 descubrió con Pierre Curie el polonio y el radio. Llamó polonio al primero de esos elementos en honor a Polonia, su país natal.",
       "lugares": [
         {
           "nombre": "Varsovia",
@@ -82,7 +108,7 @@
         "A06",
         "A08"
       ],
-      "notas": "",
+      "notas": "Recibió el Nobel de Física en 1903, compartido con Pierre Curie y Henri Becquerel. Recibió el Nobel de Química en 1911, en solitario. Es la única persona con el Nobel en dos ciencias distintas: Física y Química.",
       "cifras": [
         {
           "valor": "2",
@@ -117,7 +143,7 @@
         "A12",
         "A13"
       ],
-      "notas": "",
+      "notas": "Para aislar el radio trataron toneladas de pechblenda, un mineral de uranio. Separaban el mineral en fracciones químicas y medían su radiactividad con un electrómetro. La radiactividad de cada fracción indicaba dónde se concentraban los elementos nuevos.",
       "pasos": [
         {
           "texto": "Tratar toneladas de pechblenda",
@@ -153,7 +179,7 @@
       "afirmaciones": [
         "A16"
       ],
-      "notas": "",
+      "notas": "En la fotografía, Marie y Pierre Curie aparecen en su laboratorio con el aparato que medía la radiactividad. Marie Curie nació en Varsovia en 1867. Se trasladó a París en 1891 para estudiar en la Sorbona.",
       "llamadas": [
         {
           "x": 0.32,
@@ -188,7 +214,7 @@
         "A09",
         "A10"
       ],
-      "notas": "",
+      "notas": "Henri Becquerel descubrió la radiactividad en 1896. Marie Curie acuñó el término «radiactividad». Marie Curie nació en Varsovia en 1867. Se trasladó a París en 1891 para estudiar en la Sorbona.",
       "se_cree": {
         "texto": "Marie Curie descubrió la radiactividad.",
         "afirmaciones": [
@@ -209,7 +235,7 @@
       "afirmaciones": [
         "A15"
       ],
-      "notas": ""
+      "notas": "El polonio y el radio ocuparon huecos de la tabla periódica. Marie Curie nació en Varsovia en 1867. Se trasladó a París en 1891 para estudiar en la Sorbona. En 1898 descubrió con Pierre Curie el polonio y el radio."
     },
     {
       "tipo": "resumen",
@@ -217,7 +243,7 @@
       "afirmaciones": [
         "A03"
       ],
-      "notas": "",
+      "notas": "En 1898 descubrió con Pierre Curie el polonio y el radio. Marie Curie nació en Varsovia en 1867. Recibió el Nobel de Física en 1903, compartido con Pierre Curie y Henri Becquerel. Recibió el Nobel de Química en 1911, en solitario. Henri Becquerel descubrió la radiactividad en 1896. Llamó polonio al primero de esos elementos en honor a Polonia, su país natal.",
       "puntos": [
         {
           "texto": "Nació en Varsovia en 1867.",

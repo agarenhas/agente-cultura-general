@@ -104,7 +104,7 @@ def test_un_tema_que_no_valida_no_se_construye(tmp_path: Path) -> None:
     shutil.copytree(DEMO, datos)
     ruta = datos / "temas" / "2026-12-22-demo-marie-curie" / "presentacion.json"
     contenido = json.loads(ruta.read_text("utf-8"))
-    contenido["diapositivas"][1]["titulo"] = "Un titular demasiado largo " * 5
+    contenido["diapositivas"][2]["titulo"] = "Un titular demasiado largo " * 20
     ruta.write_text(json.dumps(contenido, ensure_ascii=False), "utf-8")
     codigo = construir_sitio(cargar_config(), datos, tmp_path / "sitio", "https://x.invalid/", None, False)
     assert codigo == 1

@@ -246,6 +246,27 @@
 .pieza-otra { display: block; font: 700 20px var(--titulares); color: var(--secundario); text-transform: uppercase; letter-spacing: 0.06em; }
 .conexiones p { margin: 8px 0 0; font-size: 28px; line-height: 1.25; }
 
+/* Contexto: qué es, dónde y cuándo, por qué importa */
+.reveal .contexto { display: grid; gap: 34px; margin: 0; max-width: 1300px; }
+.reveal .contexto > div { display: grid; grid-template-columns: 300px 1fr; gap: 40px; align-items: baseline; padding-top: 18px; border-top: 2px solid var(--linea); }
+.reveal .contexto dt { font: 800 26px/1.2 var(--titulares); text-transform: uppercase; letter-spacing: 0.05em; color: var(--sala); }
+.reveal .contexto dd { margin: 0; font-size: 34px; line-height: 1.3; }
+
+/* Explicación: panel bajo el lienzo con las notas de la diapositiva actual */
+.explicacion {
+  flex: none;
+  max-height: 32vh;
+  overflow-y: auto;
+  padding: 14px max(24px, calc((100vw - 1180px) / 2));
+  border-top: 1px solid var(--linea);
+  background: var(--fondo-suave);
+  font: 1.08rem/1.55 var(--texto);
+  color: var(--tinta);
+}
+.explicacion[hidden] { display: none; }
+.explicacion::before { content: "Explicación"; display: block; font: 700 0.78rem var(--titulares); text-transform: uppercase; letter-spacing: 0.06em; color: var(--secundario); margin-bottom: 4px; }
+.barra-acciones button[aria-pressed="true"] { border-color: var(--tinta); background: var(--fondo-suave); }
+
 /* Referencias */
 .reveal .d-referencias .cuerpo { overflow-y: auto; font-size: 20px; line-height: 1.35; }
 .referencias { columns: 2; column-gap: 56px; margin: 0; padding-left: 1.6em; }
@@ -353,4 +374,11 @@ html.reveal-print .barra, html.print-pdf .barra { display: none; }
 .lectura .conexiones p { font-size: 1rem; }
 .lectura .referencias { columns: 1; font-size: 0.95rem; overflow-wrap: anywhere; }
 .lectura .creditos { font-size: 0.95rem; overflow-wrap: anywhere; }
-.lectura .notes { display: none; }
+.lectura .notes { display: block; margin-top: 22px; padding: 14px 16px; background: var(--fondo-suave); border-left: 5px solid var(--sala); font-size: 1.05rem; line-height: 1.5; }
+.lectura .notes p { margin: 0; }
+.lectura .d-portada .notes { color: var(--tinta); margin: 20px 20px 0; }
+.lectura .notes .etiqueta-explicacion { font: 700 0.8rem var(--titulares); text-transform: uppercase; letter-spacing: 0.06em; color: var(--secundario); margin-bottom: 6px; }
+.lectura .explicacion { display: none; }
+.lectura .contexto { display: grid; gap: 18px; margin: 0; }
+.lectura .contexto dt { font: 700 0.85rem var(--titulares); text-transform: uppercase; letter-spacing: 0.06em; color: var(--sala); margin-bottom: 4px; }
+.lectura .contexto dd { margin: 0; font-size: 1.15rem; line-height: 1.4; }

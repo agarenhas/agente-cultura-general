@@ -34,9 +34,11 @@ verificacion:
   max_descartadas: 0.25   # si se cae más, se rehace la documentación
 
 presentacion:
-  min_diapositivas: 7
-  max_diapositivas: 10    # sin contar la de referencias, que va siempre
-  max_palabras: 45        # por diapositiva, sin contar referencias ni notas
+  min_diapositivas: 8
+  max_diapositivas: 14    # sin contar las de referencias, que van siempre
+  max_palabras: 80        # por diapositiva, sin contar referencias ni notas
+  min_palabras_notas: 30  # la explicación, que se ve en la web y en el PPTX
+  max_palabras_notas: 120 # todas las diapositivas menos la portada la llevan
   min_proporcion_visual: 0.6
 
 preguntas:

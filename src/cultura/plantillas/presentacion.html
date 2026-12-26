@@ -16,6 +16,7 @@
   <span class="barra-cartela">{{ v.cartela }}</span>
   <nav class="barra-acciones" aria-label="Acciones">
     <button type="button" data-accion="indice" aria-haspopup="dialog">Índice</button>
+    <button type="button" data-accion="explicacion" class="solo-escritorio" aria-pressed="true" aria-controls="explicacion">Explicación</button>
     <button type="button" data-accion="pantalla" class="solo-escritorio">Pantalla completa</button>
     <a href="{{ v.nombre_pptx }}" download>Descargar PPTX</a>
     <button type="button" data-accion="copiar">Copiar enlace</button>
@@ -43,7 +44,9 @@
 {% else %}
   <h2 class="titular">{{ d.titulo }}</h2>
   <div class="cuerpo">
-  {% if d.tipo == "idea_clave" %}
+  {% if d.tipo == "contexto" %}
+    <dl class="contexto">{% for etiqueta, parte in d.partes() %}<div><dt>{{ etiqueta }}</dt><dd>{{ parte.texto }}</dd></div>{% endfor %}</dl>
+  {% elif d.tipo == "idea_clave" %}
     <ol class="frases">{% for f in d.frases %}<li>{{ f.texto }}</li>{% endfor %}</ol>
   {% elif d.tipo == "mapa" %}
     <div class="mapa-caja">{{ svg_mapa(d, v.color) }}</div>
@@ -89,7 +92,7 @@
   </div>
   {{ cartela(n) }}
 {% endif %}
-{% if d.notas %}<aside class="notes">{{ d.notas }}</aside>{% endif %}
+{% if d.notas %}<aside class="notes" aria-label="Explicación"><p class="etiqueta-explicacion">Explicación</p><p>{{ d.notas }}</p></aside>{% endif %}
 </section>
 {% endfor %}
 {% set grupos = v.grupos_de_referencias %}
@@ -111,6 +114,7 @@
 {% endfor %}
 </div>
 </main>
+<aside id="explicacion" class="explicacion" aria-live="polite" aria-label="Explicación de la diapositiva"></aside>
 
 <dialog id="indice" aria-labelledby="titulo-indice">
   <h2 id="titulo-indice">Índice</h2>
