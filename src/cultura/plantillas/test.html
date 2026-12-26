@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+{% block titulo %}{{ titulo }}{% endblock %}
+{% block cabeza %}
+<link rel="stylesheet" href="{{ raiz }}estaticos/test.css">
+<meta name="description" content="{{ titulo }}: {{ n }} preguntas de cultura general.">
+{% endblock %}
+{% block clase_cuerpo %}pagina-test{% endblock %}
+{% block contenido %}
+<header class="barra-test">
+  <a class="barra-inicio" href="{{ raiz }}">Cultura general</a>
+  <p class="progreso" id="progreso" aria-live="off"></p>
+</header>
+
+<main class="test" id="test">
+
+<section id="entrada" class="pantalla" aria-labelledby="titulo-test">
+  <h1 id="titulo-test">{{ titulo }}</h1>
+  <p class="entrada-datos">{{ n }} preguntas · unos {{ minutos }} minutos</p>
+  <p class="reto" id="reto" hidden></p>
+  <noscript><p class="aviso">Este test necesita JavaScript.</p></noscript>
+
+  <div id="seguir" class="seguir" hidden>
+    <p id="seguir-texto"></p>
+    <button type="button" class="boton-principal grande" data-accion="seguir">Seguir</button>
+    <button type="button" class="grande" data-accion="empezar-de-nuevo">Empezar de nuevo</button>
+  </div>
+
+  <form id="con-envio" class="con-envio" hidden novalidate>
+    <label for="alias">Tu alias</label>
+    <input id="alias" name="alias" type="text" maxlength="30" autocomplete="nickname"
+           aria-describedby="aviso-envio error-alias" required>
+    <p class="error" id="error-alias" role="alert"></p>
+    <p class="aviso" id="aviso-envio">Al terminar, tu alias y tus respuestas se envían a quien te ha pasado este test.</p>
+    <button type="submit" class="boton-principal grande">Empezar y enviar al terminar</button>
+    <button type="button" class="grande" data-accion="empezar-sin-enviar">Hacerlo sin enviar nada</button>
+  </form>
+
+  <div id="sin-envio" class="sin-envio" hidden>
+    <button type="button" class="boton-principal grande" data-accion="empezar-sin-enviar">Empezar</button>
+  </div>
+</section>
+
+<section id="pregunta" class="pantalla" hidden aria-labelledby="enunciado">
+  <p class="sala-pregunta" id="sala-pregunta"></p>
+  <h1 id="enunciado" tabindex="-1"></h1>
+  <div class="opciones" id="opciones" role="group" aria-labelledby="enunciado"></div>
+  <button type="button" class="no-la-se" data-accion="en-blanco">No la sé</button>
+  <div class="respuesta" id="respuesta" hidden>
+    <p class="veredicto" id="veredicto" role="status"></p>
+    <p class="explicacion" id="explicacion"></p>
+    <p><a id="enlace-diapositiva" href="#" target="_blank" rel="noopener">Ver la diapositiva</a></p>
+    <button type="button" class="boton-principal grande" data-accion="siguiente" id="siguiente">Siguiente</button>
+  </div>
+  <p class="ayuda-teclado solo-escritorio">Teclas 1 a 4 para responder; Intro para seguir.</p>
+</section>
+
+<section id="resultado" class="pantalla" hidden aria-labelledby="titulo-resultado">
+  <h1 id="titulo-resultado" tabindex="-1"></h1>
+  <p class="nota" id="nota"></p>
+  <p class="reto-resultado" id="reto-resultado" hidden></p>
+  <div class="envio" id="envio" hidden>
+    <p id="envio-estado" role="status" aria-live="polite"></p>
+    <button type="button" data-accion="reintentar" id="reintentar" hidden>Reintentar el envío</button>
+  </div>
+  <div class="acciones-resultado">
+    <button type="button" class="boton-principal grande" data-accion="repetir">Repetir</button>
+    <button type="button" class="grande" data-accion="compartir">Compartir</button>
+  </div>
+  <div class="compartir" id="compartir" hidden>
+    <label for="nombre-reto">Tu nombre en el reto</label>
+    <input id="nombre-reto" type="text" maxlength="20" autocomplete="nickname">
+    <button type="button" data-accion="copiar-reto">Copiar el texto</button>
+    <p class="aviso-copiado" id="aviso-copiado" role="status" aria-live="polite"></p>
+    <label for="texto-reto" class="oculto">Texto para compartir</label>
+    <textarea id="texto-reto" rows="3" readonly hidden></textarea>
+  </div>
+  <h2>Por salas</h2>
+  <ul class="por-salas" id="por-salas"></ul>
+  <h2 id="titulo-fallos">Para repasar</h2>
+  <ol class="fallos" id="fallos"></ol>
+  <h2>Tus últimos resultados en este navegador</h2>
+  <ol class="historial" id="historial"></ol>
+</section>
+
+</main>
+<script type="application/json" id="datos-test">{{ datos }}</script>
+<script src="{{ raiz }}estaticos/test.js"></script>
+{% endblock %}

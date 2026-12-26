@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import dataclasses
 import sys
 from collections.abc import Sequence
 from datetime import date, datetime
@@ -170,9 +171,18 @@ def orden_imagen(args: argparse.Namespace, config: Config) -> int:
     return 0
 
 
+def con_url_envio(config: Config, url_envio: str) -> Config:
+    """La misma configuración con otra dirección de envío (para probar con un servidor simulado)."""
+    resultados = config.sistema.resultados.model_copy(update={"url_envio": url_envio})
+    sistema = config.sistema.model_copy(update={"resultados": resultados})
+    return dataclasses.replace(config, sistema=sistema)
+
+
 def orden_construir(args: argparse.Namespace, config: Config) -> int:
     from cultura.construir import construir_sitio
 
+    if args.url_envio is not None:
+        config = con_url_envio(config, args.url_envio)
     return construir_sitio(
         config,
         carpeta_datos=args.datos,
@@ -218,6 +228,7 @@ def crear_parser() -> argparse.ArgumentParser:
         default="https://ejemplo.invalid/cultura-general/",
         help="dirección absoluta del sitio; en Actions la da configure-pages",
     )
+    p.add_argument("--url-envio", help="sustituye resultados.url_envio (solo para pruebas)")
     p.set_defaults(funcion=orden_construir)
 
     p = ordenes.add_parser("imagen", help="descarga una imagen de Commons con su licencia")

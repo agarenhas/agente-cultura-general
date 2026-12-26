@@ -36,6 +36,7 @@
       margin: 0.02,
       embedded: !imprimir,
       hash: true,
+      hashOneBasedIndex: true,  // #/3 es la tercera diapositiva, como #d3 en modo lectura
       controls: true,
       controlsTutorial: false,
       progress: true,

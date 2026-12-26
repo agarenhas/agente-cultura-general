@@ -29,7 +29,7 @@ for (const encargo of encargos) {
     await pagina.addStyleTag({ content: ".lectura .barra { position: static !important; }" });
     if (encargo.tipo === "presentacion" && nombre === "escritorio") {
       for (let i = 0; i < encargo.total; i += 1) {
-        await pagina.evaluate((n) => { location.hash = "#/" + n; }, i);
+        await pagina.evaluate((n) => { location.hash = "#/" + n; }, i + 1);
         await pagina.waitForTimeout(400);
         await pagina.screenshot({ path: `${encargo.carpeta}/${nombre}-${String(i + 1).padStart(2, "0")}.png` });
       }
