@@ -6,6 +6,7 @@ import html
 import json
 import re
 import shutil
+from datetime import date
 from pathlib import Path
 
 import pytest
@@ -15,6 +16,7 @@ from cultura.construir import construir_sitio
 from cultura.construir.diapositivas_pptx import textos_de_pptx
 from cultura.construir.mapas import encuadrar, equal_earth, equirrectangular, ruta_svg
 from cultura.construir.svg import formatear_numero
+from cultura.construir.vista import Referencia, partir_referencias
 from cultura.datos import cargar_temas
 from cultura.modelos import Presentacion
 
@@ -217,3 +219,24 @@ def test_sin_temas_se_construye_una_portada_vacia(tmp_path: Path) -> None:
     assert json.loads((tmp_path / "sitio" / "novedades.json").read_text("utf-8")) == {
         "elementos": []
     }
+
+
+def test_partir_referencias_en_trozos() -> None:
+    refs = [Referencia(f"E{i}", f"T{i}", f"https://ejemplo.org/{i}", date(2026, 1, 1)) for i in range(45)]
+    trozos = partir_referencias(refs, 22)
+    assert [len(t) for t in trozos] == [22, 22, 1]
+    assert [r for t in trozos for r in t] == refs
+    assert partir_referencias([], 22) == [[]]
+    with pytest.raises(ValueError):
+        partir_referencias(refs, 0)
+
+
+@necesita_node
+def test_la_web_y_el_pptx_tienen_las_mismas_diapositivas(sitio: Path) -> None:
+    for p in presentaciones():
+        carpeta = sitio / "temas" / p.tema_id
+        web = (carpeta / "index.html").read_text("utf-8")
+        secciones = re.findall(r'<section id="d(\d+)"', web)
+        pptx = textos_de_pptx(next(carpeta.glob("*.pptx")))
+        assert len(secciones) == len(pptx)
+        assert secciones == [str(i) for i in range(1, len(pptx) + 1)]

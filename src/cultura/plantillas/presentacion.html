@@ -92,22 +92,29 @@
 {% if d.notas %}<aside class="notes">{{ d.notas }}</aside>{% endif %}
 </section>
 {% endfor %}
-<section id="d{{ total }}" class="d d-referencias" data-tipo="referencias" aria-label="Diapositiva {{ total }}: Referencias">
-  <h2 class="titular">Referencias</h2>
+{% set grupos = v.grupos_de_referencias %}
+{% for grupo in grupos %}
+{% set n = v.diapositivas | length + loop.index %}
+{% set titulo_ref = "Referencias" if grupos | length == 1 else "Referencias (" ~ loop.index ~ " de " ~ grupos | length ~ ")" %}
+<section id="d{{ n }}" class="d d-referencias" data-tipo="referencias" aria-label="Diapositiva {{ n }}: {{ titulo_ref }}">
+  <h2 class="titular">{{ titulo_ref }}</h2>
   <div class="cuerpo">
-    <ol class="referencias">{% for r in v.referencias %}<li><a href="{{ r.url }}" rel="noopener">{{ r.editor }}. {{ r.titulo }}</a> <span class="consulta">Consultada el {{ r.consultada.strftime('%d/%m/%Y') }}.</span></li>{% endfor %}</ol>
+    {% if grupo %}<ol class="referencias" start="{{ (loop.index0 * (grupos[0] | length)) + 1 }}">{% for r in grupo %}<li><a href="{{ r.url }}" rel="noopener">{{ r.editor }}. {{ r.titulo }}</a> <span class="consulta">Consultada el {{ r.consultada.strftime('%d/%m/%Y') }}.</span></li>{% endfor %}</ol>{% endif %}
+    {% if loop.last %}
     {% if v.imagenes %}<h3>Imágenes</h3>
     <ul class="creditos">{% for i in v.imagenes.values() %}<li><a href="{{ i.enlace }}" rel="noopener">{{ i.alt }}</a>: {{ i.autor }}, {{ i.licencia }}.</li>{% endfor %}</ul>{% endif %}
     <p class="nota-referencias">Cada dato se ha comprobado en dos fuentes independientes. Si encuentras un error, avísanos.</p>
+    {% endif %}
   </div>
-  {{ cartela(total) }}
+  {{ cartela(n) }}
 </section>
+{% endfor %}
 </div>
 </main>
 
 <dialog id="indice" aria-labelledby="titulo-indice">
   <h2 id="titulo-indice">Índice</h2>
-  <ol>{% for d in v.diapositivas %}<li><a href="#d{{ loop.index }}" data-ir="{{ loop.index0 }}">{{ d.titulo }}</a></li>{% endfor %}<li><a href="#d{{ total }}" data-ir="{{ total - 1 }}">Referencias</a></li></ol>
+  <ol>{% for d in v.diapositivas %}<li><a href="#d{{ loop.index }}" data-ir="{{ loop.index0 }}">{{ d.titulo }}</a></li>{% endfor %}{% set primera_ref = v.diapositivas | length + 1 %}<li><a href="#d{{ primera_ref }}" data-ir="{{ primera_ref - 1 }}">Referencias</a></li></ol>
   <form method="dialog"><button>Cerrar</button></form>
 </dialog>
 {% if v.correcciones %}

@@ -54,7 +54,6 @@ EMU_POR_PX = 12192000 / 1600
 PT_POR_PX = 960 / 1600
 MARGEN = 96
 ANCHO, ALTO = 1600, 900
-REFERENCIAS_POR_DIAPOSITIVA = 22
 
 
 def px(valor: float) -> Emu:
@@ -450,9 +449,8 @@ def crear_pptx(vista: VistaTema, config: Config, carpeta_tema: Path, destino: Pa
     presentacion.core_properties.subject = vista.cartela
     presentacion.core_properties.language = "es-ES"
     blanca = presentacion.slide_layouts[6]
-    referencias = [vista.referencias[i : i + REFERENCIAS_POR_DIAPOSITIVA]
-                   for i in range(0, max(len(vista.referencias), 1), REFERENCIAS_POR_DIAPOSITIVA)]
-    total = len(vista.diapositivas) + len(referencias)
+    referencias = vista.grupos_de_referencias
+    total = vista.total_diapositivas
 
     for numero, d in enumerate(vista.diapositivas, start=1):
         diapositiva = presentacion.slides.add_slide(blanca)

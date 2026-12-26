@@ -122,7 +122,7 @@ def construir_tema(
     html = entorno.get_template("presentacion.html").render(
         v=vista,
         raiz="../../",
-        total=len(vista.diapositivas) + 1,
+        total=vista.total_diapositivas,
         url_error=url_aviso_error(vista, url_tema),
     )
     (destino / "index.html").write_text(html, encoding="utf-8")
@@ -208,7 +208,7 @@ def construir_sitio(
     if capturas:
         from cultura.construir.capturas import capturar, encargo_pagina, encargo_tema
 
-        encargos = [encargo_tema(carpeta_sitio, v.id, len(v.diapositivas) + 1) for v in vistas]
+        encargos = [encargo_tema(carpeta_sitio, v.id, v.total_diapositivas) for v in vistas]
         if not solo_tema:
             encargos += paginas_para_capturar(carpeta_sitio, carpeta_datos, encargo_pagina)
         rutas = capturar(encargos)

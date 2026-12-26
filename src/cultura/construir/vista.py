@@ -18,6 +18,16 @@ class Referencia:
     consultada: date
 
 
+REFERENCIAS_POR_DIAPOSITIVA = 16
+
+
+def partir_referencias(referencias: list[Referencia], tamano: int) -> list[list[Referencia]]:
+    """Trozos de `tamano` referencias en orden; una lista vacía da un trozo vacío."""
+    if tamano < 1:
+        raise ValueError("El tamaño de cada trozo debe ser al menos 1.")
+    return [referencias[i : i + tamano] for i in range(0, max(len(referencias), 1), tamano)]
+
+
 @dataclass(frozen=True)
 class ConexionVista:
     tema_id: str
@@ -55,6 +65,15 @@ class VistaTema:
         primera = self.diapositivas[0]
         clave = getattr(primera, "imagen", None)
         return self.imagenes.get(clave) if isinstance(clave, str) else None
+
+    @property
+    def grupos_de_referencias(self) -> list[list[Referencia]]:
+        """Referencias repartidas en diapositivas; siempre hay al menos una."""
+        return partir_referencias(self.referencias, REFERENCIAS_POR_DIAPOSITIVA)
+
+    @property
+    def total_diapositivas(self) -> int:
+        return len(self.diapositivas) + len(self.grupos_de_referencias)
 
     def credito(self, imagen: Imagen) -> str:
         return f"{imagen.autor}, {imagen.licencia}, Wikimedia Commons"
