@@ -1,0 +1,9 @@
+sitio/
+cultura.db
+node_modules/
+capturas/
+__pycache__/
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
