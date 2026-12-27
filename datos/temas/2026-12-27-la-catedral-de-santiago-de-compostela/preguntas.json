@@ -1,0 +1,124 @@
+{
+  "tema_id": "2026-12-27-la-catedral-de-santiago-de-compostela",
+  "preguntas": [
+    {
+      "id": "2026-12-27-P1",
+      "enunciado": "¿A qué estilo pertenece la fachada del Obradoiro, la imagen más conocida de la catedral de Santiago de Compostela?",
+      "opciones": [
+        "Románico",
+        "Gótico",
+        "Barroco",
+        "Renacentista"
+      ],
+      "correcta": 2,
+      "explicacion": "La fachada del Obradoiro es barroca, se terminó hacia 1750 y se levantó delante de la entrada medieval. El románico tienta porque es el estilo de la catedral construida en la Edad Media, que queda detrás.",
+      "dificultad": "facil",
+      "afirmaciones": [
+        "A26",
+        "A10"
+      ],
+      "diapositiva": 11,
+      "caduca": false,
+      "retirada": false
+    },
+    {
+      "id": "2026-12-27-P2",
+      "enunciado": "¿Cómo se llama la gran portada que el Maestro Mateo y su taller esculpieron en la catedral de Santiago de Compostela?",
+      "opciones": [
+        "El Pórtico de la Gloria",
+        "La Puerta de las Platerías",
+        "La Puerta Santa",
+        "La Puerta de la Azabachería"
+      ],
+      "correcta": 0,
+      "explicacion": "Mateo y su taller realizaron el Pórtico de la Gloria entre 1168 y 1188. La Puerta de las Platerías puede confundir por ser otra conocida entrada de la catedral, pero la gran obra de Mateo es el Pórtico.",
+      "dificultad": "facil",
+      "afirmaciones": [
+        "A20"
+      ],
+      "diapositiva": 9,
+      "caduca": false,
+      "retirada": false
+    },
+    {
+      "id": "2026-12-27-P3",
+      "enunciado": "¿Qué parte de la catedral de Santiago de Compostela permitía a los peregrinos rodear el sepulcro del apóstol?",
+      "opciones": [
+        "El transepto",
+        "La girola",
+        "El claustro",
+        "La cripta"
+      ],
+      "correcta": 1,
+      "explicacion": "La girola es el pasillo que rodea por detrás el altar mayor, y permitía a los peregrinos rodear el sepulcro. El transepto también es parte de la planta, pero es la nave que cruza la principal y le da forma de cruz.",
+      "dificultad": "media",
+      "afirmaciones": [
+        "A02",
+        "A14"
+      ],
+      "diapositiva": 6,
+      "caduca": false,
+      "retirada": false
+    },
+    {
+      "id": "2026-12-27-P4",
+      "enunciado": "¿Hacia qué año comenzaron las obras de la actual catedral románica de Santiago de Compostela?",
+      "opciones": [
+        "899",
+        "1211",
+        "1168",
+        "1075"
+      ],
+      "correcta": 3,
+      "explicacion": "Las obras empezaron hacia 1075, aunque la fecha se discute y una crónica del siglo XII da 1078. En 1211 se consagró la catedral, es decir, más de 130 años después del comienzo.",
+      "dificultad": "media",
+      "afirmaciones": [
+        "A10",
+        "A21"
+      ],
+      "diapositiva": 5,
+      "caduca": false,
+      "retirada": false
+    },
+    {
+      "id": "2026-12-27-P5",
+      "enunciado": "¿En tiempos de qué rey de Asturias se dio por descubierto en Galicia el sepulcro atribuido al apóstol Santiago?",
+      "opciones": [
+        "Alfonso III",
+        "Alfonso II",
+        "Ramiro I",
+        "Pelayo"
+      ],
+      "correcta": 1,
+      "explicacion": "El hallazgo se sitúa a comienzos del siglo IX, reinando Alfonso II, y dio origen a las peregrinaciones. Alfonso III es la confusión más fácil, pero bajo su reinado se consagró en 899 una iglesia mayor sobre un sepulcro ya venerado.",
+      "dificultad": "media",
+      "afirmaciones": [
+        "A07",
+        "A08"
+      ],
+      "diapositiva": 4,
+      "caduca": false,
+      "retirada": false
+    },
+    {
+      "id": "2026-12-27-P6",
+      "enunciado": "¿Qué arquitecto es el autor principal de la fachada del Obradoiro de la catedral de Santiago de Compostela?",
+      "opciones": [
+        "Domingo de Andrade",
+        "Ventura Rodríguez",
+        "José de la Peña de Toro",
+        "Fernando de Casas Novoa"
+      ],
+      "correcta": 3,
+      "explicacion": "La fachada del Obradoiro es obra sobre todo de Fernando de Casas Novoa y se terminó hacia 1750. Domingo de Andrade es el distractor más tentador porque dio a la torre del Reloj de la misma catedral su aspecto barroco.",
+      "dificultad": "dificil",
+      "afirmaciones": [
+        "A26",
+        "A25"
+      ],
+      "diapositiva": 11,
+      "caduca": false,
+      "retirada": false
+    }
+  ]
+}

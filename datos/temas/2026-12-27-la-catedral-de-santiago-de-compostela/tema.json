@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-27-la-catedral-de-santiago-de-compostela",
+  "numero": 2,
+  "fecha": "2026-12-27",
+  "catalogo_id": "espana-arte-008",
+  "titulo": "La catedral de Santiago de Compostela",
+  "pregunta": "¿Cómo se construyó la catedral que recibe a los peregrinos?",
+  "qid": "Q205136",
+  "ambito": "espana",
+  "categoria": "arte",
+  "prob_ambito": 0.4375,
+  "prob_categoria": 0.125,
+  "semilla": 260738937418850,
+  "version_pesos": "2f809cfb"
+}

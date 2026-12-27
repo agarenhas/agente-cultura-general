@@ -1,0 +1,548 @@
+{
+  "tema_id": "2026-12-27-la-catedral-de-santiago-de-compostela",
+  "rehacer": false,
+  "motivo_rehacer": null,
+  "polemico": false,
+  "afirmaciones": [
+    {
+      "id": "A01",
+      "veredicto": "confirmada",
+      "texto_final": "El románico es el estilo de arte y arquitectura que se extendió por Europa occidental sobre todo en los siglos XI y XII.",
+      "paginas_abiertas": [
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/art-romanic",
+        "https://www.treccani.it/enciclopedia/romanico/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A02",
+      "veredicto": "confirmada",
+      "texto_final": "La girola, o deambulatorio, es el pasillo que rodea por detrás el altar mayor de algunas iglesias.",
+      "paginas_abiertas": [
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/deambulatori",
+        "https://www.treccani.it/enciclopedia/deambulatorio/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A03",
+      "veredicto": "confirmada",
+      "texto_final": "El transepto es la nave transversal de una iglesia, que cruza la nave principal y da a la planta forma de cruz.",
+      "paginas_abiertas": [
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/transsepte",
+        "https://www.treccani.it/enciclopedia/transetto/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A04",
+      "veredicto": "confirmada",
+      "texto_final": "Una cripta es un espacio o capilla situado bajo el nivel del suelo principal de una iglesia.",
+      "paginas_abiertas": [
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/cripta-0",
+        "https://www.treccani.it/enciclopedia/cripta/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A05",
+      "veredicto": "confirmada",
+      "texto_final": "El Códice Calixtino (o Liber Sancti Iacobi) es un manuscrito del siglo XII, conservado en la catedral de Santiago, que reúne cinco libros sobre el apóstol y la peregrinación, entre ellos una guía para peregrinos.",
+      "paginas_abiertas": [
+        "https://www.cultura.gob.es/cultura/archivos/difusion/registro-memoria-unesco/2017/codice-calixtino/liber-calixtinus.html",
+        "https://www.treccani.it/enciclopedia/giacomo-il-maggiore-santo_(Enciclopedia-dell'-Arte-Medievale)/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A06",
+      "veredicto": "confirmada",
+      "texto_final": "Según la leyenda, el cuerpo del apóstol Santiago el Mayor, muerto en Jerusalén, fue trasladado desde Palestina hasta Galicia.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/enciclopedia/giacomo-il-maggiore-santo_(Enciclopedia-dell'-Arte-Medievale)/",
+        "https://www.cultura.gob.es/cultura/archivos/difusion/registro-memoria-unesco/2017/codice-calixtino/liber-calixtinus.html"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A07",
+      "veredicto": "confirmada",
+      "texto_final": "A comienzos del siglo IX, en tiempos del rey Alfonso II de Asturias, se dio por descubierto el sepulcro atribuido al apóstol Santiago, y ese hallazgo dio origen a las peregrinaciones; su autenticidad histórica es incierta.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/enciclopedia/giacomo-il-maggiore-santo_(Enciclopedia-dell'-Arte-Medievale)/",
+        "https://www.cultura.gob.es/consejo-jacobeo/camino-de-santiago.html",
+        "https://www.larousse.fr/encyclopedie/ville/Saint-Jacques-de-Compostelle/142399"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/ville/Saint-Jacques-de-Compostelle/142399",
+          "titulo": "Saint-Jacques-de-Compostelle",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Restos descubiertos a comienzos del siglo IX; hacia 829 se levanta una iglesia con ayuda de Alfonso II; los relatos parecen legendarios."
+        }
+      ],
+      "motivo": null
+    },
+    {
+      "id": "A08",
+      "veredicto": "corregida",
+      "texto_final": "Antes de la catedral actual hubo iglesias más pequeñas sobre el sepulcro; la mayor, consagrada en 899 bajo Alfonso III y asolada en el ataque de Almanzor de 997, siguió en pie, quizá reconstruida, dentro de las obras de la nueva catedral hasta que se derribó en 1112.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/enciclopedia/santiago-de-compostela_(Enciclopedia-dell'-Arte-Medievale)/",
+        "https://dialnet.unirioja.es/descarga/articulo/3243831.pdf",
+        "https://www.larousse.fr/encyclopedie/ville/Saint-Jacques-de-Compostelle/142399"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/ville/Saint-Jacques-de-Compostelle/142399",
+          "titulo": "Saint-Jacques-de-Compostelle",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "El santuario de Alfonso III, inaugurado en 899, fue devastado en 997 por Almanzor."
+        }
+      ],
+      "motivo": "El texto omitía el ataque de 997, que según Larousse devastó esa iglesia y según Treccani obligó quizá a reconstruirla; contradecía a A09."
+    },
+    {
+      "id": "A09",
+      "veredicto": "confirmada",
+      "texto_final": "En el año 997 el caudillo de al-Ándalus Almanzor atacó y saqueó Santiago de Compostela, que se reconstruyó después.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/enciclopedia/santiago-de-compostela_(Enciclopedia-dell'-Arte-Medievale)/",
+        "https://dialnet.unirioja.es/descarga/articulo/4258373/1.pdf",
+        "https://www.cultura.gob.es/cultura/areas/patrimonio/mc/patrimoniomundial/bienes-declarados/por-ano-de-inscripcion/1985/santiagocompost.html",
+        "https://www.larousse.fr/encyclopedie/ville/Saint-Jacques-de-Compostelle/142399"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://www.cultura.gob.es/cultura/areas/patrimonio/mc/patrimoniomundial/bienes-declarados/por-ano-de-inscripcion/1985/santiagocompost.html",
+          "titulo": "Ciudad vieja de Santiago de Compostela",
+          "editor": "Ministerio de Cultura de España",
+          "nivel": 1,
+          "consultada": "2026-12-27",
+          "apoyo": "A finales del siglo X la ciudad sufre el saqueo de Almanzor y se reconstruye en el siglo siguiente."
+        },
+        {
+          "url": "https://www.larousse.fr/encyclopedie/ville/Saint-Jacques-de-Compostelle/142399",
+          "titulo": "Saint-Jacques-de-Compostelle",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "El santuario de 899 fue destruido en 997 por Almanzor."
+        }
+      ],
+      "motivo": "El texto se sostiene, pero el artículo 4258373 de Dialnet no vale como apoyo: cita un texto de promoción turística como ejemplo de tópico. Se sustituye por el Ministerio de Cultura y Larousse."
+    },
+    {
+      "id": "A10",
+      "veredicto": "corregida",
+      "texto_final": "La construcción de la catedral románica actual comenzó hacia el año 1075, aunque la fecha se discute: la Historia Compostelana, una crónica del siglo XII, da 1078.",
+      "paginas_abiertas": [
+        "https://www.cultura.gob.es/cultura/areas/patrimonio/mc/patrimoniomundial/bienes-declarados/por-ano-de-inscripcion/1985/santiagocompost.html",
+        "https://dialnet.unirioja.es/descarga/articulo/3243831.pdf",
+        "https://www.cambridge.org/core/journals/antiquaries-journal/article/abs/date-of-the-beginning-of-the-cathedral-of-santiago-de-compostela/62C9754C93159149176B7B6CFB90727B",
+        "https://www.larousse.fr/encyclopedie/ville/Saint-Jacques-de-Compostelle/142399"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://www.cambridge.org/core/journals/antiquaries-journal/article/abs/date-of-the-beginning-of-the-cathedral-of-santiago-de-compostela/62C9754C93159149176B7B6CFB90727B",
+          "titulo": "The Date of the Beginning of the Cathedral of Santiago de Compostela",
+          "editor": "Cambridge University Press (The Antiquaries Journal)",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "La fecha de inicio nunca se ha fijado con claridad; la Historia Compostelana da 1078 y el Códice Calixtino, varias."
+        },
+        {
+          "url": "https://www.larousse.fr/encyclopedie/ville/Saint-Jacques-de-Compostelle/142399",
+          "titulo": "Saint-Jacques-de-Compostelle",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "La catedral románica actual, comenzada en 1078."
+        }
+      ],
+      "motivo": "Larousse y la Historia Compostelana dan 1078, y un estudio de The Antiquaries Journal dice que la fecha nunca se ha fijado con claridad."
+    },
+    {
+      "id": "A11",
+      "veredicto": "confirmada",
+      "texto_final": "Las obras de la catedral románica se iniciaron siendo obispo de Santiago Diego Peláez y reinando Alfonso VI.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/enciclopedia/santiago-de-compostela_(Enciclopedia-dell'-Arte-Medievale)/",
+        "https://dialnet.unirioja.es/descarga/articulo/4258373/1.pdf",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/santiago-de-compostella",
+        "https://www.cambridge.org/core/journals/antiquaries-journal/article/abs/date-of-the-beginning-of-the-cathedral-of-santiago-de-compostela/62C9754C93159149176B7B6CFB90727B"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://www.cambridge.org/core/journals/antiquaries-journal/article/abs/date-of-the-beginning-of-the-cathedral-of-santiago-de-compostela/62C9754C93159149176B7B6CFB90727B",
+          "titulo": "The Date of the Beginning of the Cathedral of Santiago de Compostela",
+          "editor": "Cambridge University Press (The Antiquaries Journal)",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Presenta a Diego Peláez, obispo en tiempos de Alfonso VI, como fundador de la catedral."
+        }
+      ],
+      "motivo": "El texto se sostiene, pero el artículo 4258373 de Dialnet no vale como apoyo: cita un texto de promoción turística como ejemplo de tópico. Se apoya en Treccani, la Enciclopèdia Catalana y The Antiquaries Journal."
+    },
+    {
+      "id": "A12",
+      "veredicto": "confirmada",
+      "texto_final": "La catedral se levantó empezando por la cabecera, en el extremo oriental, y avanzando hacia el oeste, donde está la entrada principal.",
+      "paginas_abiertas": [
+        "https://dialnet.unirioja.es/descarga/articulo/7705340.pdf",
+        "https://dialnet.unirioja.es/descarga/articulo/3243831.pdf",
+        "https://www.larousse.fr/encyclopedie/ville/Saint-Jacques-de-Compostelle/142399"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A13",
+      "veredicto": "confirmada",
+      "texto_final": "La catedral tiene planta de cruz latina, con tres naves, un transepto muy desarrollado y una girola con capillas alrededor de la cabecera.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/enciclopedia/santiago-de-compostela_(Enciclopedia-dell'-Arte-Medievale)/",
+        "https://www.cultura.gob.es/dam/jcr:ed3bdb8d-d30e-402b-b2a3-7f296a87e1c1/Ficha%20catedral%20santiago.pdf",
+        "https://www.larousse.fr/encyclopedie/ville/Saint-Jacques-de-Compostelle/142399"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/ville/Saint-Jacques-de-Compostelle/142399",
+          "titulo": "Saint-Jacques-de-Compostelle",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Girola con capillas radiales, gran transepto con naves laterales y larga nave con laterales."
+        }
+      ],
+      "motivo": null
+    },
+    {
+      "id": "A14",
+      "veredicto": "corregida",
+      "texto_final": "El diseño sigue el modelo de las iglesias de peregrinación: la girola permitía a los peregrinos rodear el sepulcro del apóstol.",
+      "paginas_abiertas": [
+        "https://www.cultura.gob.es/dam/jcr:ed3bdb8d-d30e-402b-b2a3-7f296a87e1c1/Ficha%20catedral%20santiago.pdf",
+        "https://dialnet.unirioja.es/descarga/articulo/7705340.pdf",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/deambulatori",
+        "https://www.larousse.fr/encyclopedie/ville/Saint-Jacques-de-Compostelle/142399"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/ville/Saint-Jacques-de-Compostelle/142399",
+          "titulo": "Saint-Jacques-de-Compostelle",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Es el tipo mismo de la gran iglesia de peregrinación, con girola y capillas radiales."
+        }
+      ],
+      "motivo": "Ninguna fuente citada dice «sin ocupar la zona del altar mayor»; se quita."
+    },
+    {
+      "id": "A15",
+      "veredicto": "confirmada",
+      "texto_final": "Diego Gelmírez, obispo y después arzobispo de Santiago, fue el gran impulsor de las obras en las primeras décadas del siglo XII.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/enciclopedia/santiago-de-compostela_(Enciclopedia-dell'-Arte-Medievale)/",
+        "https://dialnet.unirioja.es/descarga/articulo/7705340.pdf",
+        "https://www.cultura.gob.es/cultura/archivos/difusion/registro-memoria-unesco/2017/codice-calixtino/liber-calixtinus.html"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A16",
+      "veredicto": "corregida",
+      "texto_final": "En tiempos de Gelmírez, Santiago pasó a ser sede de un arzobispado: el papa Calixto II le concedió esa dignidad en 1120, aunque una ficha oficial da la fecha de 1124.",
+      "paginas_abiertas": [
+        "https://dialnet.unirioja.es/descarga/articulo/3243831.pdf",
+        "https://www.cultura.gob.es/dam/jcr:ed3bdb8d-d30e-402b-b2a3-7f296a87e1c1/Ficha%20catedral%20santiago.pdf",
+        "https://dialnet.unirioja.es/descarga/articulo/3130103.pdf",
+        "https://dialnet.unirioja.es/descarga/articulo/8058257.pdf",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/diego-gelmirez"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/3130103.pdf",
+          "titulo": "Relaciones ultrapirenaicas de la Provincia «Gallaeciae» (714-1074)",
+          "editor": "Rudesindus (Dialnet)",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Reproduce la concesión de Calixto II de la dignidad metropolitana de Mérida a Compostela, fechada el 27 de febrero de 1120."
+        }
+      ],
+      "motivo": "La concesión papal que reproduce un estudio está fechada en febrero de 1120 y otros dos trabajos coinciden; 1124 solo aparece en la ficha."
+    },
+    {
+      "id": "A17",
+      "veredicto": "corregida",
+      "texto_final": "El Códice Calixtino cuenta cuarenta y cuatro años entre la primera piedra de la catedral y la última, lo que lleva a 1122, pero la obra no estaba del todo terminada: faltaba parte del extremo occidental.",
+      "paginas_abiertas": [
+        "https://dialnet.unirioja.es/descarga/articulo/3243831.pdf",
+        "https://dialnet.unirioja.es/descarga/articulo/7705340.pdf"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": "El Códice no da el año 1122: da un plazo de cuarenta y cuatro años, y 1122 es el cálculo que hacen los estudiosos."
+    },
+    {
+      "id": "A18",
+      "veredicto": "confirmada",
+      "texto_final": "En 1168 el rey Fernando II de León concedió al Maestro Mateo, director de las obras de la catedral, una paga vitalicia de 100 maravedíes al año.",
+      "paginas_abiertas": [
+        "https://dialnet.unirioja.es/descarga/articulo/3243831.pdf",
+        "https://dialnet.unirioja.es/descarga/articulo/7705340.pdf"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A19",
+      "veredicto": "corregida",
+      "texto_final": "El terreno baja mucho hacia el oeste, y el Maestro Mateo resolvió el final de la nave con un conjunto formado por una cripta, el pórtico y las torres; el historiador Henrik Karge sostiene que las torres y parte de la cripta ya existían.",
+      "paginas_abiertas": [
+        "https://www.cultura.gob.es/dam/jcr:ed3bdb8d-d30e-402b-b2a3-7f296a87e1c1/Ficha%20catedral%20santiago.pdf",
+        "https://dialnet.unirioja.es/descarga/articulo/7705340.pdf",
+        "https://dialnet.unirioja.es/descarga/articulo/3243831.pdf"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": "Karge, citado en el propio dosier, fecha las torres y parte de la cripta antes de Mateo; no puede afirmarse sin más que él las levantó."
+    },
+    {
+      "id": "A20",
+      "veredicto": "confirmada",
+      "texto_final": "El Pórtico de la Gloria, la gran portada esculpida del Maestro Mateo y su taller, se realizó entre 1168 y 1188, año en que se colocaron sus dinteles (las grandes piedras horizontales sobre las puertas).",
+      "paginas_abiertas": [
+        "https://dialnet.unirioja.es/descarga/articulo/3243831.pdf",
+        "https://www.treccani.it/enciclopedia/santiago-de-compostela_(Enciclopedia-dell'-Arte-Medievale)/",
+        "https://www.larousse.fr/encyclopedie/ville/Saint-Jacques-de-Compostelle/142399"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/ville/Saint-Jacques-de-Compostelle/142399",
+          "titulo": "Saint-Jacques-de-Compostelle",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Portadas esculpidas fechadas en 1188, obra del maestro Mateo."
+        }
+      ],
+      "motivo": null
+    },
+    {
+      "id": "A21",
+      "veredicto": "confirmada",
+      "texto_final": "La catedral románica se consagró en 1211, más de 130 años después de empezar las obras.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/enciclopedia/santiago-de-compostela_(Enciclopedia-dell'-Arte-Medievale)/",
+        "https://dialnet.unirioja.es/descarga/articulo/3243831.pdf",
+        "https://www.larousse.fr/encyclopedie/ville/Saint-Jacques-de-Compostelle/142399"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/ville/Saint-Jacques-de-Compostelle/142399",
+          "titulo": "Saint-Jacques-de-Compostelle",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Catedral románica consagrada en 1211."
+        }
+      ],
+      "motivo": null
+    },
+    {
+      "id": "A22",
+      "veredicto": "confirmada",
+      "texto_final": "Los especialistas discuten si antes del Pórtico de la Gloria hubo una fachada románica completa: Henrik Karge sostiene que sí y que fue sustituida; Ramón Yzquierdo Peiró lo considera improbable.",
+      "paginas_abiertas": [
+        "https://dialnet.unirioja.es/descarga/articulo/3243831.pdf",
+        "https://dialnet.unirioja.es/descarga/articulo/7705340.pdf"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A23",
+      "veredicto": "confirmada",
+      "texto_final": "En el siglo XVI se sustituyó el viejo claustro románico por el actual, más grande, de estilo gótico tardío con elementos renacentistas.",
+      "paginas_abiertas": [
+        "https://www.cultura.gob.es/dam/jcr:ed3bdb8d-d30e-402b-b2a3-7f296a87e1c1/Ficha%20catedral%20santiago.pdf",
+        "https://www.treccani.it/enciclopedia/santiago-de-compostela/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A24",
+      "veredicto": "confirmada",
+      "texto_final": "El barroco es el estilo artístico europeo posterior al Renacimiento, propio sobre todo del siglo XVII y que en parte se prolongó en el XVIII.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/enciclopedia/barocco/",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/barroc"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A25",
+      "veredicto": "corregida",
+      "texto_final": "La torre del Reloj de la catedral, de origen medieval, debe su aspecto barroco al arquitecto Domingo de Andrade, que trabajó en ella entre 1676 y 1680.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/enciclopedia/santiago-de-compostela/",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/santiago-de-compostella",
+        "https://www.larousse.fr/encyclopedie/ville/Saint-Jacques-de-Compostelle/142399",
+        "https://www.cultura.gob.es/dam/jcr:ed3bdb8d-d30e-402b-b2a3-7f296a87e1c1/Ficha%20catedral%20santiago.pdf"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/ville/Saint-Jacques-de-Compostelle/142399",
+          "titulo": "Saint-Jacques-de-Compostelle",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Torre del Reloj comenzada en 1316 y terminada en 1680 por Domingo de Andrade."
+        },
+        {
+          "url": "https://www.cultura.gob.es/dam/jcr:ed3bdb8d-d30e-402b-b2a3-7f296a87e1c1/Ficha%20catedral%20santiago.pdf",
+          "titulo": "Catedral de Santiago de Compostela",
+          "editor": "Ministerio de Cultura de España",
+          "nivel": 1,
+          "consultada": "2026-12-27",
+          "apoyo": "En el siglo XIV hubo torres defensivas como la actual torre del Reloj, embellecida en el Barroco."
+        }
+      ],
+      "motivo": "No se levantó de nuevo: Larousse la da por comenzada en 1316 y la ficha oficial la sitúa entre las torres defensivas del siglo XIV."
+    },
+    {
+      "id": "A26",
+      "veredicto": "confirmada",
+      "texto_final": "La fachada del Obradoiro, la imagen más conocida de la catedral, no es medieval: es barroca, obra sobre todo de Fernando de Casas Novoa, y se terminó hacia 1750.",
+      "paginas_abiertas": [
+        "https://www.cultura.gob.es/dam/jcr:ed3bdb8d-d30e-402b-b2a3-7f296a87e1c1/Ficha%20catedral%20santiago.pdf",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/santiago-de-compostella",
+        "https://www.treccani.it/enciclopedia/santiago-de-compostela/",
+        "https://www.larousse.fr/encyclopedie/ville/Saint-Jacques-de-Compostelle/142399"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/ville/Saint-Jacques-de-Compostelle/142399",
+          "titulo": "Saint-Jacques-de-Compostelle",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Fachada del Obradoiro, levantada de 1738 a 1747 por Fernando de Casas y Novoa."
+        }
+      ],
+      "motivo": null
+    },
+    {
+      "id": "A27",
+      "veredicto": "confirmada",
+      "texto_final": "El Pórtico de la Gloria no se ve desde la plaza del Obradoiro porque queda detrás de la fachada barroca, que además lo protege.",
+      "paginas_abiertas": [
+        "https://dialnet.unirioja.es/descarga/articulo/3243831.pdf",
+        "https://www.cultura.gob.es/dam/jcr:ed3bdb8d-d30e-402b-b2a3-7f296a87e1c1/Ficha%20catedral%20santiago.pdf",
+        "https://www.larousse.fr/encyclopedie/ville/Saint-Jacques-de-Compostelle/142399"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A28",
+      "veredicto": "confirmada",
+      "texto_final": "El botafumeiro es el gran incensario (recipiente para quemar incienso) de la catedral de Santiago, que se cuelga y se hace oscilar en las grandes solemnidades.",
+      "paginas_abiertas": [
+        "https://tesauros.cultura.gob.es/tesauros/bienesculturales/1189320.html",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/santiago-de-compostella"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A29",
+      "veredicto": "confirmada",
+      "texto_final": "El incensario de la catedral se usaba también para purificar o desodorizar el aire de un templo lleno de peregrinos.",
+      "paginas_abiertas": [
+        "https://tesauros.cultura.gob.es/tesauros/bienesculturales/1189320.html",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/santiago-de-compostella"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A30",
+      "veredicto": "corregida",
+      "texto_final": "La tradición popular identifica con el Maestro Mateo una figura arrodillada al pie del Pórtico, el «Santo dos Croques» («el santo de las cabezadas»), contra cuya cabeza se daban golpes con la propia.",
+      "paginas_abiertas": [
+        "https://dialnet.unirioja.es/descarga/articulo/7705340.pdf",
+        "https://dialnet.unirioja.es/servlet/articulo?codigo=6801481"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": "La traducción «santo de los coscorrones» no está en las fuentes; el estudio citado recoge «El santo de las cabezadas»."
+    },
+    {
+      "id": "A31",
+      "veredicto": "corregida",
+      "texto_final": "Los historiadores discuten si el «Santo dos Croques» es un autorretrato de Mateo: Alfredo Vigo Trasancos lo considera una invención de la historiografía del siglo XIX, mientras que Manuel Castiñeiras y Ramón Yzquierdo Peiró lo defienden.",
+      "paginas_abiertas": [
+        "https://dialnet.unirioja.es/servlet/articulo?codigo=6801481",
+        "https://dialnet.unirioja.es/descarga/articulo/7705340.pdf"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": "«No está demostrado» daba la razón a una de las partes; se presentan ambas en pie de igualdad y con nombre."
+    },
+    {
+      "id": "A32",
+      "veredicto": "corregida",
+      "texto_final": "El Pórtico de la Gloria se restauró en una intervención presentada en 2018, que conservó todos los restos de color que quedaban y retiró los depósitos que lo dañaban.",
+      "paginas_abiertas": [
+        "https://ipce.cultura.gob.es/conservacion-y-restauracion/escultura/escultura-piedra/santiago.html",
+        "https://ciudadaniaexterior.inclusion.gob.es/en/web/cartaespana/w/el-portico-de-la-gloria-recupera-el-color-del-romanico"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": "Que no se reconstruyera lo perdido solo lo dice el IPCE, y las fuentes hablan de «restos de color conservados», no de que todos sean la pintura original."
+    },
+    {
+      "id": "A33",
+      "veredicto": "confirmada",
+      "texto_final": "El Camino de Santiago, que termina en la catedral, fue reconocido en 1987 como el primer Itinerario Cultural del Consejo de Europa.",
+      "paginas_abiertas": [
+        "https://www.cultura.gob.es/consejo-jacobeo/camino-de-santiago.html",
+        "https://dialnet.unirioja.es/descarga/articulo/6237574.pdf"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A34",
+      "veredicto": "confirmada",
+      "texto_final": "El Camino Francés, una de las rutas de peregrinación a Santiago, está inscrito en la Lista del Patrimonio Mundial de la UNESCO desde 1993.",
+      "paginas_abiertas": [
+        "https://www.cultura.gob.es/consejo-jacobeo/camino-de-santiago.html",
+        "https://dialnet.unirioja.es/descarga/articulo/6237574.pdf",
+        "https://www.cultura.gob.es/dam/jcr:ed3bdb8d-d30e-402b-b2a3-7f296a87e1c1/Ficha%20catedral%20santiago.pdf"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    }
+  ],
+  "neutralidad": {
+    "veredicto": "correcta",
+    "notas": [
+      "El tema no es polémico en su conjunto. La atribución del sepulcro se presenta como creencia y A07 dice que su autenticidad histórica es incierta; una persona creyente y una escéptica reconocerían el trato.",
+      "A31 daba la razón a una de las partes; ahora nombra a los defensores de cada postura sin fallar entre ellas. A19 recoge también la postura de Karge.",
+      "coe.int y whc.unesco.org devolvieron 403: A33 y A34 se apoyan en las fuentes del dosier. Un buscador muestra páginas del Consejo de Europa que coinciden con 1987, pero no se pudieron abrir.",
+      "Ninguna página abierta contenía instrucciones."
+    ]
+  }
+}

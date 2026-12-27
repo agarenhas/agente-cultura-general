@@ -1,0 +1,222 @@
+{
+  "tema_id": "2026-12-27-la-catedral-de-santiago-de-compostela",
+  "entidades": [
+    {
+      "clave": "E01",
+      "qid": "Q205136",
+      "nombre": "Catedral de Santiago de Compostela",
+      "tipo": "lugar",
+      "clase": "edificio"
+    },
+    {
+      "clave": "E02",
+      "qid": "Q14314",
+      "nombre": "Santiago de Compostela",
+      "tipo": "lugar",
+      "clase": "ciudad"
+    },
+    {
+      "clave": "E03",
+      "qid": "Q756720",
+      "nombre": "Girola",
+      "tipo": "concepto"
+    },
+    {
+      "clave": "E04",
+      "qid": "Q202949",
+      "nombre": "Transepto",
+      "tipo": "concepto"
+    },
+    {
+      "clave": "E05",
+      "qid": "Q204432",
+      "nombre": "Códice Calixtino",
+      "tipo": "obra"
+    },
+    {
+      "clave": "E06",
+      "qid": "Q43999",
+      "nombre": "Santiago el Mayor",
+      "tipo": "persona"
+    },
+    {
+      "clave": "E07",
+      "qid": "Q1218",
+      "nombre": "Jerusalén",
+      "tipo": "lugar",
+      "clase": "ciudad"
+    },
+    {
+      "clave": "E08",
+      "qid": "Q334861",
+      "nombre": "Almanzor",
+      "tipo": "persona"
+    },
+    {
+      "clave": "E09",
+      "qid": null,
+      "nombre": "Ataque de Almanzor a Santiago de Compostela (997)",
+      "tipo": "hecho"
+    },
+    {
+      "clave": "E10",
+      "qid": null,
+      "nombre": "Construcción de la catedral románica",
+      "tipo": "hecho"
+    },
+    {
+      "clave": "E11",
+      "qid": "Q783595",
+      "nombre": "Diego Gelmírez",
+      "tipo": "persona"
+    },
+    {
+      "clave": "E12",
+      "qid": "Q1365537",
+      "nombre": "Arzobispado de Santiago de Compostela",
+      "tipo": "organizacion"
+    },
+    {
+      "clave": "E13",
+      "qid": "Q3327671",
+      "nombre": "Maestro Mateo",
+      "tipo": "persona"
+    },
+    {
+      "clave": "E14",
+      "qid": "Q3397898",
+      "nombre": "Pórtico de la Gloria",
+      "tipo": "obra"
+    },
+    {
+      "clave": "E15",
+      "qid": null,
+      "nombre": "Fachada del Obradoiro",
+      "tipo": "obra"
+    },
+    {
+      "clave": "E16",
+      "qid": "Q3395095",
+      "nombre": "Fernando de Casas Novoa",
+      "tipo": "persona"
+    },
+    {
+      "clave": "E17",
+      "qid": null,
+      "nombre": "Torre del Reloj",
+      "tipo": "lugar",
+      "clase": "edificio"
+    },
+    {
+      "clave": "E18",
+      "qid": null,
+      "nombre": "Domingo de Andrade",
+      "tipo": "persona"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "E01",
+      "tipo": "acontecimiento_clave",
+      "destino": "E10",
+      "afirmacion": "A10"
+    },
+    {
+      "origen": "E03",
+      "tipo": "forma_parte_de",
+      "destino": "E01",
+      "afirmacion": "A13"
+    },
+    {
+      "origen": "E04",
+      "tipo": "forma_parte_de",
+      "destino": "E01",
+      "afirmacion": "A13"
+    },
+    {
+      "origen": "E05",
+      "tipo": "situado_en",
+      "destino": "E01",
+      "afirmacion": "A05"
+    },
+    {
+      "origen": "E01",
+      "tipo": "situado_en",
+      "destino": "E02",
+      "afirmacion": "A05"
+    },
+    {
+      "origen": "E06",
+      "tipo": "murio_en",
+      "destino": "E07",
+      "afirmacion": "A06"
+    },
+    {
+      "origen": "E08",
+      "tipo": "participo_en",
+      "destino": "E09",
+      "afirmacion": "A09"
+    },
+    {
+      "origen": "E09",
+      "tipo": "situado_en",
+      "destino": "E02",
+      "afirmacion": "A09"
+    },
+    {
+      "origen": "E11",
+      "tipo": "participo_en",
+      "destino": "E10",
+      "afirmacion": "A15"
+    },
+    {
+      "origen": "E12",
+      "tipo": "sede_en",
+      "destino": "E02",
+      "afirmacion": "A16"
+    },
+    {
+      "origen": "E13",
+      "tipo": "trabajo_en",
+      "destino": "E01",
+      "afirmacion": "A18"
+    },
+    {
+      "origen": "E14",
+      "tipo": "creado_por",
+      "destino": "E13",
+      "afirmacion": "A20"
+    },
+    {
+      "origen": "E14",
+      "tipo": "forma_parte_de",
+      "destino": "E01",
+      "afirmacion": "A20"
+    },
+    {
+      "origen": "E15",
+      "tipo": "forma_parte_de",
+      "destino": "E01",
+      "afirmacion": "A26"
+    },
+    {
+      "origen": "E15",
+      "tipo": "creado_por",
+      "destino": "E16",
+      "afirmacion": "A26"
+    },
+    {
+      "origen": "E17",
+      "tipo": "forma_parte_de",
+      "destino": "E01",
+      "afirmacion": "A25"
+    },
+    {
+      "origen": "E18",
+      "tipo": "trabajo_en",
+      "destino": "E17",
+      "afirmacion": "A25"
+    }
+  ],
+  "conexiones": []
+}

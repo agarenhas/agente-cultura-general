@@ -1,0 +1,890 @@
+{
+  "tema_id": "2026-12-27-la-catedral-de-santiago-de-compostela",
+  "pregunta_guia": "¿Cómo una tumba en el extremo de Europa acabó dando lugar a una catedral pensada para recibir a multitudes de peregrinos?",
+  "polemico": false,
+  "afirmaciones": [
+    {
+      "id": "A01",
+      "texto": "El románico es el estilo de arte y arquitectura que se extendió por Europa occidental sobre todo en los siglos XI y XII.",
+      "tipo": "definicion",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/art-romanic",
+          "titulo": "Art romànic",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Estilo de Europa occidental, con apogeo en los siglos XI y XII; arquitectura de masas gruesas, arcos de medio punto y bóveda de cañón."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/romanico/",
+          "titulo": "Romanico",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Periodo del arte medieval que abarca aproximadamente los siglos XI y XII, difundido por toda Europa."
+        }
+      ]
+    },
+    {
+      "id": "A02",
+      "texto": "La girola, o deambulatorio, es el pasillo que rodea por detrás el altar mayor de algunas iglesias.",
+      "tipo": "definicion",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/deambulatori",
+          "titulo": "Deambulatori",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Pasillo que rodea por detrás el presbiterio, introducido en el románico para acceder a las capillas y permitir el paso de peregrinos."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/deambulatorio/",
+          "titulo": "Deambulatorio",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "En iglesias medievales, románicas y góticas, pasillo que rodea el coro siguiendo su curvatura."
+        }
+      ]
+    },
+    {
+      "id": "A03",
+      "texto": "El transepto es la nave transversal de una iglesia, que cruza la nave principal y da a la planta forma de cruz.",
+      "tipo": "definicion",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/transsepte",
+          "titulo": "Transsepte",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Brazo que atraviesa la nave principal de una iglesia, formando la parte transversal en planta de cruz."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/transetto/",
+          "titulo": "Transetto",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Cuerpo transversal entre las naves y el presbiterio que da a la iglesia planta de cruz."
+        }
+      ]
+    },
+    {
+      "id": "A04",
+      "texto": "Una cripta es un espacio o capilla situado bajo el nivel del suelo principal de una iglesia.",
+      "tipo": "definicion",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/cripta-0",
+          "titulo": "Cripta",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Iglesia o capilla situada en un plano inferior al de la iglesia principal."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/cripta/",
+          "titulo": "Cripta",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Estancia o conjunto de espacios bajo un edificio sagrado, en particular bajo el presbiterio, para restos o reliquias."
+        }
+      ]
+    },
+    {
+      "id": "A05",
+      "texto": "El Códice Calixtino (o Liber Sancti Iacobi) es un manuscrito del siglo XII, conservado en la catedral de Santiago, que reúne cinco libros sobre el apóstol y la peregrinación, entre ellos una guía para peregrinos.",
+      "tipo": "definicion",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.cultura.gob.es/cultura/archivos/difusion/registro-memoria-unesco/2017/codice-calixtino/liber-calixtinus.html",
+          "titulo": "Codex Calixtinus",
+          "editor": "Ministerio de Cultura",
+          "nivel": 1,
+          "consultada": "2026-12-27",
+          "apoyo": "Compilación de cinco libros sobre Santiago y la peregrinación, conservada en la catedral; el quinto es una guía del peregrino."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giacomo-il-maggiore-santo_(Enciclopedia-dell'-Arte-Medievale)/",
+          "titulo": "Giacomo il Maggiore, santo",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Liber sancti Iacobi, copia más antigua hacia 1139 en Santiago; reúne liturgia, milagros, traslado de reliquias y guía de peregrinos."
+        }
+      ]
+    },
+    {
+      "id": "A06",
+      "texto": "Según la leyenda, el cuerpo del apóstol Santiago el Mayor, muerto en Jerusalén, fue trasladado desde Palestina hasta Galicia.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giacomo-il-maggiore-santo_(Enciclopedia-dell'-Arte-Medievale)/",
+          "titulo": "Giacomo il Maggiore, santo",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "La leyenda hispana cuenta que el cuerpo de Santiago, decapitado hacia el año 44, fue llevado en barca de Jerusalén a Galicia."
+        },
+        {
+          "url": "https://www.cultura.gob.es/cultura/archivos/difusion/registro-memoria-unesco/2017/codice-calixtino/liber-calixtinus.html",
+          "titulo": "Codex Calixtinus",
+          "editor": "Ministerio de Cultura",
+          "nivel": 1,
+          "consultada": "2026-12-27",
+          "apoyo": "El libro III del Códice narra el traslado milagroso de las reliquias de Santiago desde Palestina a Compostela."
+        }
+      ]
+    },
+    {
+      "id": "A07",
+      "texto": "A comienzos del siglo IX, en tiempos del rey Alfonso II de Asturias, se dio por descubierto el sepulcro atribuido al apóstol Santiago, y ese hallazgo dio origen a las peregrinaciones; su autenticidad histórica es incierta.",
+      "tipo": "hecho",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giacomo-il-maggiore-santo_(Enciclopedia-dell'-Arte-Medievale)/",
+          "titulo": "Giacomo il Maggiore, santo",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "A principios del IX se halló la tumba; Alfonso II levantó la primera iglesia; la verdad histórica de la leyenda es incierta."
+        },
+        {
+          "url": "https://www.cultura.gob.es/consejo-jacobeo/camino-de-santiago.html",
+          "titulo": "El Camino de Santiago",
+          "editor": "Ministerio de Cultura, Consejo Jacobeo",
+          "nivel": 1,
+          "consultada": "2026-12-27",
+          "apoyo": "Las peregrinaciones a Santiago comenzaron en el siglo IX tras descubrirse la tumba del apóstol Santiago."
+        }
+      ]
+    },
+    {
+      "id": "A08",
+      "texto": "Antes de la catedral actual hubo iglesias más pequeñas sobre el sepulcro; la mayor, consagrada en 899 bajo Alfonso III, siguió en pie dentro de las obras de la nueva catedral hasta que se derribó en 1112.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/santiago-de-compostela_(Enciclopedia-dell'-Arte-Medievale)/",
+          "titulo": "Santiago de Compostela (Enciclopedia dell'Arte Medievale)",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "El santuario primitivo se sustituyó por una basílica de tres naves consagrada en 899, con apoyo de Alfonso III."
+        },
+        {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/3243831.pdf",
+          "titulo": "De la portada románica de la Transfiguración al Pórtico de la Gloria (Henrik Karge, 2009)",
+          "editor": "BSAA arte, Universidad de Valladolid",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "En 1112 se derribó la iglesia de Alfonso III, consagrada en 899, que persistía dentro de las obras románicas."
+        }
+      ]
+    },
+    {
+      "id": "A09",
+      "texto": "En el año 997 el caudillo de al-Ándalus Almanzor atacó y saqueó Santiago de Compostela, que se reconstruyó después.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/santiago-de-compostela_(Enciclopedia-dell'-Arte-Medievale)/",
+          "titulo": "Santiago de Compostela (Enciclopedia dell'Arte Medievale)",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Tras la incursión de al-Mansur en 997 se reconstruyó el santuario."
+        },
+        {
+          "url": "https://www.cultura.gob.es/cultura/areas/patrimonio/mc/patrimoniomundial/bienes-declarados/por-ano-de-inscripcion/1985/santiagocompost.html",
+          "titulo": "Ciudad Vieja de Santiago de Compostela",
+          "editor": "Ministerio de Cultura",
+          "nivel": 1,
+          "consultada": "2026-12-27",
+          "apoyo": "Almanzor saqueó la ciudad a finales del siglo X; fue reconstruida en el siglo siguiente."
+        }
+      ]
+    },
+    {
+      "id": "A10",
+      "texto": "La construcción de la catedral románica actual comenzó hacia el año 1075.",
+      "tipo": "fecha",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.cultura.gob.es/cultura/areas/patrimonio/mc/patrimoniomundial/bienes-declarados/por-ano-de-inscripcion/1985/santiagocompost.html",
+          "titulo": "Ciudad Vieja de Santiago de Compostela",
+          "editor": "Ministerio de Cultura",
+          "nivel": 1,
+          "consultada": "2026-12-27",
+          "apoyo": "La construcción de la catedral empezó en 1075."
+        },
+        {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/3243831.pdf",
+          "titulo": "De la portada románica de la Transfiguración al Pórtico de la Gloria (Henrik Karge, 2009)",
+          "editor": "BSAA arte, Universidad de Valladolid",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Los datos sitúan el inicio de la edificación hacia 1075, con la Concordia de Antealtares de 1077."
+        }
+      ]
+    },
+    {
+      "id": "A11",
+      "texto": "Las obras de la catedral románica se iniciaron siendo obispo de Santiago Diego Peláez y reinando Alfonso VI.",
+      "tipo": "hecho",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/santiago-de-compostela_(Enciclopedia-dell'-Arte-Medievale)/",
+          "titulo": "Santiago de Compostela (Enciclopedia dell'Arte Medievale)",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Obra iniciada o planeada en 1075 bajo Alfonso VI y el obispo Diego Peláez."
+        },
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/santiago-de-compostella",
+          "titulo": "Santiago de Compostel·la",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Diego Peláez inició la construcción y Diego Gelmírez la continuó."
+        }
+      ]
+    },
+    {
+      "id": "A12",
+      "texto": "La catedral se levantó empezando por la cabecera, en el extremo oriental, y avanzando hacia el oeste, donde está la entrada principal.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/7705340.pdf",
+          "titulo": "«Su cabeza en la Gloria»: tras las huellas del Maestro Mateo (Ramón Yzquierdo Peiró, 2018)",
+          "editor": "Rudesindus",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "La catedral se inició por el extremo oriental hacia 1075 y el remate occidental fue lo último."
+        },
+        {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/3243831.pdf",
+          "titulo": "De la portada románica de la Transfiguración al Pórtico de la Gloria (Henrik Karge, 2009)",
+          "editor": "BSAA arte, Universidad de Valladolid",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Los estudiosos aceptan que la catedral románica se edificó progresivamente de este a oeste."
+        }
+      ]
+    },
+    {
+      "id": "A13",
+      "texto": "La catedral tiene planta de cruz latina, con tres naves, un transepto muy desarrollado y una girola con capillas alrededor de la cabecera.",
+      "tipo": "hecho",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/santiago-de-compostela_(Enciclopedia-dell'-Arte-Medievale)/",
+          "titulo": "Santiago de Compostela (Enciclopedia dell'Arte Medievale)",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Nave central con dos laterales, transepto amplio, deambulatorio en torno a la capilla mayor y capillas radiales."
+        },
+        {
+          "url": "https://www.cultura.gob.es/dam/jcr:ed3bdb8d-d30e-402b-b2a3-7f296a87e1c1/Ficha%20catedral%20santiago.pdf",
+          "titulo": "Camino Francés: Catedral de Santiago de Compostela",
+          "editor": "Ministerio de Cultura (texto de la Xunta de Galicia)",
+          "nivel": 1,
+          "consultada": "2026-12-27",
+          "apoyo": "Planta de cruz latina con tres naves en los brazos y deambulatorio."
+        }
+      ]
+    },
+    {
+      "id": "A14",
+      "texto": "El diseño responde a un templo de peregrinación: la girola permitía a los peregrinos rodear el sepulcro del apóstol sin ocupar la zona del altar mayor.",
+      "tipo": "interpretacion",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.cultura.gob.es/dam/jcr:ed3bdb8d-d30e-402b-b2a3-7f296a87e1c1/Ficha%20catedral%20santiago.pdf",
+          "titulo": "Camino Francés: Catedral de Santiago de Compostela",
+          "editor": "Ministerio de Cultura (texto de la Xunta de Galicia)",
+          "nivel": 1,
+          "consultada": "2026-12-27",
+          "apoyo": "Planta con deambulatorio que sigue el modelo de templo de peregrinación; las peregrinaciones motivaron la construcción."
+        },
+        {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/7705340.pdf",
+          "titulo": "«Su cabeza en la Gloria»: tras las huellas del Maestro Mateo (Ramón Yzquierdo Peiró, 2018)",
+          "editor": "Rudesindus",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Los peregrinos entraban por una puerta lateral y rodeaban el sepulcro apostólico gracias a la girola."
+        },
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/deambulatori",
+          "titulo": "Deambulatori",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "El deambulatorio permitía el acceso a las capillas y el paso de las procesiones de peregrinos."
+        }
+      ]
+    },
+    {
+      "id": "A15",
+      "texto": "Diego Gelmírez, obispo y después arzobispo de Santiago, fue el gran impulsor de las obras en las primeras décadas del siglo XII.",
+      "tipo": "hecho",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/santiago-de-compostela_(Enciclopedia-dell'-Arte-Medievale)/",
+          "titulo": "Santiago de Compostela (Enciclopedia dell'Arte Medievale)",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Gelmírez, administrador desde 1093 y obispo, se vincula a la segunda campaña de obras, que avanzó mucho la nave."
+        },
+        {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/7705340.pdf",
+          "titulo": "«Su cabeza en la Gloria»: tras las huellas del Maestro Mateo (Ramón Yzquierdo Peiró, 2018)",
+          "editor": "Rudesindus",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "La catedral vivió una etapa clave en época de Gelmírez, con las fachadas del crucero y la capilla mayor."
+        }
+      ]
+    },
+    {
+      "id": "A16",
+      "texto": "En tiempos de Gelmírez, Santiago pasó a ser sede de un arzobispado, en la década de 1120: un estudio da el año 1120 y una ficha oficial, 1124.",
+      "tipo": "fecha",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/3243831.pdf",
+          "titulo": "De la portada románica de la Transfiguración al Pórtico de la Gloria (Henrik Karge, 2009)",
+          "editor": "BSAA arte, Universidad de Valladolid",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "En 1120 Gelmírez logró del papa Calixto II ser nombrado arzobispo."
+        },
+        {
+          "url": "https://www.cultura.gob.es/dam/jcr:ed3bdb8d-d30e-402b-b2a3-7f296a87e1c1/Ficha%20catedral%20santiago.pdf",
+          "titulo": "Camino Francés: Catedral de Santiago de Compostela",
+          "editor": "Ministerio de Cultura (texto de la Xunta de Galicia)",
+          "nivel": 1,
+          "consultada": "2026-12-27",
+          "apoyo": "Con Gelmírez la sede alcanzó la categoría de metropolitana en 1124."
+        }
+      ]
+    },
+    {
+      "id": "A17",
+      "texto": "Según el Códice Calixtino, la última piedra de la catedral se colocó en 1122, aunque la obra no estaba del todo terminada: faltaba parte del extremo occidental.",
+      "tipo": "fecha",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/3243831.pdf",
+          "titulo": "De la portada románica de la Transfiguración al Pórtico de la Gloria (Henrik Karge, 2009)",
+          "editor": "BSAA arte, Universidad de Valladolid",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Según la Guía del Peregrino, última piedra en 1122; en los años veinte aún había un vacío al oeste de la nave."
+        },
+        {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/7705340.pdf",
+          "titulo": "«Su cabeza en la Gloria»: tras las huellas del Maestro Mateo (Ramón Yzquierdo Peiró, 2018)",
+          "editor": "Rudesindus",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "El Códice da cuarenta y cuatro años de obra, hasta 1122, pero advierte que quedaban partes por terminar."
+        }
+      ]
+    },
+    {
+      "id": "A18",
+      "texto": "En 1168 el rey Fernando II de León concedió al Maestro Mateo, director de las obras de la catedral, una paga vitalicia de 100 maravedíes al año.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/3243831.pdf",
+          "titulo": "De la portada románica de la Transfiguración al Pórtico de la Gloria (Henrik Karge, 2009)",
+          "editor": "BSAA arte, Universidad de Valladolid",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Documento de febrero de 1168: Fernando II contrata a Mateo como maestro de obras con 100 maravedíes anuales de por vida."
+        },
+        {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/7705340.pdf",
+          "titulo": "«Su cabeza en la Gloria»: tras las huellas del Maestro Mateo (Ramón Yzquierdo Peiró, 2018)",
+          "editor": "Rudesindus",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "El 23 de febrero de 1168 Fernando II concede a Mateo una pensión vitalicia de cien maravedíes anuales por dirigir la obra."
+        }
+      ]
+    },
+    {
+      "id": "A19",
+      "texto": "El terreno baja mucho hacia el oeste, y para sostener el final de la nave Mateo levantó allí un conjunto formado por una cripta, el pórtico y las torres.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.cultura.gob.es/dam/jcr:ed3bdb8d-d30e-402b-b2a3-7f296a87e1c1/Ficha%20catedral%20santiago.pdf",
+          "titulo": "Camino Francés: Catedral de Santiago de Compostela",
+          "editor": "Ministerio de Cultura (texto de la Xunta de Galicia)",
+          "nivel": 1,
+          "consultada": "2026-12-27",
+          "apoyo": "La pendiente creaba un problema estructural; Mateo ideó un contrafuerte al oeste con cripta, pórtico y torres."
+        },
+        {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/7705340.pdf",
+          "titulo": "«Su cabeza en la Gloria»: tras las huellas del Maestro Mateo (Ramón Yzquierdo Peiró, 2018)",
+          "editor": "Rudesindus",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "La construcción de la nave topó con el fuerte desnivel del terreno hacia el extremo occidental."
+        }
+      ]
+    },
+    {
+      "id": "A20",
+      "texto": "El Pórtico de la Gloria, la gran portada esculpida del Maestro Mateo y su taller, se realizó entre 1168 y 1188, año en que se colocaron sus dinteles (las grandes piedras horizontales sobre las puertas).",
+      "tipo": "hecho",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/3243831.pdf",
+          "titulo": "De la portada románica de la Transfiguración al Pórtico de la Gloria (Henrik Karge, 2009)",
+          "editor": "BSAA arte, Universidad de Valladolid",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Construido desde 1168; una inscripción dice que Mateo colocó los dinteles el 1 de abril de 1188."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/santiago-de-compostela_(Enciclopedia-dell'-Arte-Medievale)/",
+          "titulo": "Santiago de Compostela (Enciclopedia dell'Arte Medievale)",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Pórtico de la Gloria de Mateo, 1168-1188."
+        }
+      ]
+    },
+    {
+      "id": "A21",
+      "texto": "La catedral románica se consagró en 1211, más de 130 años después de empezar las obras.",
+      "tipo": "fecha",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/santiago-de-compostela_(Enciclopedia-dell'-Arte-Medievale)/",
+          "titulo": "Santiago de Compostela (Enciclopedia dell'Arte Medievale)",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "La tercera campaña cerró el extremo occidental; consagración en abril de 1211."
+        },
+        {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/3243831.pdf",
+          "titulo": "De la portada románica de la Transfiguración al Pórtico de la Gloria (Henrik Karge, 2009)",
+          "editor": "BSAA arte, Universidad de Valladolid",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "La consagración de 1211 puso fin al gran proyecto de renovación de la fachada principal."
+        }
+      ]
+    },
+    {
+      "id": "A22",
+      "texto": "Los especialistas discuten si antes del Pórtico de la Gloria hubo una fachada románica completa: Henrik Karge sostiene que sí y que fue sustituida; Ramón Yzquierdo Peiró lo considera improbable.",
+      "tipo": "interpretacion",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/3243831.pdf",
+          "titulo": "De la portada románica de la Transfiguración al Pórtico de la Gloria (Henrik Karge, 2009)",
+          "editor": "BSAA arte, Universidad de Valladolid",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Defiende que una primera portada románica dedicada a la Transfiguración fue sustituida por el Pórtico desde 1168."
+        },
+        {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/7705340.pdf",
+          "titulo": "«Su cabeza en la Gloria»: tras las huellas del Maestro Mateo (Ramón Yzquierdo Peiró, 2018)",
+          "editor": "Rudesindus",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Ve improbable que existiera un cierre occidental terminado antes de la intervención de Mateo."
+        }
+      ]
+    },
+    {
+      "id": "A23",
+      "texto": "En el siglo XVI se sustituyó el viejo claustro románico por el actual, más grande, de estilo gótico tardío con elementos renacentistas.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.cultura.gob.es/dam/jcr:ed3bdb8d-d30e-402b-b2a3-7f296a87e1c1/Ficha%20catedral%20santiago.pdf",
+          "titulo": "Camino Francés: Catedral de Santiago de Compostela",
+          "editor": "Ministerio de Cultura (texto de la Xunta de Galicia)",
+          "nivel": 1,
+          "consultada": "2026-12-27",
+          "apoyo": "En el Renacimiento se reemplaza el claustro románico por otro mayor, gótico-renacentista, de Juan de Álava y Rodrigo Gil de Hontañón."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/santiago-de-compostela/",
+          "titulo": "Santiago de Compostela",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "El claustro es gótico flamígero, del siglo XVI."
+        }
+      ]
+    },
+    {
+      "id": "A24",
+      "texto": "El barroco es el estilo artístico europeo posterior al Renacimiento, propio sobre todo del siglo XVII y que en parte se prolongó en el XVIII.",
+      "tipo": "definicion",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/barocco/",
+          "titulo": "Barocco",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Arte del siglo XVII, a veces extendido al XVIII, de espacios dinámicos, formas curvas e ilusionismo decorativo."
+        },
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/barroc",
+          "titulo": "Barroc",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Estilo desarrollado en Europa entre el Renacimiento y el neoclasicismo."
+        }
+      ]
+    },
+    {
+      "id": "A25",
+      "texto": "La torre del Reloj de la catedral es obra barroca del arquitecto Domingo de Andrade, levantada entre 1676 y 1680.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/santiago-de-compostela/",
+          "titulo": "Santiago de Compostela",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "D. Andrade construyó la torre del Reloj entre 1676 y 1680."
+        },
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/santiago-de-compostella",
+          "titulo": "Santiago de Compostel·la",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Torre del reloj, 1676-1680, de Domingo de Andrade."
+        }
+      ]
+    },
+    {
+      "id": "A26",
+      "texto": "La fachada del Obradoiro, la imagen más conocida de la catedral, no es medieval: es barroca, obra sobre todo de Fernando de Casas Novoa, y se terminó hacia 1750.",
+      "tipo": "hecho",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.cultura.gob.es/dam/jcr:ed3bdb8d-d30e-402b-b2a3-7f296a87e1c1/Ficha%20catedral%20santiago.pdf",
+          "titulo": "Camino Francés: Catedral de Santiago de Compostela",
+          "editor": "Ministerio de Cultura (texto de la Xunta de Galicia)",
+          "nivel": 1,
+          "consultada": "2026-12-27",
+          "apoyo": "En 1750 culmina la imagen más icónica: la fachada del Obradoiro, de Casas Novoa."
+        },
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/santiago-de-compostella",
+          "titulo": "Santiago de Compostel·la",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Fachada principal del Obradoiro, sobre todo de Fernando Casas Novoa, terminada en 1750."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/santiago-de-compostela/",
+          "titulo": "Santiago de Compostela",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "F. Casas y Novoa completó la fachada del Obradoiro entre 1738 y 1749."
+        }
+      ]
+    },
+    {
+      "id": "A27",
+      "texto": "El Pórtico de la Gloria no se ve desde la plaza del Obradoiro porque queda detrás de la fachada barroca, que además lo protege.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/3243831.pdf",
+          "titulo": "De la portada románica de la Transfiguración al Pórtico de la Gloria (Henrik Karge, 2009)",
+          "editor": "BSAA arte, Universidad de Valladolid",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "La construcción barroca del Obradoiro esconde y a la vez protege el Pórtico de la Gloria."
+        },
+        {
+          "url": "https://www.cultura.gob.es/dam/jcr:ed3bdb8d-d30e-402b-b2a3-7f296a87e1c1/Ficha%20catedral%20santiago.pdf",
+          "titulo": "Camino Francés: Catedral de Santiago de Compostela",
+          "editor": "Ministerio de Cultura (texto de la Xunta de Galicia)",
+          "nivel": 1,
+          "consultada": "2026-12-27",
+          "apoyo": "La portada románica del Pórtico de la Gloria está situada detrás de la fachada del Obradoiro."
+        }
+      ]
+    },
+    {
+      "id": "A28",
+      "texto": "El botafumeiro es el gran incensario (recipiente para quemar incienso) de la catedral de Santiago, que se cuelga y se hace oscilar en las grandes solemnidades.",
+      "tipo": "definicion",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://tesauros.cultura.gob.es/tesauros/bienesculturales/1189320.html",
+          "titulo": "Botafumeiro (Tesauros del patrimonio cultural de España)",
+          "editor": "Ministerio de Cultura",
+          "nivel": 1,
+          "consultada": "2026-12-27",
+          "apoyo": "Gran incensario colgado de la catedral, que se balancea en las fechas de mayor solemnidad para perfumar el templo."
+        },
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/santiago-de-compostella",
+          "titulo": "Santiago de Compostel·la",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Gran incensario que se hace oscilar a lo largo del transepto en determinadas solemnidades."
+        }
+      ]
+    },
+    {
+      "id": "A29",
+      "texto": "El incensario de la catedral se usaba también para purificar o desodorizar el aire de un templo lleno de peregrinos.",
+      "tipo": "interpretacion",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://tesauros.cultura.gob.es/tesauros/bienesculturales/1189320.html",
+          "titulo": "Botafumeiro (Tesauros del patrimonio cultural de España)",
+          "editor": "Ministerio de Cultura",
+          "nivel": 1,
+          "consultada": "2026-12-27",
+          "apoyo": "Sustituyó a un incensario de plata usado desde el siglo XII para purificar el aire del templo."
+        },
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/santiago-de-compostella",
+          "titulo": "Santiago de Compostel·la",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Originalmente servía para desodorizar el templo cuando llegaban los peregrinos."
+        }
+      ]
+    },
+    {
+      "id": "A30",
+      "texto": "La tradición popular identifica con el Maestro Mateo una figura arrodillada al pie del Pórtico, el «Santo dos Croques» (santo de los coscorrones), contra cuya cabeza se daban golpes con la propia.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/7705340.pdf",
+          "titulo": "«Su cabeza en la Gloria»: tras las huellas del Maestro Mateo (Ramón Yzquierdo Peiró, 2018)",
+          "editor": "Rudesindus",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "La figura arrodillada del reverso del parteluz se tiene por Mateo; la gente golpeaba con ella la cabeza para recibir inspiración."
+        },
+        {
+          "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=6801481",
+          "titulo": "Historia de una invención: el supuesto autorretrato del Maestro Mateo (Alfredo Vigo Trasancos, 2017)",
+          "editor": "Quintana (Dialnet)",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "La historiografía del XIX vio un retrato de Mateo en la figura arrodillada conocida como Santo dos Croques."
+        }
+      ]
+    },
+    {
+      "id": "A31",
+      "texto": "Que el «Santo dos Croques» sea un autorretrato de Mateo no está demostrado: Alfredo Vigo Trasancos lo considera una invención historiográfica, mientras que otros historiadores, como Manuel Castiñeiras, sí lo defienden.",
+      "tipo": "interpretacion",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=6801481",
+          "titulo": "Historia de una invención: el supuesto autorretrato del Maestro Mateo (Alfredo Vigo Trasancos, 2017)",
+          "editor": "Quintana (Dialnet)",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "El autor sostiene que identificar la figura con Mateo es una falsedad histórica y propone otra interpretación."
+        },
+        {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/7705340.pdf",
+          "titulo": "«Su cabeza en la Gloria»: tras las huellas del Maestro Mateo (Ramón Yzquierdo Peiró, 2018)",
+          "editor": "Rudesindus",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "Recoge la opinión de Castiñeiras, favorable a que Mateo incluyera un autorretrato, y la da por acertada."
+        }
+      ]
+    },
+    {
+      "id": "A32",
+      "texto": "El Pórtico de la Gloria se restauró en una intervención presentada en 2018, que conservó los restos de su pintura original y retiró lo que la dañaba, sin repintar lo perdido.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://ipce.cultura.gob.es/conservacion-y-restauracion/escultura/escultura-piedra/santiago.html",
+          "titulo": "Restauración del Pórtico de la Gloria",
+          "editor": "Instituto del Patrimonio Cultural de España",
+          "nivel": 1,
+          "consultada": "2026-12-27",
+          "apoyo": "Restauración de 2015 a 2018 que conservó el color original, retiró depósitos dañinos y no reconstruyó las pérdidas."
+        },
+        {
+          "url": "https://ciudadaniaexterior.inclusion.gob.es/en/web/cartaespana/w/el-portico-de-la-gloria-recupera-el-color-del-romanico",
+          "titulo": "El Pórtico de la Gloria recupera el color del románico",
+          "editor": "Carta de España, Ministerio de Inclusión",
+          "nivel": 1,
+          "consultada": "2026-12-27",
+          "apoyo": "Estudios desde 2009 y andamios en 2015; presentada en junio de 2018, conservando todos los restos de color."
+        }
+      ]
+    },
+    {
+      "id": "A33",
+      "texto": "El Camino de Santiago, que termina en la catedral, fue reconocido en 1987 como el primer Itinerario Cultural del Consejo de Europa.",
+      "tipo": "hecho",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.cultura.gob.es/consejo-jacobeo/camino-de-santiago.html",
+          "titulo": "El Camino de Santiago",
+          "editor": "Ministerio de Cultura, Consejo Jacobeo",
+          "nivel": 1,
+          "consultada": "2026-12-27",
+          "apoyo": "Declarado primer Itinerario Cultural Europeo en 1987; en 2004, Gran Itinerario."
+        },
+        {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/6237574.pdf",
+          "titulo": "Artículo sobre el Camino de Santiago y su ordenación territorial (2017)",
+          "editor": "Investigaciones Geográficas, n.º 68",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "En 1987 el Camino se convirtió en el primer Itinerario Cultural reconocido por el Consejo de Europa."
+        }
+      ]
+    },
+    {
+      "id": "A34",
+      "texto": "El Camino Francés, una de las rutas de peregrinación a Santiago, está inscrito en la Lista del Patrimonio Mundial de la UNESCO desde 1993.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.cultura.gob.es/consejo-jacobeo/camino-de-santiago.html",
+          "titulo": "El Camino de Santiago",
+          "editor": "Ministerio de Cultura, Consejo Jacobeo",
+          "nivel": 1,
+          "consultada": "2026-12-27",
+          "apoyo": "El Camino Francés es Patrimonio Mundial desde 1993; los Caminos del Norte se añadieron en 2015."
+        },
+        {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/6237574.pdf",
+          "titulo": "Artículo sobre el Camino de Santiago y su ordenación territorial (2017)",
+          "editor": "Investigaciones Geográficas, n.º 68",
+          "nivel": 2,
+          "consultada": "2026-12-27",
+          "apoyo": "El Camino fue declarado Patrimonio Mundial en 1993."
+        }
+      ]
+    }
+  ],
+  "posturas": [],
+  "dudas": [
+    "Inscripción de la ciudad vieja en la UNESCO (1985): solo abrí una fuente válida (Ministerio de Cultura); whc.unesco.org devuelve 403. No se incluye.",
+    "Día de la consagración de 1211: Treccani da el 11 de abril; otras referencias, el 21. Se deja solo el año. La presencia de Alfonso IX solo consta en Wikipedia y en extractos del buscador.",
+    "Inicio de las obras: hay quien lo sitúa en 1073 (Treccani, voz general) y el fin en 1128 (Treccani y enciclopedia.cat); se usa hacia 1075.",
+    "enciclopedia.cat dice que Diego Peláez inició la obra en el siglo X: es un error; solo se usa para nombres y obras posteriores.",
+    "Maestros Bernardo el Viejo y Roberto y los canteros citados por el Códice: no encontré fuente válida abierta. Quedan fuera.",
+    "Biografías de la RAH (historia-hispanica.rah.es) no muestran texto al abrirlas; no se citan.",
+    "Leyenda del ermitaño Pelayo: solo en Treccani (una fuente). Fuera.",
+    "Premio Europa Nostra 2019 al Pórtico: solo la fuente del IPCE. Fuera.",
+    "Fechas de inicio de la restauración del Pórtico difieren (2009, 2010, 2015) según la fuente; no se dan.",
+    "PDF de cultura.gob.es y de Dialnet: se han leído extrayendo el texto con pdftotext; la herramienta de lectura web solo ve el binario."
+  ],
+  "dominios_que_faltan": [
+    "catedraldesantiago.es (institución responsable de la catedral y del botafumeiro)",
+    "xunta.gal (patrimonio de Galicia)"
+  ]
+}

@@ -1,0 +1,531 @@
+{
+  "tema_id": "2026-12-27-la-catedral-de-santiago-de-compostela",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "La catedral de Santiago de Compostela",
+      "gancho": "¿Cómo se construyó la catedral que recibe a los peregrinos?",
+      "imagen": "I1",
+      "afirmaciones": [
+        "A10",
+        "A26"
+      ],
+      "notas": "La foto muestra la fachada del Obradoiro, la imagen más conocida de la catedral. No es de la Edad Media: es un añadido muy posterior a un edificio que empezó a construirse hacia el año 1075."
+    },
+    {
+      "tipo": "contexto",
+      "titulo": "Una iglesia al final de un largo camino",
+      "que_es": {
+        "texto": "Una gran catedral levantada donde se venera el sepulcro atribuido al apóstol Santiago.",
+        "afirmaciones": [
+          "A07",
+          "A10"
+        ]
+      },
+      "donde_y_cuando": {
+        "texto": "En Santiago de Compostela, Galicia. La construcción actual empezó hacia 1075 y se consagró en 1211.",
+        "afirmaciones": [
+          "A06",
+          "A10",
+          "A21"
+        ]
+      },
+      "por_que_importa": {
+        "texto": "Es el final del Camino de Santiago, reconocido en 1987 como primer Itinerario Cultural del Consejo de Europa.",
+        "afirmaciones": [
+          "A33"
+        ]
+      },
+      "afirmaciones": [
+        "A06",
+        "A07",
+        "A10",
+        "A21",
+        "A33",
+        "A34"
+      ],
+      "notas": "Antes de ver cómo se construyó, conviene situarse. La catedral está en Galicia y es la meta del Camino de Santiago. Una de sus rutas, el Camino Francés, figura desde 1993 en la Lista del Patrimonio Mundial de la UNESCO."
+    },
+    {
+      "tipo": "idea_clave",
+      "titulo": "La respuesta, en tres pasos",
+      "frases": [
+        {
+          "texto": "Se hizo para acoger a los peregrinos que acudían al sepulcro atribuido al apóstol.",
+          "afirmaciones": [
+            "A07",
+            "A14"
+          ]
+        },
+        {
+          "texto": "Las obras empezaron hacia 1075 por el este y duraron más de un siglo.",
+          "afirmaciones": [
+            "A10",
+            "A12",
+            "A21"
+          ]
+        },
+        {
+          "texto": "Después siguió cambiando: la fachada más famosa es muy posterior.",
+          "afirmaciones": [
+            "A26"
+          ]
+        }
+      ],
+      "afirmaciones": [
+        "A07",
+        "A10",
+        "A12",
+        "A14",
+        "A21",
+        "A26"
+      ],
+      "notas": "Estas tres ideas ordenan el recorrido. Primero veremos por qué se construyó precisamente allí y cómo se pensó para recibir a mucha gente. Después, cómo avanzaron las obras durante más de un siglo. Por último, qué se añadió más tarde y cambió su aspecto."
+    },
+    {
+      "tipo": "mapa",
+      "titulo": "Todo empieza con una leyenda y un sepulcro",
+      "region": "mundo",
+      "recorrido": true,
+      "lugares": [
+        {
+          "nombre": "Jerusalén",
+          "lat": 31.78,
+          "lon": 35.22,
+          "texto": "Aquí murió el apóstol Santiago.",
+          "afirmaciones": [
+            "A06"
+          ]
+        },
+        {
+          "nombre": "Santiago",
+          "lat": 42.88,
+          "lon": -8.54,
+          "texto": "Según la leyenda, su cuerpo fue trasladado a Galicia.",
+          "destacado": true,
+          "afirmaciones": [
+            "A06"
+          ]
+        }
+      ],
+      "afirmaciones": [
+        "A06",
+        "A07"
+      ],
+      "notas": "Santiago el Mayor fue uno de los apóstoles y murió en Jerusalén. Según la leyenda, su cuerpo llegó después a Galicia. A comienzos del siglo IX, cuando reinaba en Asturias Alfonso II, se dio por descubierto su sepulcro. Desde el punto de vista histórico no es seguro que sea el suyo, pero ese hallazgo dio origen a las peregrinaciones."
+    },
+    {
+      "tipo": "proceso",
+      "titulo": "Antes hubo iglesias más pequeñas",
+      "pasos": [
+        {
+          "texto": "Comienzos del siglo IX: se da por descubierto el sepulcro.",
+          "afirmaciones": [
+            "A07"
+          ]
+        },
+        {
+          "texto": "899: se consagra una iglesia mayor, bajo el rey Alfonso III.",
+          "afirmaciones": [
+            "A08"
+          ]
+        },
+        {
+          "texto": "997: el caudillo Almanzor ataca y saquea la ciudad.",
+          "afirmaciones": [
+            "A09"
+          ]
+        },
+        {
+          "texto": "Hacia 1075: empieza la catedral actual, con el obispo Diego Peláez.",
+          "afirmaciones": [
+            "A10",
+            "A11"
+          ],
+          "destacado": true
+        }
+      ],
+      "afirmaciones": [
+        "A07",
+        "A08",
+        "A09",
+        "A10",
+        "A11"
+      ],
+      "notas": "La catedral actual no fue la primera iglesia del lugar. La mayor de las anteriores sufrió el ataque del caudillo Almanzor. Aun así siguió en pie, quizá reconstruida, mientras a su alrededor crecía el nuevo edificio, hasta que se derribó en 1112. La fecha de inicio de las obras nuevas se discute: una crónica antigua da 1078."
+    },
+    {
+      "tipo": "imagen_comentada",
+      "titulo": "Una planta pensada para los peregrinos",
+      "imagen": "I2",
+      "llamadas": [
+        {
+          "x": 0.5,
+          "y": 0.11,
+          "texto": "Girola: pasillo que rodea por detrás el altar mayor, con capillas. Permitía rodear el sepulcro.",
+          "afirmaciones": [
+            "A02",
+            "A13",
+            "A14"
+          ]
+        },
+        {
+          "x": 0.14,
+          "y": 0.34,
+          "texto": "Transepto: la nave que cruza a la principal y da forma de cruz.",
+          "afirmaciones": [
+            "A03",
+            "A13"
+          ]
+        },
+        {
+          "x": 0.5,
+          "y": 0.68,
+          "texto": "Tres naves: los tres grandes pasillos a lo largo de la iglesia.",
+          "afirmaciones": [
+            "A13"
+          ]
+        }
+      ],
+      "afirmaciones": [
+        "A02",
+        "A03",
+        "A13",
+        "A14"
+      ],
+      "notas": "La planta es el dibujo del edificio visto desde arriba. La de Santiago tiene forma de cruz latina. Sigue el modelo de las grandes iglesias de peregrinación: quien llegaba podía recorrer el interior y rodear el sepulcro del apóstol por el pasillo de la cabecera, que es el extremo del altar mayor."
+    },
+    {
+      "tipo": "foto",
+      "titulo": "Se construyó de este a oeste",
+      "imagen": "I3",
+      "texto": {
+        "texto": "Es románica, estilo extendido por Europa en los siglos XI y XII. Empezó por la cabecera, al este, y avanzó hacia la entrada, al oeste.",
+        "afirmaciones": [
+          "A01",
+          "A10",
+          "A12"
+        ]
+      },
+      "afirmaciones": [
+        "A01",
+        "A10",
+        "A12",
+        "A15",
+        "A16",
+        "A17"
+      ],
+      "notas": "El gran impulsor de las obras a comienzos del siglo XII fue Diego Gelmírez, obispo de Santiago. En su época la ciudad pasó a tener arzobispado, concedido por el papa en 1120. El Códice Calixtino, un libro de ese siglo, cuenta cuarenta y cuatro años de obras, pero todavía faltaba parte del extremo de la entrada."
+    },
+    {
+      "tipo": "cifras",
+      "titulo": "Más de un siglo de obras",
+      "cifras": [
+        {
+          "valor": "44",
+          "unidad": "años",
+          "contexto": "de la primera piedra a la última, según el Códice Calixtino, aunque faltaba rematar la entrada.",
+          "afirmaciones": [
+            "A17",
+            "A05"
+          ]
+        },
+        {
+          "valor": "1168",
+          "contexto": "El rey concede al Maestro Mateo, director de las obras, una paga de por vida.",
+          "afirmaciones": [
+            "A18"
+          ]
+        },
+        {
+          "valor": "1211",
+          "contexto": "Se consagra la catedral, más de 130 años después de empezar.",
+          "destacado": true,
+          "afirmaciones": [
+            "A21"
+          ]
+        }
+      ],
+      "afirmaciones": [
+        "A05",
+        "A17",
+        "A18",
+        "A20",
+        "A21"
+      ],
+      "notas": "El Códice Calixtino es un manuscrito, es decir, un libro copiado a mano, que se guarda en la catedral. Su cuenta de cuarenta y cuatro años no significa que todo estuviera acabado. El Maestro Mateo, que recibió la paga del rey Fernando II de León, dirigió las obras en la etapa final, antes de la consagración."
+    },
+    {
+      "tipo": "imagen_comentada",
+      "titulo": "Mateo remató la entrada con un pórtico",
+      "imagen": "I4",
+      "llamadas": [
+        {
+          "x": 0.53,
+          "y": 0.46,
+          "texto": "Pórtico de la Gloria: la gran portada esculpida por Mateo y su taller entre 1168 y 1188.",
+          "afirmaciones": [
+            "A20"
+          ]
+        },
+        {
+          "x": 0.16,
+          "y": 0.9,
+          "texto": "Dinteles: las grandes piedras horizontales sobre las puertas, colocadas en 1188.",
+          "afirmaciones": [
+            "A20"
+          ]
+        },
+        {
+          "x": 0.2,
+          "y": 0.27,
+          "texto": "Una restauración presentada en 2018 conservó los restos de color.",
+          "afirmaciones": [
+            "A32"
+          ]
+        }
+      ],
+      "afirmaciones": [
+        "A04",
+        "A19",
+        "A20",
+        "A22",
+        "A32"
+      ],
+      "notas": "Hacia el oeste el terreno baja mucho. El Maestro Mateo cerró la nave con un conjunto de cripta, pórtico y torres. Una cripta es un espacio situado bajo el suelo principal de una iglesia. El historiador Henrik Karge sostiene que las torres y parte de la cripta ya existían, y que antes hubo otra fachada completa; Ramón Yzquierdo Peiró ve improbable esto último."
+    },
+    {
+      "tipo": "fichas",
+      "titulo": "Tres cosas que guarda la catedral",
+      "fichas": [
+        {
+          "nombre": "Santo dos Croques",
+          "texto": "La tradición ve en él a Mateo. La gente daba cabezadas contra la suya.",
+          "imagen": "I5",
+          "afirmaciones": [
+            "A30",
+            "A31"
+          ]
+        },
+        {
+          "nombre": "Botafumeiro",
+          "texto": "Gran incensario, para quemar incienso, que oscila en las fiestas solemnes. También perfumaba el aire.",
+          "imagen": "I6",
+          "afirmaciones": [
+            "A28",
+            "A29"
+          ]
+        },
+        {
+          "nombre": "Códice Calixtino",
+          "texto": "Manuscrito del siglo XII que incluye una guía para peregrinos.",
+          "imagen": "I7",
+          "afirmaciones": [
+            "A05"
+          ]
+        }
+      ],
+      "afirmaciones": [
+        "A05",
+        "A28",
+        "A29",
+        "A30",
+        "A31"
+      ],
+      "notas": "Estas tres piezas muestran la vida de la catedral además de su arquitectura. Sobre la figura arrodillada no hay acuerdo: Alfredo Vigo Trasancos considera que verla como autorretrato de Mateo es una invención del siglo XIX, mientras que Manuel Castiñeiras y Ramón Yzquierdo Peiró defienden esa identificación. El Códice reúne cinco libros sobre el apóstol y la peregrinación."
+    },
+    {
+      "tipo": "mito",
+      "titulo": "La fachada famosa no es medieval",
+      "se_cree": {
+        "texto": "La fachada que se ve desde la plaza del Obradoiro es la de la catedral medieval.",
+        "afirmaciones": [
+          "A26"
+        ]
+      },
+      "se_sabe": {
+        "texto": "Es barroca y se terminó hacia 1750. Detrás queda el Pórtico de la Gloria, del siglo XII.",
+        "afirmaciones": [
+          "A26",
+          "A27",
+          "A20"
+        ]
+      },
+      "afirmaciones": [
+        "A20",
+        "A24",
+        "A26",
+        "A27"
+      ],
+      "notas": "El barroco es el estilo europeo posterior al Renacimiento, propio sobre todo del siglo XVII y que en parte siguió en el XVIII. La fachada del Obradoiro, obra sobre todo del arquitecto Fernando de Casas Novoa, se puso delante de la entrada medieval. Por eso el Pórtico de la Gloria no se ve desde la plaza, y además queda protegido."
+    },
+    {
+      "tipo": "comparativa",
+      "titulo": "La catedral siguió cambiando",
+      "columnas": [
+        "Obra medieval",
+        "Cambios posteriores"
+      ],
+      "filas": [
+        {
+          "criterio": "Cuándo",
+          "valores": [
+            "De hacia 1075 a 1211",
+            "Sobre todo en los siglos XVI a XVIII"
+          ],
+          "afirmaciones": [
+            "A10",
+            "A21",
+            "A23",
+            "A25",
+            "A26"
+          ]
+        },
+        {
+          "criterio": "Qué partes",
+          "valores": [
+            "Cabecera, naves y transepto",
+            "Claustro, torre del Reloj y fachada del Obradoiro"
+          ],
+          "afirmaciones": [
+            "A12",
+            "A13",
+            "A23",
+            "A25",
+            "A26"
+          ]
+        },
+        {
+          "criterio": "Estilo",
+          "valores": [
+            "Románico",
+            "Gótico tardío y barroco"
+          ],
+          "afirmaciones": [
+            "A10",
+            "A23",
+            "A25",
+            "A26"
+          ]
+        }
+      ],
+      "afirmaciones": [
+        "A01",
+        "A10",
+        "A12",
+        "A13",
+        "A21",
+        "A23",
+        "A24",
+        "A25",
+        "A26"
+      ],
+      "notas": "La construcción románica no fue la última palabra. En el siglo XVI se cambió el viejo claustro por otro más grande, de estilo gótico tardío con elementos del Renacimiento. Más tarde, la torre del Reloj, que ya venía de la Edad Media, recibió su aspecto barroco de manos de Domingo de Andrade, y se levantó la fachada del Obradoiro. Por eso hoy se ven juntos varios estilos."
+    },
+    {
+      "tipo": "resumen",
+      "titulo": "Cinco ideas para recordar",
+      "puntos": [
+        {
+          "texto": "El sepulcro atribuido a Santiago dio origen a las peregrinaciones.",
+          "afirmaciones": [
+            "A07"
+          ]
+        },
+        {
+          "texto": "La catedral actual empezó hacia 1075 y se consagró en 1211.",
+          "afirmaciones": [
+            "A10",
+            "A21"
+          ]
+        },
+        {
+          "texto": "Su girola permitía a los peregrinos rodear el sepulcro.",
+          "afirmaciones": [
+            "A14"
+          ]
+        },
+        {
+          "texto": "El Maestro Mateo y su taller esculpieron el Pórtico de la Gloria.",
+          "afirmaciones": [
+            "A20"
+          ]
+        },
+        {
+          "texto": "La fachada del Obradoiro es barroca, muy posterior.",
+          "afirmaciones": [
+            "A26"
+          ]
+        }
+      ],
+      "afirmaciones": [
+        "A07",
+        "A10",
+        "A12",
+        "A14",
+        "A20",
+        "A21",
+        "A26"
+      ],
+      "notas": "Volvemos a la pregunta del principio. La catedral no se hizo de una vez: nació junto a un sepulcro venerado, creció durante más de un siglo desde la cabecera hacia la entrada y después siguió sumando partes de otros estilos. Lo que hoy recibe al peregrino en la plaza es el resultado de esas etapas."
+    }
+  ],
+  "imagenes": [
+    {
+      "clave": "I1",
+      "archivo": "medios/i1.jpg",
+      "alt": "Fachada del Obradoiro de la catedral de Santiago, con sus dos torres, bajo un cielo azul",
+      "autor": "Fernando",
+      "licencia": "CC BY-SA 4.0",
+      "enlace": "https://commons.wikimedia.org/wiki/File:Santiago_cathedral_2021.jpg"
+    },
+    {
+      "clave": "I2",
+      "archivo": "medios/i2.jpg",
+      "alt": "Plano de la catedral de Santiago visto desde arriba, con forma de cruz",
+      "autor": "José-Manuel Benito",
+      "licencia": "Dominio público",
+      "enlace": "https://commons.wikimedia.org/wiki/File:Santiago_de_Compostela_plan_vertical.jpg"
+    },
+    {
+      "clave": "I3",
+      "archivo": "medios/i3.jpg",
+      "alt": "Nave central de la catedral, con altas columnas de piedra y el altar mayor dorado al fondo",
+      "autor": "Fernando Pascullo",
+      "licencia": "CC BY-SA 4.0",
+      "enlace": "https://commons.wikimedia.org/wiki/File:Santiago_Compostela_Cathedral_2023_-_Central_Nave.jpg"
+    },
+    {
+      "clave": "I4",
+      "archivo": "medios/i4.jpg",
+      "alt": "Parte alta del Pórtico de la Gloria, con una figura sentada rodeada de muchas otras esculpidas",
+      "autor": "pedronchi",
+      "licencia": "CC BY 2.0",
+      "enlace": "https://commons.wikimedia.org/wiki/File:Pantocrator_del_p%C3%B3rtico_de_la_Gloria_en_Santiago_de_Compostela.jpg"
+    },
+    {
+      "clave": "I5",
+      "archivo": "medios/i5.jpg",
+      "alt": "Figura de piedra arrodillada, con una mano en el pecho, conocida como Santo dos Croques",
+      "autor": "amaianos",
+      "licencia": "CC BY 2.0",
+      "enlace": "https://commons.wikimedia.org/wiki/File:Mestre_Mateo_(Santo_dos_Croques)_Catedral_de_Santiago_de_Compostela.jpg"
+    },
+    {
+      "clave": "I6",
+      "archivo": "medios/i6.jpg",
+      "alt": "El botafumeiro, gran incensario plateado, colgado de una soga gruesa",
+      "autor": "Fernando Pascullo",
+      "licencia": "CC BY-SA 4.0",
+      "enlace": "https://commons.wikimedia.org/wiki/File:Santiago_Compostela_Cathedral_2023_-_the_botafumeiro.jpg"
+    },
+    {
+      "clave": "I7",
+      "archivo": "medios/i7.jpg",
+      "alt": "El Códice Calixtino, un libro manuscrito abierto con letras de colores",
+      "autor": "M a n u e l from Valdemoro, Spain",
+      "licencia": "CC BY 2.0",
+      "enlace": "https://commons.wikimedia.org/wiki/File:C%C3%B3dice_Calixtino_(Archivo_de_la_catedral_de_Santiago_de_Compostela).jpg"
+    }
+  ]
+}
