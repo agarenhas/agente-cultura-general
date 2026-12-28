@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-28-procter-gamble",
+  "numero": 3,
+  "fecha": "2026-12-28",
+  "catalogo_id": "america-politica-003",
+  "titulo": "Procter & Gamble",
+  "pregunta": "¿Cómo creció una fábrica de jabón y velas hasta ser una multinacional?",
+  "qid": "Q212405",
+  "ambito": "america",
+  "categoria": "politica",
+  "prob_ambito": 0.18,
+  "prob_categoria": 0.116883,
+  "semilla": 236426077703790,
+  "version_pesos": "2f809cfb"
+}

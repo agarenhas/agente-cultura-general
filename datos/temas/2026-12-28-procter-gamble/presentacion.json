@@ -1,0 +1,554 @@
+{
+ "tema_id": "2026-12-28-procter-gamble",
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "Procter & Gamble",
+   "gancho": "¿Cómo creció una fábrica de jabón y velas hasta ser una multinacional?",
+   "imagen": "I11",
+   "afirmaciones": [
+    "A01",
+    "A04",
+    "A06"
+   ],
+   "notas": "Procter & Gamble es hoy una gran empresa estadounidense de productos de limpieza, higiene y belleza. Empezó con algo mucho más modesto: velas y jabón. El cartel anuncia Ivory, uno de sus jabones."
+  },
+  {
+   "tipo": "contexto",
+   "titulo": "Una empresa que está en muchos hogares",
+   "que_es": {
+    "texto": "Una empresa estadounidense que fabrica productos de limpieza del hogar, de higiene y de belleza.",
+    "afirmaciones": [
+     "A01"
+    ]
+   },
+   "donde_y_cuando": {
+    "texto": "Nació en 1837 en Cincinnati, en el estado de Ohio, donde sigue teniendo su sede.",
+    "afirmaciones": [
+     "A01",
+     "A02"
+    ]
+   },
+   "por_que_importa": {
+    "texto": "Se hizo multinacional y reúne marcas tan conocidas como Ariel, Pampers y Tampax.",
+    "afirmaciones": [
+     "A16",
+     "A17"
+    ]
+   },
+   "afirmaciones": [
+    "A01",
+    "A02",
+    "A04",
+    "A16",
+    "A17",
+    "A22"
+   ],
+   "notas": "Antes de contar su historia conviene situarla. Procter & Gamble, también llamada P&G, tiene su sede en Cincinnati, una ciudad del estado de Ohio. Se la considera una multinacional, es decir, una empresa que trabaja en varios países y tiene instalaciones propias fuera del suyo. Varias de sus marcas son muy conocidas."
+  },
+  {
+   "tipo": "idea_clave",
+   "titulo": "La respuesta, en tres pasos",
+   "frases": [
+    {
+     "texto": "Empezó en Cincinnati, en 1837, como fabricante de velas y jabón.",
+     "afirmaciones": [
+      "A02",
+      "A04"
+     ]
+    },
+    {
+     "texto": "Anunció sus productos con lemas propios y patrocinando seriales de radio.",
+     "afirmaciones": [
+      "A08",
+      "A09"
+     ]
+    },
+    {
+     "texto": "Sumó productos nuevos, compró empresas como Gillette y vendió en numerosos países.",
+     "afirmaciones": [
+      "A10",
+      "A13",
+      "A15",
+      "A17"
+     ]
+    }
+   ],
+   "afirmaciones": [
+    "A02",
+    "A04",
+    "A08",
+    "A09",
+    "A10",
+    "A13",
+    "A15",
+    "A17"
+   ],
+   "notas": "Estas tres ideas ordenan el recorrido. Primero veremos dónde nació la empresa y quién la fundó. Después, cómo daba a conocer sus productos, desde un jabón con lema propio hasta los seriales de radio. Por último, cómo fue sumando productos, compró otra empresa famosa y llegó a otros países."
+  },
+  {
+   "tipo": "foto",
+   "titulo": "En Cincinnati, el cerdo daba para mucho",
+   "imagen": "I4",
+   "texto": {
+    "texto": "La abundante industria de la carne dejaba restos que otra industria aprovechaba para hacer velas y jabón.",
+    "afirmaciones": [
+     "A05"
+    ]
+   },
+   "afirmaciones": [
+    "A05"
+   ],
+   "notas": "A mediados del siglo XIX, Cincinnati producía mucha carne de cerdo. Otra industria aprovechaba lo que sobraba para hacer, por ejemplo, velas y jabón. La lámina muestra escenas de una planta de carne de la ciudad."
+  },
+  {
+   "tipo": "fichas",
+   "titulo": "Dos inmigrantes fundaron la empresa",
+   "fichas": [
+    {
+     "nombre": "William Procter",
+     "texto": "Inmigrante inglés. Puso la P de P&G.",
+     "imagen": "I2",
+     "afirmaciones": [
+      "A03",
+      "A01"
+     ]
+    },
+    {
+     "nombre": "James Gamble",
+     "texto": "Inmigrante irlandés. Puso la G de P&G.",
+     "imagen": "I3",
+     "afirmaciones": [
+      "A03",
+      "A01"
+     ]
+    }
+   ],
+   "afirmaciones": [
+    "A02",
+    "A03",
+    "A04"
+   ],
+   "notas": "En 1837, dos hombres llegados de fuera pusieron en marcha el negocio en Cincinnati. Sus apellidos todavía forman el nombre de la empresa: Procter, por William Procter, y Gamble, por James Gamble. Empezaron fabricando velas y jabón."
+  },
+  {
+   "tipo": "imagen_comentada",
+   "titulo": "Ivory: un jabón blanco con lema propio",
+   "imagen": "I1",
+   "llamadas": [
+    {
+     "x": 0.08,
+     "y": 0.87,
+     "texto": "Presumía de ser puro al «99 y 44/100 por ciento».",
+     "afirmaciones": [
+      "A08"
+     ]
+    },
+    {
+     "x": 0.09,
+     "y": 0.11,
+     "texto": "El nombre, que significa «marfil», salió de un salmo de la Biblia.",
+     "afirmaciones": [
+      "A06"
+     ]
+    },
+    {
+     "x": 0.64,
+     "y": 0.81,
+     "texto": "Su primer anuncio se publicó en un semanario religioso.",
+     "afirmaciones": [
+      "A07"
+     ]
+    }
+   ],
+   "afirmaciones": [
+    "A06",
+    "A07",
+    "A08"
+   ],
+   "notas": "Ivory significa marfil en inglés. Era un jabón blanco, y el nombre salió de un salmo, que es uno de los cantos religiosos recogidos en la Biblia. Su primer anuncio apareció en una revista semanal religiosa. La imagen es un cartel del mismo jabón: destaca que es puro y que flota. Otro lema famoso ponía cifra a esa pureza."
+  },
+  {
+   "tipo": "proceso",
+   "titulo": "Del jabón salió la «ópera de jabón»",
+   "pasos": [
+    {
+     "texto": "P&G patrocina seriales de radio por entregas para anunciar sus productos.",
+     "afirmaciones": [
+      "A09"
+     ]
+    },
+    {
+     "texto": "En los años 1930, en Estados Unidos, los patrocinan fabricantes de jabón y detergentes.",
+     "afirmaciones": [
+      "A26"
+     ]
+    },
+    {
+     "texto": "En inglés esos dramas pasan a llamarse «soap opera», en parte por eso.",
+     "afirmaciones": [
+      "A26"
+     ],
+     "destacado": true
+    }
+   ],
+   "afirmaciones": [
+    "A09",
+    "A23",
+    "A26"
+   ],
+   "notas": "La empresa también se anunció por la radio, pagando seriales: historias contadas por capítulos. Como en Estados Unidos los patrocinaban fabricantes de jabón y de detergentes, en inglés se acabaron llamando «soap opera», en parte por eso. Un detergente es un producto que ayuda al agua a arrancar la suciedad. El nombre sirve hoy también para los seriales de televisión."
+  },
+  {
+   "tipo": "imagen_comentada",
+   "titulo": "Crisco: de aceite a grasa sólida",
+   "imagen": "I6",
+   "llamadas": [
+    {
+     "x": 0.74,
+     "y": 0.87,
+     "texto": "Lanzada en 1911: una grasa vegetal sólida para cocinar.",
+     "afirmaciones": [
+      "A10"
+     ]
+    },
+    {
+     "x": 0.11,
+     "y": 0.72,
+     "texto": "Hidrogenación: añadir hidrógeno para volver sólido el aceite de semilla de algodón.",
+     "afirmaciones": [
+      "A11",
+      "A25"
+     ]
+    },
+    {
+     "x": 0.62,
+     "y": 0.37,
+     "texto": "La hidrogenación parcial genera grasas trans, ligadas a enfermedades del corazón.",
+     "afirmaciones": [
+      "A12"
+     ]
+    }
+   ],
+   "afirmaciones": [
+    "A10",
+    "A11",
+    "A12",
+    "A25"
+   ],
+   "notas": "En 1911 la empresa pasó también a la cocina con Crisco. Partía de un aceite líquido, el de la semilla del algodón, y lo volvía sólido con la hidrogenación, una reacción química que añade hidrógeno. Hoy se sabe que, cuando esa hidrogenación es parcial, genera grasas trans, un tipo de grasa relacionado con las enfermedades del corazón."
+  },
+  {
+   "tipo": "cronologia",
+   "titulo": "La lista de productos no dejó de cambiar",
+   "hitos": [
+    {
+     "cuando": "1837",
+     "que": "Empieza con velas y jabón.",
+     "afirmaciones": [
+      "A02",
+      "A04"
+     ]
+    },
+    {
+     "cuando": "1911",
+     "que": "Lanza Crisco, grasa para cocinar.",
+     "afirmaciones": [
+      "A10"
+     ]
+    },
+    {
+     "cuando": "Años 1950",
+     "que": "Lanza Crest, pasta de dientes con flúor.",
+     "afirmaciones": [
+      "A13"
+     ]
+    },
+    {
+     "cuando": "1980",
+     "que": "Retira los tampones Rely por un riesgo para la salud.",
+     "afirmaciones": [
+      "A14"
+     ]
+    },
+    {
+     "cuando": "2005",
+     "que": "Compra Gillette, la de las cuchillas.",
+     "afirmaciones": [
+      "A15"
+     ],
+     "destacado": true
+    }
+   ],
+   "afirmaciones": [
+    "A02",
+    "A04",
+    "A10",
+    "A13",
+    "A14",
+    "A15",
+    "A27"
+   ],
+   "notas": "Con los años, el negocio de velas y jabón fue entrando en la cocina, el baño y el afeitado. No todo salió bien: los estudios asociaron los tampones Rely con el síndrome de choque tóxico, una enfermedad grave causada por toxinas de bacterias, con fiebre alta, bajada de tensión y erupción en la piel. La empresa los retiró del mercado."
+  },
+  {
+   "tipo": "fichas",
+   "titulo": "Marcas que quizá tengas en casa",
+   "fichas": [
+    {
+     "nombre": "Crest",
+     "texto": "Pasta de dientes con flúor, lanzada por la propia empresa.",
+     "imagen": "I7",
+     "afirmaciones": [
+      "A13"
+     ]
+    },
+    {
+     "nombre": "Gillette",
+     "texto": "Cuchillas y maquinillas de afeitar. Comprada en 2005.",
+     "imagen": "I8",
+     "afirmaciones": [
+      "A15"
+     ]
+    },
+    {
+     "nombre": "Ariel",
+     "texto": "Otra de sus marcas conocidas, como Pampers y Tampax.",
+     "imagen": "I9",
+     "afirmaciones": [
+      "A16"
+     ]
+    }
+   ],
+   "afirmaciones": [
+    "A13",
+    "A15",
+    "A16",
+    "A23"
+   ],
+   "notas": "Estas son algunas marcas de la empresa. Crest es la pasta de dientes que lanzó en los años 1950. Gillette, famosa por sus cuchillas y maquinillas, era una empresa estadounidense aparte hasta que P&G la compró. A esas se suman otras como Ariel, Pampers y Tampax."
+  },
+  {
+   "tipo": "mapa",
+   "titulo": "De Cincinnati a otros países",
+   "region": "mundo",
+   "recorrido": true,
+   "lugares": [
+    {
+     "nombre": "Cincinnati",
+     "lat": 39.1,
+     "lon": -84.51,
+     "texto": "La sede, en Estados Unidos.",
+     "afirmaciones": [
+      "A01"
+     ]
+    },
+    {
+     "nombre": "Mataró",
+     "lat": 41.54,
+     "lon": 2.44,
+     "texto": "Aquí tuvo una fábrica, en España.",
+     "destacado": true,
+     "afirmaciones": [
+      "A21"
+     ]
+    }
+   ],
+   "afirmaciones": [
+    "A01",
+    "A17",
+    "A21",
+    "A22"
+   ],
+   "notas": "La empresa creció fuera de Estados Unidos hasta convertirse en multinacional, con empresas propias y ventas en numerosos países. España es un ejemplo cercano: la empresa tuvo una fábrica en Mataró, en Barcelona. El mapa une la ciudad donde está la sede con ese punto, para hacerse una idea de la distancia entre ambos."
+  },
+  {
+   "tipo": "foto",
+   "titulo": "En Mataró hubo una fábrica de detergentes",
+   "imagen": "I10",
+   "texto": {
+    "texto": "Además, P&G compartió con el grupo catalán Agrolimen la empresa Arbora, de productos de higiene.",
+    "afirmaciones": [
+     "A20",
+     "A21"
+    ]
+   },
+   "afirmaciones": [
+    "A20",
+    "A21",
+    "A23"
+   ],
+   "notas": "La presencia en España se ve bien en estos dos ejemplos. La fábrica de Mataró, en Barcelona, hacía detergentes, es decir, productos que ayudan al agua a arrancar la suciedad; hoy el registro ambiental español la da por cerrada. Aparte, la empresa compartió con el grupo catalán Agrolimen otra compañía, Arbora, dedicada a productos de higiene."
+  },
+  {
+   "tipo": "cifras",
+   "titulo": "También la multaron por pactar precios",
+   "cifras": [
+    {
+     "valor": "315,2",
+     "unidad": "millones de euros",
+     "contexto": "Multa total de 2011 a P&G y Unilever.",
+     "destacado": true,
+     "afirmaciones": [
+      "A18"
+     ]
+    },
+    {
+     "valor": "8",
+     "unidad": "países",
+     "contexto": "Europeos, donde actuó el cártel entre 2002 y 2005, España entre ellos.",
+     "afirmaciones": [
+      "A19"
+     ]
+    },
+    {
+     "valor": "3",
+     "unidad": "empresas",
+     "contexto": "P&G, Unilever y Henkel, que no pagó por haberlo denunciado.",
+     "afirmaciones": [
+      "A18",
+      "A19"
+     ]
+    }
+   ],
+   "afirmaciones": [
+    "A18",
+    "A19",
+    "A24"
+   ],
+   "notas": "La historia incluye un episodio desfavorable. Un cártel es un acuerdo entre empresas independientes para no competir entre sí, por ejemplo pactando precios. Procter & Gamble, Unilever y Henkel formaron uno con los detergentes en polvo en ocho países europeos, España entre ellos. La Comisión Europea multó en 2011 a las dos primeras; Henkel quedó exenta por haberlo denunciado."
+  },
+  {
+   "tipo": "resumen",
+   "titulo": "Cinco ideas para recordar",
+   "puntos": [
+    {
+     "texto": "William Procter y James Gamble la fundaron en Cincinnati en 1837.",
+     "afirmaciones": [
+      "A02",
+      "A03"
+     ]
+    },
+    {
+     "texto": "Empezó fabricando velas y jabón, y creció hasta ser multinacional.",
+     "afirmaciones": [
+      "A04",
+      "A17"
+     ]
+    },
+    {
+     "texto": "Sus seriales ayudan a explicar el nombre inglés «soap opera».",
+     "afirmaciones": [
+      "A09",
+      "A26"
+     ]
+    },
+    {
+     "texto": "En 2005 compró Gillette.",
+     "afirmaciones": [
+      "A15"
+     ]
+    },
+    {
+     "texto": "En 2011 fue multada por pactar precios de detergentes.",
+     "afirmaciones": [
+      "A18"
+     ]
+    }
+   ],
+   "afirmaciones": [
+    "A02",
+    "A03",
+    "A04",
+    "A09",
+    "A15",
+    "A17",
+    "A18",
+    "A26"
+   ],
+   "notas": "Volvemos a la pregunta del principio. La fábrica de velas y jabón de dos inmigrantes se dio a conocer con anuncios y seriales, fue sumando productos para la cocina y el baño, compró otras empresas y acabó presente en numerosos países. En el camino hubo también problemas, como la retirada de Rely o la multa europea."
+  }
+ ],
+ "imagenes": [
+  {
+   "clave": "I1",
+   "archivo": "medios/i1.jpg",
+   "alt": "Cartel de 1898 del jabón Ivory: un hombre lava un pañuelo en un río y el jabón flota",
+   "autor": "Adam Cuerden (restauración); Strobridge Lith. Co.",
+   "licencia": "Dominio público",
+   "enlace": "https://commons.wikimedia.org/wiki/File:You_need_only_one_soap,_Ivory_soap_-_Strobridge_%26_Co._Lith._-_Restoration_by_Adam_Cuerden.jpg"
+  },
+  {
+   "clave": "I11",
+   "archivo": "medios/i11.jpg",
+   "alt": "Ilustración de un cartel de 1898 del jabón Ivory: un hombre lava un pañuelo en un río y el jabón flota",
+   "autor": "Adam Cuerden (restauración); Strobridge Lith. Co.",
+   "licencia": "Dominio público",
+   "enlace": "https://commons.wikimedia.org/wiki/File:You_need_only_one_soap,_Ivory_soap_-_Strobridge_%26_Co._Lith._-_Restoration_by_Adam_Cuerden.jpg"
+  },
+  {
+   "clave": "I2",
+   "archivo": "medios/i2.jpg",
+   "alt": "Retrato de William Procter",
+   "autor": "Autor desconocido",
+   "licencia": "Dominio público",
+   "enlace": "https://commons.wikimedia.org/wiki/File:William_Procter_b1801.jpg"
+  },
+  {
+   "clave": "I3",
+   "archivo": "medios/i3.jpg",
+   "alt": "Retrato de James Gamble",
+   "autor": "Autor desconocido",
+   "licencia": "Dominio público",
+   "enlace": "https://commons.wikimedia.org/wiki/File:James_Gamble.png"
+  },
+  {
+   "clave": "I4",
+   "archivo": "medios/i4.jpg",
+   "alt": "Lámina de 1873 con escenas de una planta de carne de cerdo en Cincinnati",
+   "autor": "Ehrgott & Krebs",
+   "licencia": "Dominio público",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Pork_packing_in_Cincinnati_1873.jpg"
+  },
+  {
+   "clave": "I6",
+   "archivo": "medios/i6.jpg",
+   "alt": "Anuncio de 1932 de la grasa para cocinar Crisco",
+   "autor": "Autor desconocido",
+   "licencia": "Dominio público",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Crisco_advertisement,_1932.jpg"
+  },
+  {
+   "clave": "I7",
+   "archivo": "medios/i7.jpg",
+   "alt": "Estantería de una tienda de China llena de cajas de pasta de dientes Crest",
+   "autor": "彩色琪子",
+   "licencia": "CC BY-SA 4.0",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Crest_toothpaste_in_Mainland_China.jpg"
+  },
+  {
+   "clave": "I8",
+   "archivo": "medios/i8.jpg",
+   "alt": "Maquinilla de afeitar Gillette",
+   "autor": "Jorge Barrios",
+   "licencia": "Dominio público",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Gillette_razor.jpg"
+  },
+  {
+   "clave": "I9",
+   "archivo": "medios/i9.jpg",
+   "alt": "Cápsula de detergente delante de un envase de Ariel",
+   "autor": "Kjetil Ree",
+   "licencia": "CC BY-SA 3.0",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Ariel_pods.jpg"
+  },
+  {
+   "clave": "I10",
+   "archivo": "medios/i10.jpg",
+   "alt": "Nave azul de la fábrica de Procter & Gamble en Mataró, vista desde el tren",
+   "autor": "Pere López Brosa",
+   "licencia": "CC BY-SA 4.0",
+   "enlace": "https://commons.wikimedia.org/wiki/File:F%C3%A0brica_Procter_and_Gamble_-_Matar%C3%B3_-_20250202_115546.jpg"
+  }
+ ]
+}

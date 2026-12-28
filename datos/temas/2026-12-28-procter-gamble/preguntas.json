@@ -1,0 +1,126 @@
+{
+ "tema_id": "2026-12-28-procter-gamble",
+ "preguntas": [
+  {
+   "id": "2026-12-28-P1",
+   "enunciado": "¿Qué fabricaba en sus comienzos, en 1837, la empresa estadounidense Procter & Gamble?",
+   "opciones": [
+    "Cuchillas y maquinillas",
+    "Velas y jabón",
+    "Pastas de dientes",
+    "Pañales y tampones"
+   ],
+   "correcta": 1,
+   "explicacion": "Procter & Gamble empezó en Cincinnati como fabricante de velas y jabón. Las cuchillas y maquinillas tientan porque hoy se asocian a la empresa, pero llegaron con la compra de Gillette en 2005.",
+   "dificultad": "facil",
+   "afirmaciones": [
+    "A02",
+    "A04",
+    "A15"
+   ],
+   "diapositiva": 5,
+   "caduca": false,
+   "retirada": false
+  },
+  {
+   "id": "2026-12-28-P2",
+   "enunciado": "¿Qué empresa, famosa en el mundo del afeitado, compró Procter & Gamble en 2005?",
+   "opciones": [
+    "Wilkinson Sword",
+    "Colgate-Palmolive",
+    "Kimberly-Clark",
+    "Gillette"
+   ],
+   "correcta": 3,
+   "explicacion": "En 2005 Procter & Gamble compró Gillette. Era una empresa estadounidense conocida por sus cuchillas y maquinillas de afeitar.",
+   "dificultad": "facil",
+   "afirmaciones": [
+    "A15"
+   ],
+   "diapositiva": 10,
+   "caduca": false,
+   "retirada": false
+  },
+  {
+   "id": "2026-12-28-P3",
+   "enunciado": "El patrocinio de fabricantes de detergentes, como Procter & Gamble, ayuda a explicar un nombre en inglés: ¿a qué se llama «soap opera»?",
+   "opciones": [
+    "A los seriales melodramáticos",
+    "A los concursos de preguntas",
+    "A los espectáculos de variedades",
+    "A las retransmisiones de ópera"
+   ],
+   "correcta": 0,
+   "explicacion": "Se llama así a los seriales melodramáticos de radio y televisión, en parte porque en los años 1930 los patrocinaban en Estados Unidos fabricantes de jabón y detergentes. La ópera del nombre puede hacer pensar en retransmisiones líricas, pero se trata de dramas por entregas.",
+   "dificultad": "media",
+   "afirmaciones": [
+    "A09",
+    "A26"
+   ],
+   "diapositiva": 7,
+   "caduca": false,
+   "retirada": false
+  },
+  {
+   "id": "2026-12-28-P4",
+   "enunciado": "¿Qué era Crisco, el producto que Procter & Gamble lanzó en 1911?",
+   "opciones": [
+    "Un jabón blanco para el baño",
+    "Una pasta de dientes con flúor",
+    "Una grasa vegetal para cocinar",
+    "Un detergente para lavar la ropa"
+   ],
+   "correcta": 2,
+   "explicacion": "Crisco era una grasa sólida para cocinar, obtenida al hidrogenar aceite de semilla de algodón. El jabón blanco de la empresa, con el que puede confundirse, era Ivory.",
+   "dificultad": "media",
+   "afirmaciones": [
+    "A06",
+    "A10",
+    "A11"
+   ],
+   "diapositiva": 8,
+   "caduca": false,
+   "retirada": false
+  },
+  {
+   "id": "2026-12-28-P5",
+   "enunciado": "En 2011 la Comisión Europea multó a Procter & Gamble y a Unilever en el sector de los detergentes en polvo: ¿por qué conducta?",
+   "opciones": [
+    "Por abusar de su posición de dominio",
+    "Por hacer publicidad engañosa",
+    "Por recibir ayudas públicas ilegales",
+    "Por pactar precios"
+   ],
+   "correcta": 3,
+   "explicacion": "La multa, de 315,2 millones de euros en total, fue por formar un cártel con Henkel para pactar precios. El abuso de posición de dominio tienta porque también va contra la competencia, pero aquí hubo un acuerdo entre varias empresas.",
+   "dificultad": "media",
+   "afirmaciones": [
+    "A18",
+    "A19",
+    "A24"
+   ],
+   "diapositiva": 13,
+   "caduca": false,
+   "retirada": false
+  },
+  {
+   "id": "2026-12-28-P6",
+   "enunciado": "Ivory, una marca histórica de Procter & Gamble, significa «marfil» en inglés: ¿de dónde se tomó ese nombre?",
+   "opciones": [
+    "De la Costa de Marfil",
+    "De un salmo de la Biblia",
+    "De un poema de Lord Byron",
+    "Del apellido de un químico"
+   ],
+   "correcta": 1,
+   "explicacion": "El nombre de este jabón blanco salió de un salmo de la Biblia. La palabra «Ivory» significa «marfil».",
+   "dificultad": "dificil",
+   "afirmaciones": [
+    "A06"
+   ],
+   "diapositiva": 6,
+   "caduca": false,
+   "retirada": false
+  }
+ ]
+}

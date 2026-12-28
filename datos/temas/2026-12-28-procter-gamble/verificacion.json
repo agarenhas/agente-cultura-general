@@ -1,0 +1,358 @@
+{
+  "tema_id": "2026-12-28-procter-gamble",
+  "rehacer": false,
+  "motivo_rehacer": null,
+  "polemico": false,
+  "afirmaciones": [
+    {
+      "id": "A01",
+      "veredicto": "confirmada",
+      "texto_final": "Procter & Gamble (P&G) es una empresa estadounidense con sede en Cincinnati (Ohio) que fabrica bienes de consumo, como productos de limpieza del hogar, de higiene y de belleza.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/enciclopedia/procter-and-gamble/",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32005M3732"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A02",
+      "veredicto": "confirmada",
+      "texto_final": "Procter & Gamble nació en Cincinnati en 1837.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/enciclopedia/procter-and-gamble/",
+        "https://www.larousse.fr/encyclopedie/divers/Procter_and_Gamble/139653",
+        "https://academic.oup.com/chicago-scholarship-online/book/20048/chapter-abstract/179012909"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A03",
+      "veredicto": "confirmada",
+      "texto_final": "Los fundadores fueron dos inmigrantes: el inglés William Procter y el irlandés James Gamble.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/enciclopedia/procter-and-gamble/",
+        "https://historia.europa.eu/en/digital-offer/throwaway-history-modern-crisis/environment"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": "Los nombres de pila solo constan en Treccani entre las páginas abiertas; el origen inglés e irlandés lo confirma además la Casa de la Historia Europea. El buscador muestra que el Smithsonian da los mismos nombres, pero su página responde 403 y no se cuenta como fuente."
+    },
+    {
+      "id": "A04",
+      "veredicto": "corregida",
+      "texto_final": "Procter & Gamble empezó como fabricante de velas y jabón.",
+      "paginas_abiertas": [
+        "https://daily.jstor.org/why-american-schools-always-look-like-something-else/",
+        "https://catdir.loc.gov/catdir/samples/simon031/91010380.html"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": "Que P&G los hiciera con manteca de cerdo solo lo dice JSTOR Daily; la Library of Congress habla de velas y jabón sin citar la materia prima."
+    },
+    {
+      "id": "A05",
+      "veredicto": "confirmada",
+      "texto_final": "En el Cincinnati de mediados del siglo XIX, la abundante industria de la carne de cerdo alimentó otra industria que aprovechaba sus subproductos para hacer, por ejemplo, velas y jabón.",
+      "paginas_abiertas": [
+        "https://daily.jstor.org/why-american-schools-always-look-like-something-else/",
+        "https://academic.oup.com/north-carolina-scholarship-online/book/31603/chapter-abstract/264802140"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A06",
+      "veredicto": "confirmada",
+      "texto_final": "Ivory, un jabón blanco de Procter & Gamble cuyo nombre significa «marfil», tomó ese nombre de un salmo de la Biblia.",
+      "paginas_abiertas": [
+        "https://catdir.loc.gov/catdir/samples/simon031/91010380.html",
+        "https://daily.jstor.org/using-god-to-sell-soap/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A07",
+      "veredicto": "confirmada",
+      "texto_final": "El primer anuncio del jabón Ivory se publicó en un semanario religioso.",
+      "paginas_abiertas": [
+        "https://catdir.loc.gov/catdir/samples/simon031/91010380.html",
+        "https://daily.jstor.org/using-god-to-sell-soap/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A08",
+      "veredicto": "confirmada",
+      "texto_final": "El jabón Ivory se anunciaba como puro al «99 y 44/100 por ciento».",
+      "paginas_abiertas": [
+        "https://catdir.loc.gov/catdir/samples/simon031/91010380.html",
+        "https://daily.jstor.org/when-corporations-co-opt-crafts/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A09",
+      "veredicto": "confirmada",
+      "texto_final": "Procter & Gamble patrocinó seriales de radio por entregas para anunciar sus productos.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/enciclopedia/procter-and-gamble/",
+        "https://catdir.loc.gov/catdir/samples/simon031/91010380.html",
+        "https://www.cambridge.org/core/journals/modern-american-history/article/melancholy-of-womens-pages-readers-features-and-the-rise-of-adsponsored-media/F3050A8480A998ABF2407F88BEDC6997",
+        "https://resolve.cambridge.org/core/books/abs/media-in-scotland/nae-bevvying-nae-skiving-language-and-community-in-the-scottish-soap-opera/74A4975811B526C4A80066A4FCBB1911"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://resolve.cambridge.org/core/books/abs/media-in-scotland/nae-bevvying-nae-skiving-language-and-community-in-the-scottish-soap-opera/74A4975811B526C4A80066A4FCBB1911",
+          "titulo": "‘Nae Bevvying, Nae Skiving’: Language and Community in the Scottish Soap Opera (The Media in Scotland, cap. 8)",
+          "editor": "Cambridge Core",
+          "nivel": 2,
+          "consultada": "2026-12-28",
+          "apoyo": "Nombre debido en parte a que en los años 1930 los patrocinaban en la radio empresas de detergentes, como Procter & Gamble."
+        }
+      ],
+      "motivo": null
+    },
+    {
+      "id": "A10",
+      "veredicto": "confirmada",
+      "texto_final": "En 1911 Procter & Gamble lanzó Crisco, una grasa vegetal sólida para cocinar.",
+      "paginas_abiertas": [
+        "https://catdir.loc.gov/catdir/samples/simon031/91010380.html",
+        "https://www.cambridge.org/core/journals/journal-of-the-gilded-age-and-progressive-era/article/abs/eating-cotton-cottonseed-crisco-and-consumer-ignorance/7147D54DDBF8098D4C41DD43A0575AC6"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A11",
+      "veredicto": "confirmada",
+      "texto_final": "Crisco se fabricaba convirtiendo aceite de semilla de algodón, líquido, en una grasa sólida mediante hidrogenación, una técnica entonces nueva.",
+      "paginas_abiertas": [
+        "https://www.cambridge.org/core/journals/journal-of-the-gilded-age-and-progressive-era/article/abs/eating-cotton-cottonseed-crisco-and-consumer-ignorance/7147D54DDBF8098D4C41DD43A0575AC6",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8452362/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12923254/"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12923254/",
+          "titulo": "Seed Oils as a Hypothesized Contributor to Heart Disease: A Narrative Synthesis",
+          "editor": "National Library of Medicine (PMC)",
+          "nivel": 2,
+          "consultada": "2026-12-28",
+          "apoyo": "En 1911 apareció la grasa de aceite de algodón hidrogenado, convertido de líquido en sólido; cita Crisco ese año."
+        }
+      ],
+      "motivo": null
+    },
+    {
+      "id": "A12",
+      "veredicto": "confirmada",
+      "texto_final": "La hidrogenación parcial de aceites vegetales genera grasas trans, relacionadas con las enfermedades del corazón.",
+      "paginas_abiertas": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8452362/",
+        "https://www.enciclopedia.cat/divulcat/Olis-greixos-i-salut"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A13",
+      "veredicto": "confirmada",
+      "texto_final": "En los años 1950 Procter & Gamble lanzó Crest, una pasta de dientes con flúor; las fuentes sitúan su aparición en 1955 o 1956.",
+      "paginas_abiertas": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9376522/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13378319/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2147065/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A14",
+      "veredicto": "confirmada",
+      "texto_final": "En septiembre de 1980 Procter & Gamble retiró del mercado sus tampones Rely, que los estudios habían asociado con el síndrome de choque tóxico.",
+      "paginas_abiertas": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3238331/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7254860/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A15",
+      "veredicto": "confirmada",
+      "texto_final": "En 2005 Procter & Gamble compró Gillette, empresa estadounidense conocida por sus cuchillas y maquinillas de afeitar.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/enciclopedia/procter-and-gamble/",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32005M3732"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": "La decisión de la Comisión (15 de julio de 2005) autoriza la operación con condiciones; que se completó en 2005 lo dice Treccani."
+    },
+    {
+      "id": "A16",
+      "veredicto": "confirmada",
+      "texto_final": "Procter & Gamble reúne muchas marcas conocidas, entre ellas Ariel, Pampers y Tampax.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/enciclopedia/procter-and-gamble/",
+        "https://ec.europa.eu/competition/mergers/cases/decisions/m3732_20050715_20212_en.pdf"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A17",
+      "veredicto": "corregida",
+      "texto_final": "Procter & Gamble se convirtió en una multinacional, con empresas filiales y ventas en numerosos países.",
+      "paginas_abiertas": [
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/procter-and-gamble-company",
+        "https://www.treccani.it/enciclopedia/william-procter/",
+        "https://historia.europa.eu/en/digital-offer/throwaway-history-modern-crisis/environment"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": "Las cifras de 20 y 50 países no llevan año, no coinciden entre sí y no proceden de la empresa; la ficha que da 20 sitúa además el origen del grupo en Nueva Jersey en 1890, contra las demás fuentes."
+    },
+    {
+      "id": "A18",
+      "veredicto": "corregida",
+      "texto_final": "En 2011 la Comisión Europea multó a Procter & Gamble y a Unilever con un total de 315,2 millones de euros por pactar precios de detergentes en polvo; Henkel, que también participó, quedó exenta por haberlo denunciado.",
+      "paginas_abiertas": [
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52011XC0702(01)",
+        "https://www.oecd.org/content/dam/oecd/en/publications/reports/2016/04/reference-guide-on-ex-post-evaluation-of-competition-agencies-enforcement-decisions_d0990849/262476ff-en.pdf"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": "Cifra y fecha correctas; faltaba decir por qué el tercer participante no fue multado, omisión que daba una imagen desigual. Lo recogen las dos fuentes."
+    },
+    {
+      "id": "A19",
+      "veredicto": "confirmada",
+      "texto_final": "Ese cártel de detergentes, en el que participaron Procter & Gamble, Unilever y Henkel, actuó entre 2002 y 2005 en ocho países europeos, España entre ellos.",
+      "paginas_abiertas": [
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52011XC0702(01)",
+        "https://www.oecd.org/content/dam/oecd/en/publications/reports/2016/04/reference-guide-on-ex-post-evaluation-of-competition-agencies-enforcement-decisions_d0990849/262476ff-en.pdf"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A20",
+      "veredicto": "confirmada",
+      "texto_final": "En España, Procter & Gamble compartió con el grupo catalán Agrolimen la empresa Arbora, dedicada a productos de higiene.",
+      "paginas_abiertas": [
+        "https://eur-lex.europa.eu/eli/dec/1994/893/oj/eng",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/agrolimen",
+        "https://ec.europa.eu/competition/mergers/cases/additional_data/m6678_44_3.pdf"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://ec.europa.eu/competition/mergers/cases/additional_data/m6678_44_3.pdf",
+          "titulo": "COMP/M.6678 Procter & Gamble/Arbora, descripción de la concentración",
+          "editor": "Comisión Europea",
+          "nivel": 1,
+          "consultada": "2026-12-28",
+          "apoyo": "Según las partes, Arbora era empresa conjunta de P&G y Arborinvest, al 50 %, dedicada a higiene; en 2012 P&G debía comprar el resto."
+        }
+      ],
+      "motivo": null
+    },
+    {
+      "id": "A21",
+      "veredicto": "confirmada",
+      "texto_final": "Procter & Gamble tuvo en Mataró (Barcelona) una fábrica de detergentes, que hoy figura como cerrada en el registro ambiental español.",
+      "paginas_abiertas": [
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/procter-and-gamble-company",
+        "https://prtr-es.miteco.gob.es/Informes/fichacomplejo.aspx?Id_Complejo=3183"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A22",
+      "veredicto": "confirmada",
+      "texto_final": "Una empresa multinacional es la que desarrolla su actividad en varios países, con instalaciones propias fuera de su país de origen.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/vocabolario/multinazionale/",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/empresa-multinacional"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A23",
+      "veredicto": "confirmada",
+      "texto_final": "Un detergente es un producto de limpieza que ayuda al agua a arrancar la suciedad; los actuales son en su mayoría sintéticos, es decir, fabricados en la industria a partir de sustancias distintas del jabón tradicional.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/vocabolario/detergente/",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/detergent-0"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A24",
+      "veredicto": "confirmada",
+      "texto_final": "Un cártel es un acuerdo entre empresas que siguen siendo independientes para no competir entre sí, por ejemplo pactando precios.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/enciclopedia/cartello/",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/cartel"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A25",
+      "veredicto": "confirmada",
+      "texto_final": "La hidrogenación es una reacción química que añade hidrógeno a una sustancia y que sirve, por ejemplo, para volver sólidos los aceites vegetales.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/vocabolario/idrogenazione/",
+        "https://www.enciclopedia.cat/divulcat/Olis-greixos-i-salut"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A26",
+      "veredicto": "corregida",
+      "texto_final": "En inglés, los seriales melodramáticos de radio y televisión se llaman «soap opera» (ópera de jabón), en parte porque en los años 1930 los patrocinaban en Estados Unidos fabricantes de jabón y detergentes.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/vocabolario/soap-opera/",
+        "https://www.cambridge.org/core/journals/modern-american-history/article/melancholy-of-womens-pages-readers-features-and-the-rise-of-adsponsored-media/F3050A8480A998ABF2407F88BEDC6997",
+        "https://resolve.cambridge.org/core/books/abs/media-in-scotland/nae-bevvying-nae-skiving-language-and-community-in-the-scottish-soap-opera/74A4975811B526C4A80066A4FCBB1911"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://resolve.cambridge.org/core/books/abs/media-in-scotland/nae-bevvying-nae-skiving-language-and-community-in-the-scottish-soap-opera/74A4975811B526C4A80066A4FCBB1911",
+          "titulo": "‘Nae Bevvying, Nae Skiving’: Language and Community in the Scottish Soap Opera (The Media in Scotland, cap. 8)",
+          "editor": "Cambridge Core",
+          "nivel": 2,
+          "consultada": "2026-12-28",
+          "apoyo": "Nombre debido en parte a que en los años 1930 los patrocinaban en la radio empresas de detergentes, como Procter & Gamble."
+        }
+      ],
+      "motivo": "La segunda fuente del dosier no explica el nombre; la nueva sí, pero dice que deriva «en parte» del patrocinio, no solo de él."
+    },
+    {
+      "id": "A27",
+      "veredicto": "confirmada",
+      "texto_final": "El síndrome de choque tóxico es una enfermedad grave, causada por toxinas de bacterias, que provoca fiebre alta, bajada de tensión y erupción en la piel.",
+      "paginas_abiertas": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7254860/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3238331/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    }
+  ],
+  "neutralidad": {
+    "veredicto": "correcta",
+    "notas": [
+      "El conjunto da los logros comerciales y también los episodios desfavorables (Rely, el cártel, las grasas trans) con lenguaje neutro.",
+      "A12 junto a A10 y A11: la relación entre grasas trans y corazón se estudió sobre todo desde los años 1990; no se debe dar a entender que se conociera en 1911.",
+      "A14: una fuente llama voluntaria a la retirada de Rely y otra cuenta que la autoridad sanitaria de Estados Unidos (FDA) presionó para que se hiciera; «retiró» no prejuzga. No conviene añadir «voluntariamente» ni «obligada».",
+      "A18: se añade que Henkel quedó exenta por denunciar el cártel."
+    ]
+  }
+}
