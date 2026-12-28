@@ -87,6 +87,28 @@ def test_colocar_deja_todo_dentro_del_lienzo() -> None:
     assert len(unido.nodos["Q1"].temas) == 6
 
 
+def _distancia_minima_entre_temas(unido: object) -> float:
+    centros = np.array([[t.x, t.y] for t in unido.temas.values()])  # type: ignore[attr-defined]
+    distancias = np.linalg.norm(centros[:, None] - centros[None, :], axis=-1)
+    np.fill_diagonal(distancias, np.inf)
+    return float(distancias.min())
+
+
+def test_los_temas_no_se_pisan_aunque_compartan_una_entidad() -> None:
+    """Caso real: Ginebra y Procter & Gamble solo comparten «España» y salían superpuestos."""
+    entradas = []
+    for t, comparte in ((0, True), (1, False), (2, True)):
+        entidades = [(f"E{i:02d}", f"Q{t * 100 + i}", f"Cosa {t}-{i}") for i in range(1, 16)]
+        if comparte:
+            entidades.append(("E99", "Q29", "España"))
+        relaciones = [(f"E{i:02d}", f"E{i + 1:02d}", "A01") for i in range(1, 15)]
+        entradas.append(entrada(f"t{t}", grafo(f"t{t}", entidades, relaciones), {"A01": "x"}))
+    unido = unir_grafos(entradas)
+    colocar(unido)
+    # En el lienzo, dos círculos de radio radio_halo no se tocan.
+    assert _distancia_minima_entre_temas(unido) > 2 * unido.radio_halo
+
+
 def test_escala_a_muchos_temas() -> None:
     """Tres años de temas diarios caben en unos segundos."""
     entradas = []
@@ -99,6 +121,7 @@ def test_escala_a_muchos_temas() -> None:
     inicio = time.perf_counter()
     colocar(unido)
     assert time.perf_counter() - inicio < 120
+    assert _distancia_minima_entre_temas(unido) > 2 * unido.radio_halo * 0.98
     assert all(np.isfinite([n.x, n.y]).all() for n in unido.nodos.values())
 
 

@@ -33,7 +33,8 @@ ALTO_LIENZO = 1000.0
 MARGEN_LIENZO = 60.0
 RADIO_TEMA = 1.0          # radio del círculo de entidades de un tema, en unidades del plano
 SEPARACION_TEMAS = 2.6    # distancia típica entre temas, en las mismas unidades
-MUCHAS_ENTIDADES = 80     # por debajo se ven todos los nombres sin acercarse
+DISTANCIA_MINIMA_TEMAS = 2 * RADIO_TEMA * 1.15 * 1.12  # dos círculos y un hueco
+MUCHAS_ENTIDADES = 30     # por debajo se ven todos los nombres sin acercarse
 SEMILLA = 20261226
 NOMBRES_TIPO = {
     "persona": "Persona",
@@ -202,8 +203,10 @@ def disposicion_fuerzas(
     return posiciones / radio if radio > 0 else posiciones
 
 
-def separar(puntos: np.ndarray, minimo: float, pasadas: int = 80) -> np.ndarray:
-    """Aparta los puntos que quedan a menos de `minimo` y los mantiene dentro del radio 1."""
+def separar(
+    puntos: np.ndarray, minimo: float, pasadas: int = 80, radio_maximo: float | None = 1.0
+) -> np.ndarray:
+    """Aparta los puntos que quedan a menos de `minimo`; con `radio_maximo`, sin salir de él."""
     puntos = puntos.copy()
     n = len(puntos)
     if n < 2:
@@ -217,9 +220,10 @@ def separar(puntos: np.ndarray, minimo: float, pasadas: int = 80) -> np.ndarray:
             break
         direccion = delta / np.maximum(distancia, 1e-9)[:, :, None]
         puntos += 0.5 * (solape[:, :, None] * direccion).sum(axis=1)
-        largo = np.linalg.norm(puntos, axis=1)
-        fuera = largo > 1.0
-        puntos[fuera] /= largo[fuera, None]
+        if radio_maximo is not None:
+            largo = np.linalg.norm(puntos, axis=1)
+            fuera = largo > radio_maximo
+            puntos[fuera] *= (radio_maximo / largo[fuera])[:, None]
     return puntos
 
 
@@ -239,6 +243,8 @@ def colocar(grafo: GrafoGlobal, semilla: int = SEMILLA) -> None:
         len(ids_temas), [(a, b, w) for (a, b), w in sorted(compartidas.items())], semilla
     )
     centros *= SEPARACION_TEMAS * np.sqrt(len(ids_temas)) / 2
+    # Compartir entidades acerca los temas, pero sus círculos nunca se pisan.
+    centros = separar(centros, DISTANCIA_MINIMA_TEMAS, pasadas=400, radio_maximo=None)
     for tema_id, (x, y) in zip(ids_temas, centros, strict=True):
         grafo.temas[tema_id].x, grafo.temas[tema_id].y = float(x), float(y)
 
@@ -252,7 +258,7 @@ def colocar(grafo: GrafoGlobal, semilla: int = SEMILLA) -> None:
             if a.tema_id == tema_id and a.origen in indice and a.destino in indice
         ]
         puntos = disposicion_fuerzas(len(miembros), enlaces, semilla + numero + 1, 200)
-        puntos = separar(puntos, min(0.32, 2.4 / np.sqrt(max(len(miembros), 1))))
+        puntos = separar(puntos, min(0.42, 2.6 / np.sqrt(max(len(miembros), 1))), pasadas=200)
         centro = np.array([grafo.temas[tema_id].x, grafo.temas[tema_id].y])
         for clave, punto in zip(miembros, puntos, strict=True):
             locales[clave].append(centro + RADIO_TEMA * punto)
