@@ -50,7 +50,11 @@ preguntas:
   opciones: 4
 
 test:
-  n_preguntas: 20
+  n_preguntas: 10
+  cupos_dificultad:       # se sortea dentro de cada una; el test va de fácil a difícil
+    facil: 8
+    media: 1
+    dificil: 1
   tau_dias: 7             # mediana de antigüedad: subirlo trae más preguntas viejas
   beta: 2
   penalizacion_repeticion: 0.5

@@ -24,6 +24,11 @@ Preguntas: muestreo ponderado sin reemplazo
     exactamente proporcionales a w_i cuando el test es grande frente al banco
     (se nota en las primeras semanas).
     Ref.: Efraimidis y Spirakis (2006), doi:10.1016/j.ipl.2005.11.003
+
+    Con cupos por dificultad (p. ej. 8 fáciles, 1 media y 1 difícil) el muestreo
+    se hace dentro de cada estrato con las mismas claves: es un muestreo
+    estratificado ponderado. Si un estrato no llega a su cupo, se completa con
+    las más fáciles que queden. El test sale ordenado de fácil a difícil.
 """
 
 from __future__ import annotations
@@ -84,6 +89,10 @@ class PreguntaBanco:
     fecha_tema: date
     veces: int = 0
     tests_desde_ultima: int | None = None
+    dificultad: str = "media"
+
+
+ORDEN_DIFICULTAD = {"facil": 0, "media": 1, "dificil": 2}
 
 
 def calcular_semilla(fecha: date, etiqueta: str) -> int:
@@ -238,13 +247,17 @@ def sortear_test(
     penalizacion_repeticion: float = 0.5,
     tope_por_tema: int = 3,
     descanso_tests: int = 2,
+    cupos: Mapping[str, int] | None = None,
 ) -> list[str]:
     """Elige las preguntas del test semanal.
 
     Entran las preguntas de días anteriores a `fecha` que no hayan salido en los
     últimos `descanso_tests` tests. El tope por tema solo se supera si no hay
-    preguntas suficientes para llenar el test.
+    preguntas suficientes para llenar el test. Con `cupos`, cuántas de cada
+    dificultad; deben sumar `n_preguntas`.
     """
+    if cupos is not None and sum(cupos.values()) != n_preguntas:
+        raise ValueError("los cupos por dificultad deben sumar n_preguntas")
     aptas = [
         pregunta
         for pregunta in banco
@@ -266,11 +279,19 @@ def sortear_test(
     # extraer una a una, sin reemplazo, con probabilidad proporcional a w.
     claves = np.log1p(-generador.random(len(aptas))) / pesos
 
+    ordenadas = [aptas[int(indice)] for indice in np.argsort(-claves)]
+    if cupos is None:
+        return _llenar_sin_cupos(ordenadas, n_preguntas, tope_por_tema)
+    return _llenar_con_cupos(ordenadas, cupos, n_preguntas, tope_por_tema)
+
+
+def _llenar_sin_cupos(
+    ordenadas: Sequence[PreguntaBanco], n_preguntas: int, tope_por_tema: int
+) -> list[str]:
     elegidas: list[str] = []
     sobrantes: list[str] = []
     por_tema: Counter[str] = Counter()
-    for indice in np.argsort(-claves):
-        pregunta = aptas[int(indice)]
+    for pregunta in ordenadas:
         if por_tema[pregunta.tema_id] < tope_por_tema:
             elegidas.append(pregunta.id)
             por_tema[pregunta.tema_id] += 1
@@ -279,3 +300,42 @@ def sortear_test(
         if len(elegidas) == n_preguntas:
             break
     return (elegidas + sobrantes)[:n_preguntas]
+
+
+def _llenar_con_cupos(
+    ordenadas: Sequence[PreguntaBanco],
+    cupos: Mapping[str, int],
+    n_preguntas: int,
+    tope_por_tema: int,
+) -> list[str]:
+    elegidas: list[PreguntaBanco] = []
+    por_tema: Counter[str] = Counter()
+    por_dificultad: Counter[str] = Counter()
+
+    def tomar(pregunta: PreguntaBanco) -> None:
+        elegidas.append(pregunta)
+        por_tema[pregunta.tema_id] += 1
+        por_dificultad[pregunta.dificultad] += 1
+
+    for pregunta in ordenadas:
+        if (
+            por_dificultad[pregunta.dificultad] < cupos.get(pregunta.dificultad, 0)
+            and por_tema[pregunta.tema_id] < tope_por_tema
+        ):
+            tomar(pregunta)
+    # Estratos que no llegan: se completa con las más fáciles; el tope por tema,
+    # solo si no queda otra.
+    restantes = sorted(
+        (p for p in ordenadas if p not in elegidas),
+        key=lambda p: ORDEN_DIFICULTAD.get(p.dificultad, 1),
+    )
+    for respetar_tope in (True, False):
+        for pregunta in restantes:
+            if len(elegidas) == n_preguntas:
+                break
+            if pregunta in elegidas:
+                continue
+            if not respetar_tope or por_tema[pregunta.tema_id] < tope_por_tema:
+                tomar(pregunta)
+    elegidas.sort(key=lambda p: ORDEN_DIFICULTAD.get(p.dificultad, 1))
+    return [p.id for p in elegidas[:n_preguntas]]

@@ -127,6 +127,7 @@ def construir_banco(
                     fecha_tema=cargado.tema.fecha,
                     veces=len(apariciones),
                     tests_desde_ultima=min(apariciones, default=None),
+                    dificultad=pregunta.dificultad,
                 )
             )
     return banco
@@ -156,6 +157,11 @@ def generar_test(carpeta_datos: Path, config: Config, fecha: date) -> ResultadoT
         penalizacion_repeticion=parametros.penalizacion_repeticion,
         tope_por_tema=parametros.tope_por_tema,
         descanso_tests=parametros.descanso_tests,
+        cupos=(
+            {str(k): v for k, v in parametros.cupos_dificultad.items()}
+            if parametros.cupos_dificultad
+            else None
+        ),
     )
     if not elegidas:
         raise ValueError("el banco no tiene preguntas para este test")

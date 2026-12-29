@@ -606,7 +606,7 @@ function primerosIntentos_(respuestas) {
 
 /**
  * Intervalo de Wilson al 95 % para una proporción. Supone respuestas
- * independientes; con 20 preguntas es ancho, y por eso el panel enseña también
+ * independientes; con 10 preguntas es muy ancho, y por eso el panel enseña también
  * la media de los últimos tests.
  */
 function wilson_(aciertos, total) {
@@ -832,7 +832,7 @@ function enviarResumenSemanal() {
       titulo: 'Resultados de los tests',
       cuerpo: `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="font-size:15px;margin:12px 0">${tabla}</table>`,
       boton: { texto: 'Ver la evolución', url: libro.getUrl() },
-      pie: 'Cuenta el primer intento de cada persona. Con 20 preguntas, una diferencia de dos o tres aciertos puede ser puro azar.',
+      pie: 'Cuenta el primer intento de cada persona. Con 10 preguntas, una diferencia de uno o dos aciertos puede ser puro azar.',
     }),
     name: 'Cultura general',
   });

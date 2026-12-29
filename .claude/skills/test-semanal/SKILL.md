@@ -12,4 +12,4 @@ Publica el test de esta fecha: $ARGUMENTS. Si está vacía, usa la de hoy en Eur
 4. **Valida y mira.** Ejecuta la validación completa y construye la web con capturas. Haz el test entero en Chrome, en móvil y en escritorio: respuestas, explicaciones, resultado y botón de compartir. El envío de resultados pruébalo con el servidor simulado, nunca con la dirección real.
 5. **Publica.** Commit `test: <semana>` y push. Comprueba el despliegue, la `clave.json` del test y que `novedades.json` lo incluye. El correo sale solo a partir de ahí.
 6. **Mantén.** `python -m cultura estado`. Si un ámbito baja del mínimo de temas pendientes, lanza el agente `curador` para reponerlo y publica el catálogo nuevo.
-7. **Resume:** enlace al test; cuántas preguntas son de la última semana, del último mes y más antiguas; y lo que hayas repuesto o corregido.
+7. **Resume:** enlace al test; cuántas preguntas son fáciles, medias y difíciles (deben ser 8, 1 y 1; si no, el banco no tenía bastantes de alguna y dilo); cuántas son de la última semana, del último mes y más antiguas; y lo que hayas repuesto o corregido.

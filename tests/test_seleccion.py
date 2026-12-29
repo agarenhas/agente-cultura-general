@@ -168,3 +168,49 @@ def test_las_recien_usadas_descansan_dos_tests() -> None:
 def test_con_pocas_preguntas_se_supera_el_tope() -> None:
     hoy = date(2027, 1, 3)
     assert len(sortear_test(crear_banco(hoy, 4), hoy)) == 18  # 3 temas × 6 preguntas
+
+
+CUPOS = {"facil": 8, "media": 1, "dificil": 1}
+MEZCLA_TEMA = ["facil"] * 4 + ["media", "dificil"]
+
+
+def crear_banco_con_dificultad(hoy: date, dias: int, mezcla: list[str] = MEZCLA_TEMA) -> list[PreguntaBanco]:
+    return [
+        PreguntaBanco(f"{d}-{i}", f"tema-{d}", hoy - timedelta(days=d), dificultad=nivel)
+        for d in range(dias)
+        for i, nivel in enumerate(mezcla)
+    ]
+
+
+def test_cupos_por_dificultad_y_orden_de_facil_a_dificil() -> None:
+    hoy = date(2027, 6, 6)
+    banco = crear_banco_con_dificultad(hoy, 60)
+    nivel = {p.id: p.dificultad for p in banco}
+    elegidas = sortear_test(banco, hoy, n_preguntas=10, cupos=CUPOS)
+    assert [nivel[i] for i in elegidas] == ["facil"] * 8 + ["media", "dificil"]
+    assert elegidas == sortear_test(banco, hoy, n_preguntas=10, cupos=CUPOS)  # reproducible
+
+
+def test_si_faltan_dificiles_se_completa_con_faciles() -> None:
+    hoy = date(2027, 6, 6)
+    banco = crear_banco_con_dificultad(hoy, 30, ["facil"] * 5 + ["media"])
+    nivel = {p.id: p.dificultad for p in banco}
+    elegidas = sortear_test(banco, hoy, n_preguntas=10, cupos=CUPOS)
+    assert len(elegidas) == 10
+    assert [nivel[i] for i in elegidas] == ["facil"] * 9 + ["media"]
+
+
+def test_los_cupos_suman_el_tamano() -> None:
+    with pytest.raises(ValueError):
+        sortear_test(crear_banco(date(2027, 1, 3), 10), date(2027, 1, 3), n_preguntas=10,
+                     cupos={"facil": 8, "media": 1})
+
+
+def test_con_cupos_la_mitad_sigue_siendo_de_la_ultima_semana() -> None:
+    recientes = []
+    for semana in range(200):
+        hoy = date(2027, 1, 3) + timedelta(weeks=semana)
+        banco = crear_banco_con_dificultad(hoy, 365)
+        edades = [int(i.split("-")[0]) for i in sortear_test(banco, hoy, n_preguntas=10, cupos=CUPOS)]
+        recientes.append(sum(edad <= 7 for edad in edades))
+    assert 4.0 <= np.mean(recientes) <= 6.0

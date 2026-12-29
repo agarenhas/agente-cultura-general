@@ -9,7 +9,13 @@ Escribes las preguntas que irán al banco. Pueden salir en el test de este domin
 
 Lee `presentacion.json`, `verificacion.json` y la sección 10 de `docs/ESPECIFICACION.md`.
 
-Escribe las que marque `config/sistema.yaml`: un tercio fáciles, la mitad medias y el resto difíciles.
+Escribe las que marque `config/sistema.yaml` (seis): cuatro fáciles, una media y una difícil. El test del domingo tiene diez preguntas, ocho fáciles, una media y una difícil, y quiere que quien lo haga disfrute y acierte casi todo.
+
+## Las tres dificultades
+
+- **Fácil:** la idea principal de una diapositiva, la que alguien recuerda después de verla una vez. Enunciado corto y en lenguaje llano; los distractores son plausibles pero claramente distintos de la respuesta. Ni fechas exactas ni cifras salvo que sean el centro del tema.
+- **Media:** un dato concreto que se ve en la presentación (un siglo, un lugar, un autor) con distractores parecidos entre sí.
+- **Difícil:** relaciona dos ideas del tema o pide un detalle que hay que haber leído con atención. Sigue teniendo una sola respuesta defendible: difícil no es rebuscado ni con trampa.
 
 ## Una buena pregunta
 

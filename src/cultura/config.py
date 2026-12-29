@@ -4,10 +4,10 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Any
+from typing import Any, Literal
 
 import yaml
-from pydantic import BaseModel, ConfigDict
+from pydantic import BaseModel, ConfigDict, model_validator
 
 RAIZ = Path(__file__).resolve().parents[2]
 
@@ -55,6 +55,13 @@ class ConfigTest(Estricto):
     penalizacion_repeticion: float
     tope_por_tema: int
     descanso_tests: int
+    cupos_dificultad: dict[Literal["facil", "media", "dificil"], int] | None = None
+
+    @model_validator(mode="after")
+    def cupos_suman(self) -> ConfigTest:
+        if self.cupos_dificultad is not None and sum(self.cupos_dificultad.values()) != self.n_preguntas:
+            raise ValueError("test.cupos_dificultad debe sumar test.n_preguntas")
+        return self
 
 
 class ConfigResultados(Estricto):

@@ -8,7 +8,7 @@ Qué hay que construir y por qué. Los valores que se pueden ajustar están en `
 |---|---|---|
 | Presentación de un tema: de 8 a 14 diapositivas, cada una con su explicación, y las de referencias | Cada día | `/temas/<id>/`, con descarga en PPTX |
 | Seis preguntas del tema | Cada día | Se acumulan en el banco |
-| Test de 20 preguntas | Cada domingo | `/tests/<año>-S<semana>/` |
+| Test de 10 preguntas (8 fáciles, 1 media y 1 difícil) | Cada domingo | `/tests/<año>-S<semana>/` |
 | Portada con el tema del día, archivo, buscador y tests | En cada publicación | `/` |
 | Correo con cada novedad y panel con la evolución de los resultados | Automático | Hoja privada de Google (sección 15) |
 
@@ -189,11 +189,13 @@ Con los pesos actuales, en el 95 % de las simulaciones salen de España entre 9 
 
 ## 7. Sorteo del test
 
-También está hecho. El peso de una pregunta es `(1 + edad/τ)^(−β) · δ^veces`, con τ = 7 días, β = 2 y δ = 0,5. Con esos valores τ es la mediana de antigüedad del test. En régimen, de 20 preguntas salen unas 10 de la última semana, 6 del resto del mes, 2 o 3 de los dos meses anteriores y 1 más antigua. El peso nunca llega a cero.
+También está hecho. El peso de una pregunta es `(1 + edad/τ)^(−β) · δ^veces`, con τ = 7 días, β = 2 y δ = 0,5. Con esos valores τ es la mediana de antigüedad del test. El peso nunca llega a cero.
+
+El test tiene 10 preguntas con cupos por dificultad (`test.cupos_dificultad`): 8 fáciles, 1 media y 1 difícil. Se sortea dentro de cada dificultad con las mismas claves, es decir, un muestreo estratificado ponderado. Si una dificultad no llega a su cupo, se completa con las más fáciles que queden. Las preguntas van de fácil a difícil: las dos últimas son la media y la difícil. En régimen, con 4 fáciles, 1 media y 1 difícil por tema, salen unas 5 de la última semana, 3 del resto del mes, 1 de los dos meses anteriores y, en uno de cada dos tests, 1 más antigua.
 
 Quedan fuera las preguntas del mismo día, las retiradas y las que hayan salido en los dos tests anteriores. No hay más de tres del mismo tema, salvo que el banco no dé para llenar el test.
 
-El sorteo decide qué preguntas salen; el orden de las preguntas y el de las opciones se barajan al construir la página, con la misma semilla.
+El sorteo decide qué preguntas salen y en qué orden; el de las opciones se baraja al construir la página, con la misma semilla.
 
 ## 8. Fuentes y verificación
 
@@ -267,7 +269,7 @@ Nada de tarjetas con sombra, degradados, iconos genéricos ni emojis.
 
 ## 10. Preguntas y página del test
 
-Las preguntas siguen las reglas del agente `examinador` y las de la sección 13.
+Las preguntas siguen las reglas del agente `examinador` y las de la sección 13. Cada tema aporta seis al banco: cuatro fáciles, una media y una difícil.
 
 La página del test:
 
@@ -430,7 +432,7 @@ Desde el entorno cloud no se llega a Google. Prueba el envío con un servidor si
 
 El porcentaje total de cada semana no sirve para saber si alguien mejora. Al principio todas las preguntas son recientes; a los tres meses, casi la mitad son de repaso y cuestan más. Con una memoria que no cambiara (85 % en lo reciente y 60 % en lo antiguo), el total bajaría del 85 % al 74 %. Por eso el panel separa «Última semana» y «Repaso», que sí se pueden comparar consigo mismos.
 
-Además, un test de 20 preguntas da poca precisión: 15 aciertos equivalen a un intervalo de Wilson al 95 % entre el 53 % y el 89 %. El panel añade la media de cuatro tests, con su intervalo. Solo cuenta el primer intento.
+Además, un test de 10 preguntas da muy poca precisión: 8 aciertos equivalen a un intervalo de Wilson al 95 % entre el 49 % y el 94 %. Y como 8 son fáciles, casi todo el mundo acertará entre 7 y 9: el test sirve para repasar y disfrutar más que para medir. El panel añade la media de cuatro tests, con su intervalo. Solo cuenta el primer intento.
 
 La hoja `respuestas` tiene una fila por respuesta, con dificultad, categoría y antigüedad en días, lista para ajustar un modelo. También sirve para revisar τ: si el acierto cae mucho a partir de cierta edad, conviene subirlo para que entren más preguntas antiguas.
 
