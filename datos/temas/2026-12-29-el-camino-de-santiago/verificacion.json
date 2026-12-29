@@ -1,0 +1,575 @@
+{
+ "tema_id": "2026-12-29-el-camino-de-santiago",
+ "rehacer": false,
+ "motivo_rehacer": null,
+ "polemico": true,
+ "afirmaciones": [
+  {
+   "id": "A01",
+   "veredicto": "confirmada",
+   "texto_final": "Un apóstol, en el cristianismo, es cada uno de los doce discípulos que Jesús eligió para continuar su obra y enviarlos a predicar.",
+   "paginas_abiertas": [
+    "https://www.treccani.it/vocabolario/apostolo/",
+    "https://dialnet.unirioja.es/descarga/articulo/5295103.pdf"
+   ],
+   "fuentes_nuevas": [
+    {
+     "url": "https://dialnet.unirioja.es/descarga/articulo/5295103.pdf",
+     "titulo": "Trece siglos por los caminos de Santiago (Rucquoi)",
+     "editor": "Revista Chilena de Estudios Medievales",
+     "nivel": 2,
+     "consultada": "2026-12-29",
+     "apoyo": "Santiago es uno de los doce apóstoles, de los más cercanos a Cristo."
+    }
+   ],
+   "motivo": null
+  },
+  {
+   "id": "A02",
+   "veredicto": "confirmada",
+   "texto_final": "Las reliquias son los restos del cuerpo de un santo, u objetos ligados a él, que los fieles conservan y veneran.",
+   "paginas_abiertas": [
+    "https://www.treccani.it/vocabolario/reliquia/",
+    "https://www.enciclopedia.cat/gran-enciclopedia-catalana/reliquia"
+   ],
+   "fuentes_nuevas": [],
+   "motivo": null
+  },
+  {
+   "id": "A03",
+   "veredicto": "confirmada",
+   "texto_final": "En la Iglesia católica, una indulgencia es el perdón, total o parcial, de la pena temporal que queda pendiente por los pecados; si es total se llama plenaria.",
+   "paginas_abiertas": [
+    "https://www.treccani.it/vocabolario/indulgenza/",
+    "https://www.enciclopedia.cat/gran-enciclopedia-catalana/indulgencia"
+   ],
+   "fuentes_nuevas": [],
+   "motivo": null
+  },
+  {
+   "id": "A04",
+   "veredicto": "confirmada",
+   "texto_final": "El Camino de Santiago es el conjunto de rutas que siguen los peregrinos para venerar, en Santiago de Compostela (Galicia), el sepulcro atribuido al apóstol Santiago el Mayor.",
+   "paginas_abiertas": [
+    "https://www.cultura.gob.es/consejo-jacobeo/dam/jcr:4069c145-44ca-4f5a-abec-8f9ae0eb38e8/ficha%20camino%20de%20santiago-castellano.pdf",
+    "https://www.cambridge.org/core/journals/antiquity/article/unveiling-bishop-teodomiro-of-iria-flavia-an-attempt-to-identify-the-discoverer-of-st-jamess-tomb-through-osteological-and-biomolecular-analyses-santiago-de-compostela-galicia-spain/3D7EA1E8EEE9E2B0F9832547FCF1B545"
+   ],
+   "fuentes_nuevas": [
+    {
+     "url": "https://www.cambridge.org/core/journals/antiquity/article/unveiling-bishop-teodomiro-of-iria-flavia-an-attempt-to-identify-the-discoverer-of-st-jamess-tomb-through-osteological-and-biomolecular-analyses-santiago-de-compostela-galicia-spain/3D7EA1E8EEE9E2B0F9832547FCF1B545",
+     "titulo": "Unveiling Bishop Teodomiro of Iria Flavia? (Pérez-Ramallo y otros, 2024)",
+     "editor": "Antiquity, Cambridge University Press",
+     "nivel": 2,
+     "consultada": "2026-12-29",
+     "apoyo": "Compostela fue gran centro espiritual tras el supuesto hallazgo de la tumba; peregrinos de toda Europa viajaban a visitar las reliquias."
+    }
+   ],
+   "motivo": null
+  },
+  {
+   "id": "A05",
+   "veredicto": "corregida",
+   "texto_final": "Según los Hechos de los Apóstoles, en el Nuevo Testamento, Santiago el Mayor, uno de los apóstoles de Jesús, murió por orden del rey Herodes; su martirio se sitúa en Jerusalén hacia los años 41-44.",
+   "paginas_abiertas": [
+    "https://dialnet.unirioja.es/descarga/articulo/5295103.pdf",
+    "https://dialnet.unirioja.es/descarga/articulo/3296447.pdf",
+    "https://dialnet.unirioja.es/descarga/articulo/9632180.pdf",
+    "https://dialnet.unirioja.es/descarga/articulo/5559693.pdf"
+   ],
+   "fuentes_nuevas": [
+    {
+     "url": "https://dialnet.unirioja.es/descarga/articulo/5559693.pdf",
+     "titulo": "El origen del cristianismo en Hispania y sus vestigios arqueológicos (Martínez Rojas)",
+     "editor": "Anuario de Historia de la Iglesia Andaluza",
+     "nivel": 2,
+     "consultada": "2026-12-29",
+     "apoyo": "Hechos indica que lo ejecutó Herodes Agripa I; el martirio se fecha aproximadamente entre los años 41 y 44."
+    }
+   ],
+   "motivo": "El Nuevo Testamento da la muerte por orden de Herodes, pero no el año: la fecha es un cálculo de los historiadores y va de 41 a 44 según la fuente."
+  },
+  {
+   "id": "A06",
+   "veredicto": "confirmada",
+   "texto_final": "Siglos después de su muerte, hacia los siglos VI y VII, circulaban escritos latinos que atribuían a Santiago la predicación del cristianismo en Hispania.",
+   "paginas_abiertas": [
+    "https://dialnet.unirioja.es/descarga/articulo/3296447.pdf",
+    "https://dialnet.unirioja.es/descarga/articulo/9632180.pdf"
+   ],
+   "fuentes_nuevas": [],
+   "motivo": null
+  },
+  {
+   "id": "A07",
+   "veredicto": "confirmada",
+   "texto_final": "Según la leyenda, tras el martirio los discípulos llevaron el cuerpo de Santiago en barco desde Palestina hasta Galicia, donde lo enterraron.",
+   "paginas_abiertas": [
+    "https://www.treccani.it/enciclopedia/giacomo-il-maggiore-santo_(Enciclopedia-dell'-Arte-Medievale)/",
+    "https://dialnet.unirioja.es/descarga/articulo/5295103.pdf",
+    "https://www.larousse.fr/encyclopedie/ville/Saint-Jacques-de-Compostelle/142399"
+   ],
+   "fuentes_nuevas": [
+    {
+     "url": "https://www.larousse.fr/encyclopedie/ville/Saint-Jacques-de-Compostelle/142399",
+     "titulo": "Saint-Jacques-de-Compostelle",
+     "editor": "Larousse",
+     "nivel": 2,
+     "consultada": "2026-12-29",
+     "apoyo": "Según una tradición española, su cuerpo fue llevado de Jerusalén a España y enterrado cerca de Padrón."
+    }
+   ],
+   "motivo": null
+  },
+  {
+   "id": "A08",
+   "veredicto": "confirmada",
+   "texto_final": "En las primeras décadas del siglo IX se dio por descubierto en Galicia el sepulcro del apóstol: el obispo Teodomiro de Iria Flavia lo identificó como tal, reinando Alfonso II de Asturias.",
+   "paginas_abiertas": [
+    "https://www.treccani.it/enciclopedia/giacomo-il-maggiore-santo_(Enciclopedia-dell'-Arte-Medievale)/",
+    "https://dialnet.unirioja.es/descarga/articulo/3296447.pdf",
+    "https://dialnet.unirioja.es/descarga/articulo/5295103.pdf",
+    "https://www.larousse.fr/encyclopedie/ville/Saint-Jacques-de-Compostelle/142399",
+    "https://www.cambridge.org/core/journals/antiquity/article/unveiling-bishop-teodomiro-of-iria-flavia-an-attempt-to-identify-the-discoverer-of-st-jamess-tomb-through-osteological-and-biomolecular-analyses-santiago-de-compostela-galicia-spain/3D7EA1E8EEE9E2B0F9832547FCF1B545"
+   ],
+   "fuentes_nuevas": [
+    {
+     "url": "https://www.larousse.fr/encyclopedie/ville/Saint-Jacques-de-Compostelle/142399",
+     "titulo": "Saint-Jacques-de-Compostelle",
+     "editor": "Larousse",
+     "nivel": 2,
+     "consultada": "2026-12-29",
+     "apoyo": "Los restos se habrían descubierto a comienzos del siglo IX."
+    },
+    {
+     "url": "https://www.cambridge.org/core/journals/antiquity/article/unveiling-bishop-teodomiro-of-iria-flavia-an-attempt-to-identify-the-discoverer-of-st-jamess-tomb-through-osteological-and-biomolecular-analyses-santiago-de-compostela-galicia-spain/3D7EA1E8EEE9E2B0F9832547FCF1B545",
+     "titulo": "Unveiling Bishop Teodomiro of Iria Flavia? (Pérez-Ramallo y otros, 2024)",
+     "editor": "Antiquity, Cambridge University Press",
+     "nivel": 2,
+     "consultada": "2026-12-29",
+     "apoyo": "Teodomiro habría descubierto la tumba entre 820 y 830, tras una revelación; Alfonso II acudió desde Oviedo."
+    }
+   ],
+   "motivo": null
+  },
+  {
+   "id": "A09",
+   "veredicto": "confirmada",
+   "texto_final": "El rey Alfonso II de Asturias mandó levantar un primer templo sobre el sepulcro, origen del santuario y de la ciudad de Compostela.",
+   "paginas_abiertas": [
+    "https://www.treccani.it/enciclopedia/giacomo-il-maggiore-santo_(Enciclopedia-dell'-Arte-Medievale)/",
+    "https://dialnet.unirioja.es/descarga/articulo/3296447.pdf",
+    "https://www.larousse.fr/encyclopedie/ville/Saint-Jacques-de-Compostelle/142399"
+   ],
+   "fuentes_nuevas": [
+    {
+     "url": "https://www.larousse.fr/encyclopedie/ville/Saint-Jacques-de-Compostelle/142399",
+     "titulo": "Saint-Jacques-de-Compostelle",
+     "editor": "Larousse",
+     "nivel": 2,
+     "consultada": "2026-12-29",
+     "apoyo": "Hacia 829 Teodomiro, ayudado por Alfonso II, levantó una iglesia en el lugar que se creía su tumba."
+    }
+   ],
+   "motivo": null
+  },
+  {
+   "id": "A10",
+   "veredicto": "confirmada",
+   "texto_final": "No está demostrado que el sepulcro de Compostela contenga los restos del apóstol Santiago: es una creencia cuya veracidad histórica sigue siendo incierta.",
+   "paginas_abiertas": [
+    "https://www.treccani.it/enciclopedia/giacomo-il-maggiore-santo_(Enciclopedia-dell'-Arte-Medievale)/",
+    "https://dialnet.unirioja.es/descarga/articulo/5295103.pdf",
+    "https://dialnet.unirioja.es/descarga/articulo/4884819.pdf",
+    "https://www.larousse.fr/encyclopedie/ville/Saint-Jacques-de-Compostelle/142399",
+    "https://www.cambridge.org/core/journals/antiquity/article/unveiling-bishop-teodomiro-of-iria-flavia-an-attempt-to-identify-the-discoverer-of-st-jamess-tomb-through-osteological-and-biomolecular-analyses-santiago-de-compostela-galicia-spain/3D7EA1E8EEE9E2B0F9832547FCF1B545"
+   ],
+   "fuentes_nuevas": [
+    {
+     "url": "https://www.larousse.fr/encyclopedie/ville/Saint-Jacques-de-Compostelle/142399",
+     "titulo": "Saint-Jacques-de-Compostelle",
+     "editor": "Larousse",
+     "nivel": 2,
+     "consultada": "2026-12-29",
+     "apoyo": "Los relatos del hallazgo parecen puramente legendarios; habla del lugar supuesto de la tumba."
+    },
+    {
+     "url": "https://www.cambridge.org/core/journals/antiquity/article/unveiling-bishop-teodomiro-of-iria-flavia-an-attempt-to-identify-the-discoverer-of-st-jamess-tomb-through-osteological-and-biomolecular-analyses-santiago-de-compostela-galicia-spain/3D7EA1E8EEE9E2B0F9832547FCF1B545",
+     "titulo": "Unveiling Bishop Teodomiro of Iria Flavia? (Pérez-Ramallo y otros, 2024)",
+     "editor": "Antiquity, Cambridge University Press",
+     "nivel": 2,
+     "consultada": "2026-12-29",
+     "apoyo": "Califica el hallazgo de supuesto y señala que sigue la controversia sobre la tumba y sus restos."
+    }
+   ],
+   "motivo": null
+  },
+  {
+   "id": "A11",
+   "veredicto": "corregida",
+   "texto_final": "Los críticos de la tradición señalan que los autores hispanos más antiguos no mencionan la predicación de Santiago en la Península; es el llamado argumento del silencio, que Louis Duchesne expuso en 1900.",
+   "paginas_abiertas": [
+    "https://dialnet.unirioja.es/descarga/articulo/4884819.pdf",
+    "https://dialnet.unirioja.es/descarga/articulo/3296447.pdf",
+    "https://dialnet.unirioja.es/descarga/articulo/5559693.pdf",
+    "https://hispaniasacra.revistas.csic.es/index.php/hispaniasacra/article/download/920/921/984"
+   ],
+   "fuentes_nuevas": [
+    {
+     "url": "https://dialnet.unirioja.es/descarga/articulo/5559693.pdf",
+     "titulo": "El origen del cristianismo en Hispania y sus vestigios arqueológicos (Martínez Rojas)",
+     "editor": "Anuario de Historia de la Iglesia Andaluza",
+     "nivel": 2,
+     "consultada": "2026-12-29",
+     "apoyo": "El silencio de los autores hispanos más antiguos es un argumento importante contra la venida de Santiago."
+    },
+    {
+     "url": "https://hispaniasacra.revistas.csic.es/index.php/hispaniasacra/article/download/920/921/984",
+     "titulo": "El historicismo artístico como herramienta de legitimación política y religiosa (Pérez Varela, 2021)",
+     "editor": "Hispania Sacra, CSIC",
+     "nivel": 1,
+     "consultada": "2026-12-29",
+     "apoyo": "Duchesne publicó su texto en 1900; su base era el silencio documental hasta el siglo VII, sobre todo en autores españoles."
+    }
+   ],
+   "motivo": "«Ningún autor hispano antiguo» era demasiado absoluto: a Isidoro de Sevilla, ya en el siglo VII, se le atribuye un texto que sí la menciona. La segunda fuente del dosier no recoge el argumento; se añaden dos que sí."
+  },
+  {
+   "id": "A12",
+   "veredicto": "corregida",
+   "texto_final": "Una hipótesis alternativa, tampoco demostrada, propone que en la tumba de Compostela estaría enterrado Prisciliano, un asceta hispano del siglo IV condenado y ejecutado, y no Santiago.",
+   "paginas_abiertas": [
+    "https://dialnet.unirioja.es/descarga/articulo/4884819.pdf",
+    "https://dialnet.unirioja.es/descarga/articulo/4087415.pdf",
+    "https://www.treccani.it/enciclopedia/priscilliano/"
+   ],
+   "fuentes_nuevas": [
+    {
+     "url": "https://www.treccani.it/enciclopedia/priscilliano/",
+     "titulo": "Priscilliano",
+     "editor": "Treccani",
+     "nivel": 2,
+     "consultada": "2026-12-29",
+     "apoyo": "Noble hispano de un movimiento ascético de finales del siglo IV, condenado a muerte y decapitado en Tréveris en 385."
+    }
+   ],
+   "motivo": "«La más difundida» es un superlativo sin fuente de nivel 1, y las dos fuentes coinciden en que la hipótesis no está probada, algo que el texto callaba."
+  },
+  {
+   "id": "A13",
+   "veredicto": "confirmada",
+   "texto_final": "Los defensores de la tradición responden que la falta de documentos antiguos no demuestra nada, porque muchos escritos cristianos se perdieron, y que hay testimonios anteriores al hallazgo.",
+   "paginas_abiertas": [
+    "https://dialnet.unirioja.es/descarga/articulo/4884819.pdf",
+    "https://dialnet.unirioja.es/descarga/articulo/9632180.pdf"
+   ],
+   "fuentes_nuevas": [],
+   "motivo": null
+  },
+  {
+   "id": "A14",
+   "veredicto": "confirmada",
+   "texto_final": "Para el joven reino de Asturias, que resistía frente al islam, el apóstol era un valioso elemento de identidad y apoyo, lo que favoreció la difusión de su culto.",
+   "paginas_abiertas": [
+    "https://dialnet.unirioja.es/descarga/articulo/3296447.pdf",
+    "https://www.treccani.it/enciclopedia/pellegrinaggio_(Enciclopedia-dell'-Arte-Medievale)/",
+    "https://www.larousse.fr/encyclopedie/ville/Saint-Jacques-de-Compostelle/142399"
+   ],
+   "fuentes_nuevas": [
+    {
+     "url": "https://www.larousse.fr/encyclopedie/ville/Saint-Jacques-de-Compostelle/142399",
+     "titulo": "Saint-Jacques-de-Compostelle",
+     "editor": "Larousse",
+     "nivel": 2,
+     "consultada": "2026-12-29",
+     "apoyo": "La dinastía tuvo las reliquias por su protección, y al santo por protector frente a los musulmanes."
+    }
+   ],
+   "motivo": null
+  },
+  {
+   "id": "A15",
+   "veredicto": "confirmada",
+   "texto_final": "Los peregrinos acudían a la tumba porque creían que las reliquias de un apóstol tenían gran poder ante Dios: esperaban perdón de los pecados, curaciones y milagros.",
+   "paginas_abiertas": [
+    "https://dialnet.unirioja.es/descarga/articulo/301700.pdf",
+    "https://dialnet.unirioja.es/descarga/articulo/3296447.pdf",
+    "https://www.treccani.it/enciclopedia/pellegrinaggio_(Enciclopedia-dell'-Arte-Medievale)/",
+    "https://www.cambridge.org/core/journals/antiquity/article/unveiling-bishop-teodomiro-of-iria-flavia-an-attempt-to-identify-the-discoverer-of-st-jamess-tomb-through-osteological-and-biomolecular-analyses-santiago-de-compostela-galicia-spain/3D7EA1E8EEE9E2B0F9832547FCF1B545"
+   ],
+   "fuentes_nuevas": [
+    {
+     "url": "https://www.cambridge.org/core/journals/antiquity/article/unveiling-bishop-teodomiro-of-iria-flavia-an-attempt-to-identify-the-discoverer-of-st-jamess-tomb-through-osteological-and-biomolecular-analyses-santiago-de-compostela-galicia-spain/3D7EA1E8EEE9E2B0F9832547FCF1B545",
+     "titulo": "Unveiling Bishop Teodomiro of Iria Flavia? (Pérez-Ramallo y otros, 2024)",
+     "editor": "Antiquity, Cambridge University Press",
+     "nivel": 2,
+     "consultada": "2026-12-29",
+     "apoyo": "Peregrinos de distintas clases sociales y zonas de Europa recorrían grandes distancias para visitar las reliquias."
+    }
+   ],
+   "motivo": null
+  },
+  {
+   "id": "A16",
+   "veredicto": "corregida",
+   "texto_final": "Uno de los primeros peregrinos extranjeros conocidos por su nombre es Godescalco, obispo de Le Puy (Francia), que viajó a Santiago en el invierno de 950-951.",
+   "paginas_abiertas": [
+    "https://dialnet.unirioja.es/descarga/articulo/7879471.pdf",
+    "https://dialnet.unirioja.es/descarga/articulo/2254158.pdf",
+    "https://dialnet.unirioja.es/descarga/articulo/5295103.pdf"
+   ],
+   "fuentes_nuevas": [],
+   "motivo": "«El primero» es un superlativo sin fuente de nivel 1, y una de las fuentes citadas cuenta que se propuso uno anterior, Geilon de Langres, y que la primacía de Godescalco se restableció sin certeza absoluta."
+  },
+  {
+   "id": "A17",
+   "veredicto": "confirmada",
+   "texto_final": "A partir del siglo XI, reyes como Alfonso VI impulsaron el Camino con puentes, poblaciones con privilegios (fueros), seguridad y hospitales.",
+   "paginas_abiertas": [
+    "https://dialnet.unirioja.es/descarga/articulo/3296447.pdf",
+    "https://www.enciclopedia.cat/gran-enciclopedia-catalana/cami-de-sant-jaume",
+    "https://dialnet.unirioja.es/descarga/articulo/5295103.pdf",
+    "https://dialnet.unirioja.es/descarga/articulo/554292.pdf"
+   ],
+   "fuentes_nuevas": [
+    {
+     "url": "https://dialnet.unirioja.es/descarga/articulo/554292.pdf",
+     "titulo": "Los puentes de Logroño y Nájera (Navarro Bretón)",
+     "editor": "Instituto de Estudios Riojanos",
+     "nivel": 2,
+     "consultada": "2026-12-29",
+     "apoyo": "Atribuye a Alfonso VI el impulso del puente de Logroño; los autores discuten quién lo construyó."
+    }
+   ],
+   "motivo": null
+  },
+  {
+   "id": "A18",
+   "veredicto": "confirmada",
+   "texto_final": "Desde el siglo XI el Camino Francés, que entra por los Pirineos y pasa por Burgos y León, sustituyó a las rutas del norte como vía principal a Santiago.",
+   "paginas_abiertas": [
+    "https://www.cultura.gob.es/consejo-jacobeo/en/cs-patrimonio-mundial.html",
+    "https://www.enciclopedia.cat/gran-enciclopedia-catalana/cami-de-sant-jaume"
+   ],
+   "fuentes_nuevas": [],
+   "motivo": null
+  },
+  {
+   "id": "A19",
+   "veredicto": "confirmada",
+   "texto_final": "El Códice Calixtino es un manuscrito del siglo XII, conservado en la catedral de Santiago, que reúne cinco libros sobre el apóstol; el quinto es una guía para peregrinos.",
+   "paginas_abiertas": [
+    "https://www.cultura.gob.es/cultura/archivos/difusion/registro-memoria-unesco/2017/codice-calixtino/liber-calixtinus.html",
+    "https://dialnet.unirioja.es/descarga/articulo/5295103.pdf"
+   ],
+   "fuentes_nuevas": [],
+   "motivo": null
+  },
+  {
+   "id": "A20",
+   "veredicto": "confirmada",
+   "texto_final": "Una leyenda recogida en el Códice Calixtino atribuye el descubrimiento de la tumba y la apertura del Camino a Carlomagno, pero el relato se escribió siglos después de su muerte.",
+   "paginas_abiertas": [
+    "https://www.cultura.gob.es/cultura/archivos/difusion/registro-memoria-unesco/2017/codice-calixtino/liber-calixtinus.html",
+    "https://dialnet.unirioja.es/descarga/articulo/5295103.pdf",
+    "https://dialnet.unirioja.es/descarga/articulo/9632180.pdf"
+   ],
+   "fuentes_nuevas": [],
+   "motivo": null
+  },
+  {
+   "id": "A21",
+   "veredicto": "confirmada",
+   "texto_final": "En la Edad Media la peregrinación no siempre era voluntaria: podía imponerse como penitencia por los pecados o como pena por un delito.",
+   "paginas_abiertas": [
+    "https://dialnet.unirioja.es/descarga/articulo/301700.pdf",
+    "https://dialnet.unirioja.es/descarga/articulo/1301519.pdf"
+   ],
+   "fuentes_nuevas": [],
+   "motivo": null
+  },
+  {
+   "id": "A22",
+   "veredicto": "confirmada",
+   "texto_final": "La concha de vieira se convirtió en el símbolo de la peregrinación a Santiago, y al propio apóstol se le representó vestido de peregrino, con concha, bastón y morral.",
+   "paginas_abiertas": [
+    "https://dialnet.unirioja.es/descarga/articulo/5295103.pdf",
+    "https://www.treccani.it/enciclopedia/giacomo-il-maggiore-santo_(Enciclopedia-dell'-Arte-Medievale)/"
+   ],
+   "fuentes_nuevas": [],
+   "motivo": null
+  },
+  {
+   "id": "A23",
+   "veredicto": "confirmada",
+   "texto_final": "Un Año Santo Jacobeo es aquel en que el 25 de julio, festividad de Santiago, cae en domingo.",
+   "paginas_abiertas": [
+    "https://dialnet.unirioja.es/descarga/articulo/5295103.pdf",
+    "https://www.cultura.gob.es/consejo-jacobeo/en/anos-santos-jacobeos.html"
+   ],
+   "fuentes_nuevas": [
+    {
+     "url": "https://www.cultura.gob.es/consejo-jacobeo/en/anos-santos-jacobeos.html",
+     "titulo": "Jacobean Years",
+     "editor": "Ministerio de Cultura",
+     "nivel": 1,
+     "consultada": "2026-12-29",
+     "apoyo": "Es año jacobeo aquel en que el 25 de julio, fiesta de Santiago el Mayor, cae en domingo."
+    }
+   ],
+   "motivo": null
+  },
+  {
+   "id": "A24",
+   "veredicto": "confirmada",
+   "texto_final": "El año 2027 es Año Santo Jacobeo y ha sido declarado oficialmente acontecimiento de excepcional interés público.",
+   "paginas_abiertas": [
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-14083",
+    "https://www.cultura.gob.es/consejo-jacobeo/ca/anos-santos-jacobeos/2027.html"
+   ],
+   "fuentes_nuevas": [],
+   "motivo": null
+  },
+  {
+   "id": "A25",
+   "veredicto": "confirmada",
+   "texto_final": "La peregrinación decayó mucho a partir del siglo XVI, entre otras causas por la Reforma protestante, que criticaba las peregrinaciones, las indulgencias y el culto a los santos.",
+   "paginas_abiertas": [
+    "https://dialnet.unirioja.es/descarga/articulo/3296447.pdf",
+    "https://dialnet.unirioja.es/descarga/articulo/301700.pdf",
+    "https://dialnet.unirioja.es/descarga/articulo/1301519.pdf",
+    "https://dialnet.unirioja.es/descarga/articulo/4515395.pdf"
+   ],
+   "fuentes_nuevas": [
+    {
+     "url": "https://dialnet.unirioja.es/descarga/articulo/4515395.pdf",
+     "titulo": "Le discrédit du pèlerin de Compostelle (Iñarrea Las Heras)",
+     "editor": "Çédille, revista de estudios franceses",
+     "nivel": 2,
+     "consultada": "2026-12-29",
+     "apoyo": "La Reforma rechazó las peregrinaciones y redujo mucho los peregrinos del norte de Europa."
+    }
+   ],
+   "motivo": null
+  },
+  {
+   "id": "A26",
+   "veredicto": "corregida",
+   "texto_final": "En 1879 unas excavaciones en la catedral hallaron restos óseos que se atribuyeron a Santiago y a dos discípulos; el papa León XIII los declaró auténticos en la bula Deus Omnipotens, de 1884.",
+   "paginas_abiertas": [
+    "https://dialnet.unirioja.es/descarga/articulo/9632180.pdf",
+    "https://dialnet.unirioja.es/descarga/articulo/5295103.pdf",
+    "https://dialnet.unirioja.es/descarga/articulo/4884819.pdf",
+    "https://hispaniasacra.revistas.csic.es/index.php/hispaniasacra/article/download/920/921/984"
+   ],
+   "fuentes_nuevas": [
+    {
+     "url": "https://hispaniasacra.revistas.csic.es/index.php/hispaniasacra/article/download/920/921/984",
+     "titulo": "El historicismo artístico como herramienta de legitimación política y religiosa (Pérez Varela, 2021)",
+     "editor": "Hispania Sacra, CSIC",
+     "nivel": 1,
+     "consultada": "2026-12-29",
+     "apoyo": "Restos de tres esqueletos hallados en enero de 1879; la bula Deus Omnipotens los confirmó el 1 de noviembre de 1884."
+    }
+   ],
+   "motivo": "No hay empate entre fechas: tres estudios dan 1884, dos de ellos con el día 1 de noviembre; 1883 solo figura en la transcripción de una conferencia."
+  },
+  {
+   "id": "A27",
+   "veredicto": "confirmada",
+   "texto_final": "La peregrinación, muy apagada en el siglo XIX, fue recuperándose durante el siglo XX y vivió un fuerte auge a partir de los años ochenta.",
+   "paginas_abiertas": [
+    "https://dialnet.unirioja.es/descarga/articulo/5295103.pdf",
+    "https://dialnet.unirioja.es/descarga/articulo/6237574.pdf",
+    "https://dialnet.unirioja.es/descarga/articulo/3296447.pdf",
+    "https://dialnet.unirioja.es/descarga/articulo/554281.pdf"
+   ],
+   "fuentes_nuevas": [
+    {
+     "url": "https://dialnet.unirioja.es/descarga/articulo/554281.pdf",
+     "titulo": "El Camino de Santiago: realidad histórica y tema historiográfico (López Alsina)",
+     "editor": "Instituto de Estudios Riojanos",
+     "nivel": 2,
+     "consultada": "2026-12-29",
+     "apoyo": "Movimiento asociativo desde los setenta y ochenta; casi 100.000 peregrinos solicitaron la Compostela en 1993."
+    }
+   ],
+   "motivo": null
+  },
+  {
+   "id": "A28",
+   "veredicto": "confirmada",
+   "texto_final": "En 2016, 277.854 peregrinos recogieron en Santiago la Compostela, según la Oficina del Peregrino.",
+   "paginas_abiertas": [
+    "https://dialnet.unirioja.es/descarga/articulo/6237574.pdf",
+    "https://www.cultura.gob.es/consejo-jacobeo/dam/jcr:4069c145-44ca-4f5a-abec-8f9ae0eb38e8/ficha%20camino%20de%20santiago-castellano.pdf"
+   ],
+   "fuentes_nuevas": [],
+   "motivo": null
+  },
+  {
+   "id": "A29",
+   "veredicto": "corregida",
+   "texto_final": "La Compostela es el certificado en latín que puede pedir en Santiago el peregrino que acredita haber hecho al menos 100 km a pie o 200 km en bicicleta.",
+   "paginas_abiertas": [
+    "https://dialnet.unirioja.es/descarga/articulo/5295103.pdf",
+    "https://dialnet.unirioja.es/descarga/articulo/6237574.pdf"
+   ],
+   "fuentes_nuevas": [],
+   "motivo": "Se quita el caballo: las fuentes del dosier dicen 200 km, pero una búsqueda muestra que la Oficina del Peregrino pide 100 km. Su web no se pudo abrir desde aquí para confirmarlo."
+  },
+  {
+   "id": "A30",
+   "veredicto": "confirmada",
+   "texto_final": "En 1987 el Consejo de Europa declaró los caminos de Santiago su primer Itinerario Cultural Europeo, es decir, una ruta reconocida como parte de la cultura común del continente.",
+   "paginas_abiertas": [
+    "https://www.cultura.gob.es/consejo-jacobeo/camino-de-santiago.html",
+    "https://dialnet.unirioja.es/descarga/articulo/5295103.pdf"
+   ],
+   "fuentes_nuevas": [],
+   "motivo": null
+  },
+  {
+   "id": "A31",
+   "veredicto": "confirmada",
+   "texto_final": "La UNESCO declaró Patrimonio Mundial el Camino Francés en 1993 y añadió en 2015 los caminos del norte de España.",
+   "paginas_abiertas": [
+    "https://www.cultura.gob.es/consejo-jacobeo/camino-de-santiago.html",
+    "https://www.cultura.gob.es/consejo-jacobeo/dam/jcr:4069c145-44ca-4f5a-abec-8f9ae0eb38e8/ficha%20camino%20de%20santiago-castellano.pdf"
+   ],
+   "fuentes_nuevas": [],
+   "motivo": null
+  },
+  {
+   "id": "A32",
+   "veredicto": "corregida",
+   "texto_final": "El nombre «Compostela» suele explicarse como «campo de la estrella», pero esa etimología está discutida: otra explicación lo relaciona con el latín compositum, en el sentido de «cementerio» o «enterramiento».",
+   "paginas_abiertas": [
+    "https://www.enciclopedia.cat/gran-enciclopedia-catalana/santiago-de-compostella",
+    "https://dialnet.unirioja.es/descarga/articulo/7386015.pdf"
+   ],
+   "fuentes_nuevas": [],
+   "motivo": "Las fuentes no dicen que los especialistas prefieran esa explicación: una la da como probable y la otra la presenta entre varias y considera incierto el significado."
+  },
+  {
+   "id": "A33",
+   "veredicto": "corregida",
+   "texto_final": "La famosa frase «Europa se hizo peregrinando a Compostela», atribuida a Goethe, es de origen dudoso: quienes la citan no indican en qué obra suya aparece.",
+   "paginas_abiertas": [
+    "https://dialnet.unirioja.es/descarga/articulo/2381019.pdf",
+    "https://dialnet.unirioja.es/descarga/articulo/9632180.pdf"
+   ],
+   "fuentes_nuevas": [],
+   "motivo": "La segunda fuente no niega la atribución: apunta que podría venir de una conversación de Goethe. Se rebaja a lo que sostienen las dos."
+  }
+ ],
+ "neutralidad": {
+  "veredicto": "correcta",
+  "notas": [
+   "Están las dos posturas, con tres argumentos cada una. A10 dice sin rodeos que la identidad del sepulcro no está demostrada, y A13 y A26 recogen la respuesta de los defensores.",
+   "A12 presentaba la hipótesis de Prisciliano sin decir que tampoco está probada; se ha añadido para medir igual a las dos.",
+   "La postura favorable no equivale a la de toda la Iglesia: el estudio de Martínez Rojas, vicario general de Jaén, no ve apoyo histórico cierto a la estancia de Santiago en Hispania. Conviene no presentar el debate como creyentes contra historiadores.",
+   "A14 explica que el culto fue útil al reino de Asturias, no que fuera un invento político; González Montes rechaza esa segunda lectura y el texto no la afirma.",
+   "El PDF del Ministerio de Educación citado en A01, A04 y A23 no se pudo abrir (la conexión se corta); esas tres se sostienen con otras fuentes abiertas."
+  ]
+ }
+}

@@ -1,0 +1,47 @@
+{
+  "tema_id": "2026-12-29-el-camino-de-santiago",
+  "entidades": [
+    {"clave": "E01", "qid": "Q41150", "nombre": "Camino de Santiago", "tipo": "concepto"},
+    {"clave": "E02", "qid": "Q14314", "nombre": "Santiago de Compostela", "tipo": "lugar", "clase": "ciudad"},
+    {"clave": "E03", "qid": "Q43999", "nombre": "Santiago el Mayor", "tipo": "persona"},
+    {"clave": "E04", "qid": "Q1218", "nombre": "Jerusalén", "tipo": "lugar", "clase": "ciudad"},
+    {"clave": "E05", "qid": null, "nombre": "Sepulcro atribuido al apóstol Santiago", "tipo": "lugar"},
+    {"clave": "E06", "qid": "Q937553", "nombre": "Teodomiro de Iria Flavia", "tipo": "persona"},
+    {"clave": "E07", "qid": "Q360388", "nombre": "Alfonso II de Asturias", "tipo": "persona"},
+    {"clave": "E08", "qid": null, "nombre": "Hallazgo del sepulcro en el siglo IX", "tipo": "hecho"},
+    {"clave": "E09", "qid": "Q204432", "nombre": "Códice Calixtino", "tipo": "obra"},
+    {"clave": "E10", "qid": "Q205136", "nombre": "Catedral de Santiago de Compostela", "tipo": "lugar", "clase": "edificio"},
+    {"clave": "E11", "qid": "Q3044", "nombre": "Carlomagno", "tipo": "persona"},
+    {"clave": "E12", "qid": "Q695178", "nombre": "Louis Duchesne", "tipo": "persona"},
+    {"clave": "E13", "qid": null, "nombre": "Argumento del silencio", "tipo": "concepto"},
+    {"clave": "E14", "qid": "Q347010", "nombre": "Prisciliano", "tipo": "persona"},
+    {"clave": "E15", "qid": "Q235080", "nombre": "Alfonso VI de León", "tipo": "persona"},
+    {"clave": "E16", "qid": null, "nombre": "Godescalco, obispo de Le Puy", "tipo": "persona"},
+    {"clave": "E17", "qid": "Q12562", "nombre": "Reforma protestante", "tipo": "hecho"},
+    {"clave": "E18", "qid": null, "nombre": "Concha de vieira", "tipo": "concepto"},
+    {"clave": "E19", "qid": "Q1595338", "nombre": "Año Santo Jacobeo", "tipo": "hecho"},
+    {"clave": "E20", "qid": null, "nombre": "Primer templo sobre el sepulcro", "tipo": "hecho"}
+  ],
+  "relaciones": [
+    {"origen": "E03", "tipo": "murio_en", "destino": "E04", "afirmacion": "A05"},
+    {"origen": "E05", "tipo": "situado_en", "destino": "E02", "afirmacion": "A04"},
+    {"origen": "E05", "tipo": "relacionado_con", "destino": "E03", "afirmacion": "A04"},
+    {"origen": "E01", "tipo": "relacionado_con", "destino": "E05", "afirmacion": "A04"},
+    {"origen": "E05", "tipo": "acontecimiento_clave", "destino": "E08", "afirmacion": "A08"},
+    {"origen": "E06", "tipo": "participo_en", "destino": "E08", "afirmacion": "A08"},
+    {"origen": "E02", "tipo": "acontecimiento_clave", "destino": "E20", "afirmacion": "A09"},
+    {"origen": "E07", "tipo": "participo_en", "destino": "E20", "afirmacion": "A09"},
+    {"origen": "E09", "tipo": "situado_en", "destino": "E10", "afirmacion": "A19"},
+    {"origen": "E09", "tipo": "relacionado_con", "destino": "E11", "afirmacion": "A20"},
+    {"origen": "E13", "tipo": "creado_por", "destino": "E12", "afirmacion": "A11"},
+    {"origen": "E05", "tipo": "relacionado_con", "destino": "E14", "afirmacion": "A12"},
+    {"origen": "E01", "tipo": "relacionado_con", "destino": "E15", "afirmacion": "A17"},
+    {"origen": "E16", "tipo": "relacionado_con", "destino": "E02", "afirmacion": "A16"},
+    {"origen": "E17", "tipo": "relacionado_con", "destino": "E01", "afirmacion": "A25"},
+    {"origen": "E18", "tipo": "relacionado_con", "destino": "E01", "afirmacion": "A22"},
+    {"origen": "E19", "tipo": "relacionado_con", "destino": "E03", "afirmacion": "A23"}
+  ],
+  "conexiones": [
+    {"tema_id": "2026-12-27-la-catedral-de-santiago-de-compostela", "por": "E09", "frase": "Ambos temas comparten el Códice Calixtino, que se conserva en la catedral y reúne la tradición sobre el apóstol y la guía del peregrino."}
+  ]
+}

@@ -1,0 +1,120 @@
+{
+ "tema_id": "2026-12-29-el-camino-de-santiago",
+ "preguntas": [
+  {
+   "id": "2026-12-29-P1",
+   "enunciado": "¿Qué objeto es el símbolo que identifica a los peregrinos del Camino de Santiago?",
+   "opciones": [
+    "La rama de palmera",
+    "La concha de vieira",
+    "La corona de laurel",
+    "La rama de olivo"
+   ],
+   "correcta": 1,
+   "explicacion": "La concha de vieira se convirtió en el símbolo de la peregrinación, y al propio apóstol se le representó con ella. La palmera puede tentar por ser otro emblema vegetal o religioso conocido, pero el signo del Camino es la concha.",
+   "dificultad": "facil",
+   "afirmaciones": [
+    "A22"
+   ],
+   "diapositiva": 9,
+   "caduca": false,
+   "retirada": false
+  },
+  {
+   "id": "2026-12-29-P2",
+   "enunciado": "¿Cómo se llama la ruta del Camino de Santiago que entra por los Pirineos y pasa por Burgos y León?",
+   "opciones": [
+    "El Camino del Norte",
+    "El Camino Portugués",
+    "El Camino Primitivo",
+    "El Camino Francés"
+   ],
+   "correcta": 3,
+   "explicacion": "Es el Camino Francés, que desde el siglo XI es la vía principal a Santiago. El Camino del Norte puede confundir porque las rutas del norte fueron las principales antes, pero no siguen ese trazado por Burgos y León.",
+   "dificultad": "facil",
+   "afirmaciones": [
+    "A18"
+   ],
+   "diapositiva": 8,
+   "caduca": false,
+   "retirada": false
+  },
+  {
+   "id": "2026-12-29-P3",
+   "enunciado": "¿Qué tiene que ocurrir para que un año sea Año Santo Jacobeo, el año especial del Camino de Santiago?",
+   "opciones": [
+    "Que el 25 de julio caiga en domingo",
+    "Que el 25 de diciembre caiga en domingo",
+    "Que el año sea múltiplo de veinticinco",
+    "Que pasen siete años justos desde el anterior"
+   ],
+   "correcta": 0,
+   "explicacion": "Es Año Santo cuando el 25 de julio, festividad de Santiago, cae en domingo. El intervalo fijo de siete años puede tentar porque estos años se repiten cada cierto tiempo, pero lo que decide es el día de la semana en que cae la fiesta.",
+   "dificultad": "media",
+   "afirmaciones": [
+    "A23"
+   ],
+   "diapositiva": 12,
+   "caduca": false,
+   "retirada": false
+  },
+  {
+   "id": "2026-12-29-P4",
+   "enunciado": "¿Cómo se llama el manuscrito del siglo XII, conservado en la catedral de Santiago de Compostela, que incluye una guía para peregrinos?",
+   "opciones": [
+    "El Códice Emilianense",
+    "El Códice Albeldense",
+    "El Códice Calixtino",
+    "El Códice Áureo"
+   ],
+   "correcta": 2,
+   "explicacion": "El Códice Calixtino reúne cinco libros sobre el apóstol Santiago, y el quinto es una guía para peregrinos. El Códice Emilianense puede tentar por sonar igual de antiguo y prestigioso, pero no es la obra que contiene esa guía.",
+   "dificultad": "media",
+   "afirmaciones": [
+    "A19"
+   ],
+   "diapositiva": 10,
+   "caduca": false,
+   "retirada": false
+  },
+  {
+   "id": "2026-12-29-P5",
+   "enunciado": "¿Qué argumento esgrimen los críticos contra la tradición de que el apóstol Santiago predicó en Hispania?",
+   "opciones": [
+    "Que los Hechos de los Apóstoles la niegan expresamente",
+    "Que los autores hispanos más antiguos no la mencionan",
+    "Que el papado la condenó como falsa en la Edad Media",
+    "Que en la Hispania romana no llegó a haber cristianos"
+   ],
+   "correcta": 1,
+   "explicacion": "Los críticos señalan que los autores hispanos más antiguos no mencionan esa predicación, el llamado argumento del silencio. Los Hechos de los Apóstoles tientan porque cuentan la muerte de Santiago, pero no niegan expresamente que viajara a Hispania.",
+   "dificultad": "media",
+   "afirmaciones": [
+    "A11",
+    "A05"
+   ],
+   "diapositiva": 6,
+   "caduca": false,
+   "retirada": false
+  },
+  {
+   "id": "2026-12-29-P6",
+   "enunciado": "Una hipótesis no demostrada sostiene que la tumba de Compostela no es del apóstol Santiago. ¿A quién señala como su ocupante?",
+   "opciones": [
+    "A Osio de Córdoba",
+    "A Paulo Orosio",
+    "A Prudencio",
+    "A Prisciliano"
+   ],
+   "correcta": 3,
+   "explicacion": "La hipótesis apunta a Prisciliano, un asceta hispano del siglo IV que fue condenado y ejecutado, aunque no está probada. Osio de Córdoba puede tentar por ser un nombre del cristianismo hispano antiguo, pero no es a quien señala esa propuesta.",
+   "dificultad": "dificil",
+   "afirmaciones": [
+    "A12"
+   ],
+   "diapositiva": 6,
+   "caduca": false,
+   "retirada": false
+  }
+ ]
+}

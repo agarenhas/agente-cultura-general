@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-29-el-camino-de-santiago",
+  "numero": 4,
+  "fecha": "2026-12-29",
+  "catalogo_id": "espana-religion-001",
+  "titulo": "El Camino de Santiago",
+  "pregunta": "¿Cómo nació la peregrinación a Santiago?",
+  "qid": "Q41150",
+  "ambito": "espana",
+  "categoria": "religion",
+  "prob_ambito": 0.348558,
+  "prob_categoria": 0.102941,
+  "semilla": 50903628792429,
+  "version_pesos": "2f809cfb"
+}

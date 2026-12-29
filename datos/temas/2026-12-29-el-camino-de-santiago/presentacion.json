@@ -1,0 +1,493 @@
+{
+ "tema_id": "2026-12-29-el-camino-de-santiago",
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "El Camino de Santiago",
+   "gancho": "Nadie ha demostrado de quién es la tumba, y aun así Europa caminó hasta ella",
+   "imagen": "I1",
+   "afirmaciones": [
+    "A04",
+    "A10"
+   ],
+   "notas": ""
+  },
+  {
+   "tipo": "contexto",
+   "titulo": "Muchas rutas y una sola meta",
+   "que_es": {
+    "texto": "Un conjunto de rutas para venerar la tumba atribuida a Santiago, uno de los doce apóstoles de Jesús.",
+    "afirmaciones": [
+     "A01",
+     "A04"
+    ]
+   },
+   "donde_y_cuando": {
+    "texto": "Terminan en Santiago de Compostela, en Galicia. Nacieron tras un hallazgo del siglo IX.",
+    "afirmaciones": [
+     "A04",
+     "A08"
+    ]
+   },
+   "por_que_importa": {
+    "texto": "En 1987 el Consejo de Europa lo declaró su primer Itinerario Cultural, parte de la cultura común del continente.",
+    "afirmaciones": [
+     "A30"
+    ]
+   },
+   "afirmaciones": [
+    "A01",
+    "A02",
+    "A04",
+    "A08",
+    "A10",
+    "A30",
+    "A31"
+   ],
+   "notas": "Un apóstol, en el cristianismo, es cada uno de los doce discípulos que Jesús eligió para continuar su obra y enviarlos a predicar. Santiago el Mayor fue uno de ellos. Su sepulcro, es decir, su tumba, es la meta del viaje. La UNESCO declaró Patrimonio Mundial el Camino Francés en 1993 y añadió en 2015 los caminos del norte de España."
+  },
+  {
+   "tipo": "idea_clave",
+   "titulo": "Una creencia que fue ganando apoyos",
+   "frases": [
+    {
+     "texto": "En el siglo IX se dio por hallada la tumba del apóstol, algo que nunca se ha demostrado.",
+     "afirmaciones": [
+      "A08",
+      "A10"
+     ]
+    },
+    {
+     "texto": "Sus reliquias, los restos venerados del santo, atraían a fieles que esperaban perdón y milagros.",
+     "afirmaciones": [
+      "A02",
+      "A15"
+     ]
+    },
+    {
+     "texto": "Los reyes apoyaron el culto y después mejoraron la ruta con puentes y hospitales.",
+     "afirmaciones": [
+      "A09",
+      "A14",
+      "A17"
+     ]
+    }
+   ],
+   "afirmaciones": [
+    "A02",
+    "A08",
+    "A09",
+    "A10",
+    "A14",
+    "A15",
+    "A17"
+   ],
+   "notas": "La respuesta tiene tres pasos que veremos uno a uno: primero, cómo se dio con la tumba; después, por qué la gente quería visitarla; y por último, quién facilitó el viaje. Las reliquias son los restos del cuerpo de un santo, u objetos ligados a él, que los fieles conservan y veneran. Que se creyera en ellas bastó para mover a la gente, aunque no esté demostrado de quién son."
+  },
+  {
+   "tipo": "mapa",
+   "titulo": "La leyenda trae el cuerpo desde Palestina",
+   "region": "mundo",
+   "recorrido": true,
+   "lugares": [
+    {
+     "nombre": "Jerusalén",
+     "lat": 31.78,
+     "lon": 35.22,
+     "texto": "Santiago muere por orden del rey Herodes, hacia los años 41 a 44.",
+     "afirmaciones": [
+      "A05"
+     ]
+    },
+    {
+     "nombre": "Galicia",
+     "lat": 42.88,
+     "lon": -8.54,
+     "texto": "Según la leyenda, sus discípulos llevaron allí el cuerpo en barco y lo enterraron.",
+     "destacado": true,
+     "afirmaciones": [
+      "A07"
+     ]
+    }
+   ],
+   "afirmaciones": [
+    "A05",
+    "A06",
+    "A07"
+   ],
+   "notas": "Según los Hechos de los Apóstoles, un libro del Nuevo Testamento, Santiago murió por orden del rey Herodes. Su martirio, es decir, su muerte a causa de la fe, se sitúa en Jerusalén hacia los años 41 a 44. Siglos más tarde, hacia los siglos VI y VII, circulaban escritos en latín que decían que había predicado en Hispania. La leyenda del viaje en barco explica cómo pudo acabar enterrado tan lejos."
+  },
+  {
+   "tipo": "proceso",
+   "titulo": "Del hallazgo nacieron un templo y una ciudad",
+   "pasos": [
+    {
+     "texto": "Un obispo, Teodomiro, identifica un sepulcro como el del apóstol.",
+     "destacado": true,
+     "afirmaciones": [
+      "A08"
+     ]
+    },
+    {
+     "texto": "El rey Alfonso II de Asturias manda levantar un primer templo.",
+     "afirmaciones": [
+      "A09"
+     ]
+    },
+    {
+     "texto": "Alrededor crecen el santuario y la ciudad de Compostela.",
+     "afirmaciones": [
+      "A09"
+     ]
+    },
+    {
+     "texto": "El apóstol da identidad y apoyo al reino, y su culto se difunde.",
+     "afirmaciones": [
+      "A14"
+     ]
+    }
+   ],
+   "afirmaciones": [
+    "A06",
+    "A08",
+    "A09",
+    "A14"
+   ],
+   "notas": "El sepulcro se dio por descubierto en las primeras décadas del siglo IX. Quien lo identificó fue Teodomiro, obispo de Iria Flavia, en Galicia. El rey Alfonso II de Asturias mandó levantar allí un primer templo, origen del santuario y de la ciudad de Compostela. Para su pequeño reino, que resistía frente al islam, tener un apóstol propio era un valioso apoyo y una seña de identidad."
+  },
+  {
+   "tipo": "posturas",
+   "titulo": "¿Está allí el apóstol? No hay acuerdo",
+   "posturas": [
+    {
+     "quien": "Quienes defienden la tradición",
+     "texto": "Que falten documentos antiguos no prueba nada, porque muchos se perdieron. Además, hay testimonios anteriores al hallazgo, y el papa reconoció en 1884 unos restos hallados en la catedral.",
+     "afirmaciones": [
+      "A13",
+      "A26"
+     ]
+    },
+    {
+     "quien": "Quienes la critican",
+     "texto": "Los autores hispanos más antiguos no mencionan que Santiago predicara aquí. No está demostrado que los restos sean suyos, e incluso se ha propuesto otro ocupante, Prisciliano, sin pruebas.",
+     "afirmaciones": [
+      "A10",
+      "A11",
+      "A12"
+     ]
+    }
+   ],
+   "afirmaciones": [
+    "A10",
+    "A11",
+    "A12",
+    "A13",
+    "A26"
+   ],
+   "notas": "No está demostrado que el sepulcro contenga los restos de Santiago. Los críticos usan el llamado argumento del silencio: que algo no aparezca en los textos antiguos hace dudar de ello. Louis Duchesne lo expuso en 1900. Otra hipótesis, tampoco probada, propone que allí estaría Prisciliano, un asceta (alguien entregado a una vida austera) hispano del siglo IV que fue condenado y ejecutado. En 1884, el papa León XIII declaró auténticos unos huesos hallados en la catedral."
+  },
+  {
+   "tipo": "foto",
+   "titulo": "Se caminaba por fe, y a veces por castigo",
+   "imagen": "I6",
+   "texto": {
+    "texto": "Muchos buscaban perdón, curación o milagros. Otros iban obligados, para pagar un pecado o un delito.",
+    "afirmaciones": [
+     "A15",
+     "A21"
+    ]
+   },
+   "afirmaciones": [
+    "A03",
+    "A15",
+    "A21"
+   ],
+   "notas": "Los peregrinos creían que las reliquias de un apóstol tenían gran poder ante Dios. Esperaban perdón de los pecados, curaciones y milagros. En la Iglesia católica, una indulgencia es el perdón, total o parcial, de la pena que queda pendiente por los pecados. Pero no todos iban por gusto: en la Edad Media el viaje podía imponerse como penitencia o como pena por un delito."
+  },
+  {
+   "tipo": "mapa",
+   "titulo": "El Camino Francés se volvió la ruta principal",
+   "region": "espana",
+   "recorrido": true,
+   "lugares": [
+    {
+     "nombre": "Pirineos",
+     "lat": 43.0,
+     "lon": -1.32,
+     "texto": "Por aquí entra desde Francia, desde el siglo XI como vía principal.",
+     "afirmaciones": [
+      "A18"
+     ]
+    },
+    {
+     "nombre": "Burgos",
+     "lat": 42.34,
+     "lon": -3.7,
+     "texto": "La ruta pasa por aquí y después por León.",
+     "afirmaciones": [
+      "A18"
+     ]
+    },
+    {
+     "nombre": "Santiago",
+     "lat": 42.88,
+     "lon": -8.54,
+     "texto": "Meta del viaje. Reyes como Alfonso VI mejoraron la ruta con puentes y hospitales.",
+     "destacado": true,
+     "afirmaciones": [
+      "A17",
+      "A18"
+     ]
+    }
+   ],
+   "afirmaciones": [
+    "A16",
+    "A17",
+    "A18"
+   ],
+   "notas": "Uno de los primeros peregrinos extranjeros que conocemos por su nombre es Godescalco, obispo de Le Puy, en Francia, que viajó en el invierno de 950 a 951. A partir del siglo XI, reyes como Alfonso VI impulsaron el Camino con puentes, seguridad, hospitales y poblaciones con fueros, que eran privilegios. Desde entonces, la vía que entra por los Pirineos sustituyó a las rutas del norte como camino principal."
+  },
+  {
+   "tipo": "imagen_comentada",
+   "titulo": "La concha identificaba al peregrino",
+   "imagen": "I2",
+   "llamadas": [
+    {
+     "x": 0.45,
+     "y": 0.24,
+     "texto": "La concha de vieira, símbolo de la peregrinación a Santiago.",
+     "afirmaciones": [
+      "A22"
+     ]
+    },
+    {
+     "x": 0.69,
+     "y": 0.55,
+     "texto": "El bastón, otro de los signos del caminante.",
+     "afirmaciones": [
+      "A22"
+     ]
+    }
+   ],
+   "afirmaciones": [
+    "A15",
+    "A22"
+   ],
+   "notas": "Este grabado antiguo muestra a dos caminantes con los signos del viaje. La vieira es un molusco de concha grande, y esa concha se convirtió en el símbolo de la peregrinación a Santiago. Junto con el bastón y el morral, una bolsa para llevar lo necesario, permitía reconocer a quien iba de camino. Eran personas que esperaban perdón, curaciones o milagros al llegar ante las reliquias."
+  },
+  {
+   "tipo": "fichas",
+   "titulo": "Un libro y una figura le dieron fama",
+   "fichas": [
+    {
+     "nombre": "Códice Calixtino",
+     "texto": "Libro manuscrito del siglo XII. Su quinta parte es una guía para peregrinos.",
+     "imagen": "I4",
+     "afirmaciones": [
+      "A19"
+     ]
+    },
+    {
+     "nombre": "Santiago peregrino",
+     "texto": "Al propio apóstol se le pintó como a los caminantes que iban a visitarlo.",
+     "imagen": "I3",
+     "afirmaciones": [
+      "A22"
+     ]
+    }
+   ],
+   "afirmaciones": [
+    "A19",
+    "A20",
+    "A22"
+   ],
+   "notas": "El Códice Calixtino se conserva en la catedral de Santiago y reúne cinco libros sobre el apóstol. Una de sus historias atribuye el hallazgo de la tumba y la apertura del Camino al emperador Carlomagno, pero se escribió siglos después de su muerte, así que es leyenda. También las imágenes hicieron su parte: a Santiago se le representó como un peregrino más, con concha, bastón y morral."
+  },
+  {
+   "tipo": "cronologia",
+   "titulo": "Casi se apagó y volvió con fuerza",
+   "hitos": [
+    {
+     "cuando": "Siglo XVI",
+     "que": "La peregrinación decae, entre otras causas, por las críticas protestantes.",
+     "afirmaciones": [
+      "A25"
+     ]
+    },
+    {
+     "cuando": "1879",
+     "que": "Unas excavaciones en la catedral hallan huesos atribuidos al apóstol.",
+     "afirmaciones": [
+      "A26"
+     ]
+    },
+    {
+     "cuando": "Años 80",
+     "que": "Empieza un fuerte auge de caminantes.",
+     "destacado": true,
+     "afirmaciones": [
+      "A27"
+     ]
+    },
+    {
+     "cuando": "1987",
+     "que": "El Consejo de Europa reconoce los caminos.",
+     "afirmaciones": [
+      "A30"
+     ]
+    },
+    {
+     "cuando": "1993",
+     "que": "La UNESCO declara Patrimonio Mundial el Camino Francés.",
+     "afirmaciones": [
+      "A31"
+     ]
+    }
+   ],
+   "afirmaciones": [
+    "A25",
+    "A26",
+    "A27",
+    "A30",
+    "A31"
+   ],
+   "notas": "La Reforma protestante fue un movimiento del siglo XVI que rompió con la Iglesia católica y criticaba las peregrinaciones, las indulgencias y el culto a los santos. Fue una de las causas de la caída. En el siglo XIX la ruta estaba muy apagada. Se recuperó poco a poco durante el siglo XX y vivió un fuerte auge a partir de los años ochenta, acompañado de reconocimientos internacionales."
+  },
+  {
+   "tipo": "cifras",
+   "titulo": "En un año, más de un cuarto de millón",
+   "cifras": [
+    {
+     "valor": "277.854",
+     "contexto": "peregrinos recogieron en 2016 la Compostela, un certificado del viaje.",
+     "destacado": true,
+     "afirmaciones": [
+      "A28"
+     ]
+    },
+    {
+     "valor": "100",
+     "unidad": "km",
+     "contexto": "a pie, como mínimo, para pedirla. En bicicleta son 200.",
+     "afirmaciones": [
+      "A29"
+     ]
+    },
+    {
+     "valor": "2027",
+     "contexto": "es Año Santo Jacobeo: el 25 de julio, día de Santiago, cae en domingo.",
+     "afirmaciones": [
+      "A23",
+      "A24"
+     ]
+    }
+   ],
+   "afirmaciones": [
+    "A23",
+    "A24",
+    "A28",
+    "A29"
+   ],
+   "notas": "La cifra de 2016 la da la Oficina del Peregrino, donde se recoge la Compostela. Para pedir este certificado, escrito en latín, hay que acreditar un recorrido mínimo, así que la cuenta no incluye a quien camina sin solicitarlo. Un Año Santo Jacobeo es aquel en que la fiesta de Santiago, el 25 de julio, cae en domingo. El de 2027 se ha declarado acontecimiento de excepcional interés público."
+  },
+  {
+   "tipo": "conexiones",
+   "titulo": "Al final espera una catedral conocida",
+   "afirmaciones": [
+    "A04",
+    "A19"
+   ],
+   "notas": "En la pieza 2 vimos la catedral de Santiago de Compostela, que recibe a quienes terminan el viaje. Allí se conserva el Códice Calixtino, el libro del siglo XII que reúne la tradición sobre el apóstol y la guía para el peregrino. Aquella pieza contaba cómo se levantó el edificio; esta explica por qué tanta gente quería llegar hasta él."
+  },
+  {
+   "tipo": "resumen",
+   "titulo": "Cinco ideas para recordar",
+   "puntos": [
+    {
+     "texto": "La meta es la tumba atribuida al apóstol Santiago, en Compostela.",
+     "afirmaciones": [
+      "A04"
+     ]
+    },
+    {
+     "texto": "Se dio por descubierta en el siglo IX, y su autenticidad no está demostrada.",
+     "afirmaciones": [
+      "A08",
+      "A10"
+     ]
+    },
+    {
+     "texto": "Los peregrinos esperaban perdón, curaciones y milagros.",
+     "afirmaciones": [
+      "A15"
+     ]
+    },
+    {
+     "texto": "Desde el siglo XI, la ruta principal es el Camino Francés.",
+     "afirmaciones": [
+      "A18"
+     ]
+    },
+    {
+     "texto": "2027 es Año Santo Jacobeo.",
+     "afirmaciones": [
+      "A23",
+      "A24"
+     ]
+    }
+   ],
+   "afirmaciones": [
+    "A04",
+    "A08",
+    "A10",
+    "A15",
+    "A18",
+    "A23",
+    "A24"
+   ],
+   "notas": "El Camino nació de una creencia: que en Galicia estaba enterrado un apóstol. Esa idea, apoyada por reyes y difundida por libros e imágenes, movió a gente de muy lejos durante siglos. La historia no puede confirmar de quién es la tumba, pero el viaje sigue vivo y 2027 será Año Santo."
+  }
+ ],
+ "imagenes": [
+  {
+   "clave": "I1",
+   "archivo": "medios/i1.jpg",
+   "alt": "Calle de un pueblo del Camino con un cartel que muestra una concha, flechas y el kilómetro 111",
+   "autor": "Marathoni62",
+   "licencia": "CC BY-SA 3.0",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Camino_in_sarria2012.jpg"
+  },
+  {
+   "clave": "I2",
+   "archivo": "medios/i2.jpg",
+   "alt": "Grabado antiguo de dos peregrinos con conchas en el sombrero y la capa y largos bastones",
+   "autor": "digitalis.uni-koeln.de",
+   "licencia": "CC0",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Jakobs_Brueder-1568.png"
+  },
+  {
+   "clave": "I3",
+   "archivo": "medios/i3.jpg",
+   "alt": "Detalle de un cuadro de Santiago peregrino, con un bastón largo y manto naranja",
+   "autor": "José Luis Filpo Cabana",
+   "licencia": "CC BY 4.0",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Santiago_El_Mayor,_Peregrino._Dom%C3%A9nikos_Theotok%C3%B3poulos.jpg"
+  },
+  {
+   "clave": "I4",
+   "archivo": "medios/i4.jpg",
+   "alt": "El Códice Calixtino abierto, con una ilustración de jinetes y letras de colores",
+   "autor": "M a n u e l from Valdemoro, Spain",
+   "licencia": "CC BY 2.0",
+   "enlace": "https://commons.wikimedia.org/wiki/File:C%C3%B3dice_Calixtino_(Archivo_de_la_catedral_de_Santiago_de_Compostela).jpg"
+  },
+  {
+   "clave": "I6",
+   "archivo": "medios/i6.jpg",
+   "alt": "Un caminante con mochila y una concha colgada baja por un camino de tierra entre campos",
+   "autor": "Rocco Rossi",
+   "licencia": "CC BY 2.0",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Camino_de_Santiago_(5364961214).jpg"
+  }
+ ]
+}
