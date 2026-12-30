@@ -1,0 +1,124 @@
+{
+ "tema_id": "2026-12-30-johan-cruyff",
+ "preguntas": [
+  {
+   "id": "2026-12-30-P1",
+   "enunciado": "¿Qué forma de jugar al fútbol, en la que se intercambian los puestos, tuvo en Johan Cruyff a su gran figura?",
+   "opciones": [
+    "El contragolpe",
+    "El fútbol total",
+    "El catenaccio",
+    "El juego directo"
+   ],
+   "correcta": 1,
+   "explicacion": "Es el fútbol total, en el que los jugadores pueden atacar, defender y cambiar de puesto, y Cruyff fue su principal figura en el Ajax. El contragolpe es una manera de atacar tras recuperar el balón, no ese intercambio general de posiciones.",
+   "dificultad": "facil",
+   "afirmaciones": [
+    "A02",
+    "A03"
+   ],
+   "diapositiva": 4,
+   "caduca": false,
+   "retirada": false
+  },
+  {
+   "id": "2026-12-30-P2",
+   "enunciado": "Como entrenador, ¿qué quería Johan Cruyff que hiciera su equipo?",
+   "opciones": [
+    "Esperar atrás y contragolpear",
+    "Lanzar balones largos al área",
+    "Tener el balón y atacar",
+    "Marcar al hombre y defender"
+   ],
+   "correcta": 2,
+   "explicacion": "Cruyff quería que su equipo tuviera el balón y apostaba por un juego ofensivo y vistoso, aunque hubiera que arriesgar. Esperar atrás para contragolpear es casi lo contrario, porque deja el balón al rival.",
+   "dificultad": "facil",
+   "afirmaciones": [
+    "A10",
+    "A11"
+   ],
+   "diapositiva": 3,
+   "caduca": false,
+   "retirada": false
+  },
+  {
+   "id": "2026-12-30-P3",
+   "enunciado": "¿Con qué apodo se conoció al Barcelona que entrenó Johan Cruyff a principios de los años noventa?",
+   "opciones": [
+    "Dream Team",
+    "La Naranja Mecánica",
+    "Los Galácticos",
+    "La Quinta del Buitre"
+   ],
+   "correcta": 0,
+   "explicacion": "Aquel equipo fue el Dream Team, es decir, el equipo de ensueño, que ganó cuatro Ligas seguidas. La Naranja Mecánica puede tentar porque evoca a los Países Bajos de Cruyff, pero no es el apodo de aquel Barcelona.",
+   "dificultad": "facil",
+   "afirmaciones": [
+    "A08"
+   ],
+   "diapositiva": 9,
+   "caduca": false,
+   "retirada": false
+  },
+  {
+   "id": "2026-12-30-P4",
+   "enunciado": "¿Qué joven jugador de Johan Cruyff en el Barcelona llegó después a entrenar al primer equipo del club?",
+   "opciones": [
+    "Xavi Hernández",
+    "Luis Enrique",
+    "Gerardo Martino",
+    "Pep Guardiola"
+   ],
+   "correcta": 3,
+   "explicacion": "Guardiola salió de la cantera, jugó a las órdenes de Cruyff y entrenó al Barcelona de 2008 a 2012. Xavi puede tentar por ser otro nombre muy ligado al Barcelona, pero el joven de aquel equipo de Cruyff fue Guardiola.",
+   "dificultad": "facil",
+   "afirmaciones": [
+    "A19",
+    "A20"
+   ],
+   "diapositiva": 11,
+   "caduca": false,
+   "retirada": false
+  },
+  {
+   "id": "2026-12-30-P5",
+   "enunciado": "¿Quién marcó el gol con el que el Barcelona de Johan Cruyff ganó su primera Copa de Europa, en 1992?",
+   "opciones": [
+    "Hristo Stoichkov",
+    "Ronald Koeman",
+    "Michael Laudrup",
+    "José Mari Bakero"
+   ],
+   "correcta": 1,
+   "explicacion": "Ronald Koeman marcó de falta en la prórroga de la final de Wembley, que el Barcelona ganó 1-0 a la Sampdoria. Stoichkov puede tentar por ser un nombre muy ligado a aquel equipo, pero el gol decisivo fue de Koeman.",
+   "dificultad": "media",
+   "afirmaciones": [
+    "A09"
+   ],
+   "diapositiva": 9,
+   "caduca": false,
+   "retirada": false
+  },
+  {
+   "id": "2026-12-30-P6",
+   "enunciado": "¿Qué torneo europeo ganó Johan Cruyff como entrenador tanto con el Ajax como con el Barcelona?",
+   "opciones": [
+    "La Copa de Europa",
+    "La Copa de la UEFA",
+    "La Recopa de Europa",
+    "La Supercopa de Europa"
+   ],
+   "correcta": 2,
+   "explicacion": "Cruyff ganó la Recopa con el Ajax en 1987 y con el Barcelona en 1989. La Copa de Europa la ganó con el Ajax como jugador, pero como entrenador solo la consiguió con el Barcelona.",
+   "dificultad": "dificil",
+   "afirmaciones": [
+    "A16",
+    "A17",
+    "A09"
+   ],
+   "diapositiva": 10,
+   "caduca": false,
+   "retirada": false
+  }
+ ]
+}

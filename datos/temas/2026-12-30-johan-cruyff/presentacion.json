@@ -1,0 +1,464 @@
+{
+ "tema_id": "2026-12-30-johan-cruyff",
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "Johan Cruyff",
+   "gancho": "Brilló como jugador y, ya entrenador, quiso un equipo con el balón y al ataque",
+   "imagen": "I1",
+   "afirmaciones": [
+    "A01",
+    "A10",
+    "A20"
+   ],
+   "notas": ""
+  },
+  {
+   "tipo": "contexto",
+   "titulo": "Un jugador que también hizo escuela",
+   "que_es": {
+    "texto": "Un futbolista y entrenador neerlandés, o sea, de los Países Bajos.",
+    "afirmaciones": [
+     "A01"
+    ]
+   },
+   "donde_y_cuando": {
+    "texto": "Nació en Ámsterdam en 1947 y murió en Barcelona en 2016.",
+    "afirmaciones": [
+     "A01"
+    ]
+   },
+   "por_que_importa": {
+    "texto": "Brilló jugando y ganó como entrenador, y un jugador suyo, Guardiola, dirigió después al Barcelona.",
+    "afirmaciones": [
+     "A04",
+     "A09",
+     "A20"
+    ]
+   },
+   "afirmaciones": [
+    "A01",
+    "A05",
+    "A09",
+    "A20",
+    "A23"
+   ],
+   "notas": "Cruyff, que en neerlandés se escribe Cruijff, nació el 25 de abril de 1947 y murió de cáncer el 24 de marzo de 2016, con 68 años. Primero destacó como futbolista y después como entrenador, es decir, como la persona que prepara y dirige a un equipo. Por eso su historia tiene dos partes: lo que hizo con los pies y lo que enseñó desde el banquillo."
+  },
+  {
+   "tipo": "idea_clave",
+   "titulo": "Su idea: balón, ataque y gente joven",
+   "frases": [
+    {
+     "texto": "Como entrenador, quería que su equipo tuviera el balón.",
+     "afirmaciones": [
+      "A10"
+     ]
+    },
+    {
+     "texto": "Prefería atacar y dar espectáculo, aunque hubiera que arriesgar.",
+     "afirmaciones": [
+      "A11"
+     ]
+    },
+    {
+     "texto": "Confió en jóvenes, y uno de ellos acabó entrenando al Barcelona.",
+     "afirmaciones": [
+      "A19",
+      "A20"
+     ]
+    }
+   ],
+   "afirmaciones": [
+    "A10",
+    "A11",
+    "A19",
+    "A20"
+   ],
+   "notas": "Aquí está la respuesta corta a la pregunta. Cuando entrenaba, Cruyff quería que su equipo conservara la posesión, es decir, que tuviera el balón. Buscaba además un juego de ataque y agradable de ver, aunque eso supusiera arriesgar. Y dio sitio a futbolistas jóvenes. En las próximas diapositivas veremos de dónde salió esa forma de entender el fútbol y hasta dónde llegó."
+  },
+  {
+   "tipo": "foto",
+   "titulo": "El «fútbol total» nació con un entrenador",
+   "imagen": "I5",
+   "texto": {
+    "texto": "Rinus Michels, en el centro, lo desarrolló en el Ajax: todos podían atacar, defender y cambiar de puesto.",
+    "afirmaciones": [
+     "A02",
+     "A03"
+    ]
+   },
+   "afirmaciones": [
+    "A02",
+    "A03",
+    "A12"
+   ],
+   "notas": "El fútbol total es una forma de jugar en la que los futbolistas pueden atacar y defender, e intercambian sus puestos según lo pide la jugada. No lo inventó Cruyff: se suele considerar su creador a Rinus Michels, que lo desarrolló en el Ajax, el club de Ámsterdam. Cruyff fue su principal figura sobre el césped. Había llegado al primer equipo en 1964, siendo todavía un adolescente."
+  },
+  {
+   "tipo": "cifras",
+   "titulo": "Como jugador, ganó en su club y fue el mejor",
+   "cifras": [
+    {
+     "valor": "3",
+     "unidad": "Copas",
+     "contexto": "Copas de Europa seguidas con el Ajax: 1971, 1972 y 1973.",
+     "destacado": true,
+     "afirmaciones": [
+      "A04",
+      "A25"
+     ]
+    },
+    {
+     "valor": "3",
+     "unidad": "Balones",
+     "contexto": "Balones de Oro, al mejor futbolista de Europa: 1971, 1973 y 1974.",
+     "afirmaciones": [
+      "A13",
+      "A24"
+     ]
+    },
+    {
+     "valor": "33",
+     "unidad": "goles",
+     "contexto": "En 48 partidos con la selección de los Países Bajos.",
+     "afirmaciones": [
+      "A14"
+     ]
+    }
+   ],
+   "afirmaciones": [
+    "A04",
+    "A13",
+    "A14",
+    "A24",
+    "A25"
+   ],
+   "notas": "La Copa de Europa era el torneo anual que reunía sobre todo a los campeones de liga europeos; hoy se llama Liga de Campeones. El Ajax la ganó tres años seguidos con Cruyff como figura. El Balón de Oro es un premio anual al mejor futbolista, creado por la revista francesa France Football; en aquellos años solo distinguía a europeos. Con la selección de su país, Cruyff jugó entre 1966 y 1977."
+  },
+  {
+   "tipo": "imagen_comentada",
+   "titulo": "Llegó a la final del Mundial",
+   "imagen": "I2",
+   "llamadas": [
+    {
+     "x": 0.77,
+     "y": 0.14,
+     "texto": "Cruyff, con el 14, el número con el que se le recuerda.",
+     "afirmaciones": [
+      "A18"
+     ]
+    },
+    {
+     "x": 0.2,
+     "y": 0.38,
+     "texto": "El rival, Alemania Occidental, ganó aquella final de 1974 por 2-1.",
+     "afirmaciones": [
+      "A05"
+     ]
+    }
+   ],
+   "afirmaciones": [
+    "A05",
+    "A18"
+   ],
+   "notas": "Con su selección, Cruyff llegó hasta el último partido del Mundial de 1974. Los Países Bajos perdieron por 2-1 contra Alemania Occidental, así que se quedaron sin el título. La fotografía es de esa final: a la derecha aparece Cruyff con el balón y con el dorsal 14, es decir, el número de la camiseta. Fue una derrota, pero muestra hasta dónde había llevado a su país."
+  },
+  {
+   "tipo": "cronologia",
+   "titulo": "Primero jugó y después entrenó",
+   "hitos": [
+    {
+     "cuando": "1964",
+     "que": "Debuta como jugador en el Ajax.",
+     "afirmaciones": [
+      "A12"
+     ]
+    },
+    {
+     "cuando": "1973",
+     "que": "Ficha por el Barcelona.",
+     "afirmaciones": [
+      "A06"
+     ]
+    },
+    {
+     "cuando": "1983-84",
+     "que": "Gana Liga y Copa con el Feyenoord y se retira.",
+     "afirmaciones": [
+      "A15"
+     ]
+    },
+    {
+     "cuando": "1985",
+     "que": "Empieza a entrenar en el Ajax.",
+     "afirmaciones": [
+      "A16"
+     ]
+    },
+    {
+     "cuando": "1988",
+     "que": "Vuelve al Barcelona como entrenador.",
+     "destacado": true,
+     "afirmaciones": [
+      "A07"
+     ]
+    },
+    {
+     "cuando": "1996",
+     "que": "El club lo destituye.",
+     "afirmaciones": [
+      "A07"
+     ]
+    }
+   ],
+   "afirmaciones": [
+    "A06",
+    "A07",
+    "A12",
+    "A15",
+    "A16"
+   ],
+   "notas": "En 1973 Cruyff dejó el Ajax por el FC Barcelona, que esa misma temporada ganó la Liga por primera vez en 14 años. Volvió al Ajax en 1981, pasó al Feyenoord, otro club neerlandés, y allí ganó la Liga y la Copa antes de retirarse. Después cambió de papel: entrenó al Ajax y, desde 1988, al Barcelona, donde estuvo ocho años hasta que el club lo destituyó."
+  },
+  {
+   "tipo": "foto",
+   "titulo": "En Barcelona abrió la puerta a los jóvenes",
+   "imagen": "I3",
+   "texto": {
+    "texto": "Dio sitio a jugadores de la cantera, llamada La Masia por esta casa.",
+    "afirmaciones": [
+     "A19",
+     "A26"
+    ]
+   },
+   "afirmaciones": [
+    "A19",
+    "A26"
+   ],
+   "notas": "La cantera es la escuela de futbolistas de un club. En el Barcelona se la conoce como La Masia, por la antigua casa de campo junto al Camp Nou que durante años alojó a los jóvenes. Cruyff confió en chicos de la cantera. El ejemplo más conocido es Josep Guardiola, que debutó con el primer equipo en 1990. Conviene retener su nombre, porque reaparece más adelante."
+  },
+  {
+   "tipo": "imagen_comentada",
+   "titulo": "Llegó la primera Copa de Europa",
+   "imagen": "I4",
+   "llamadas": [
+    {
+     "x": 0.35,
+     "y": 0.5,
+     "texto": "Botas de Ronald Koeman, autor del gol decisivo.",
+     "afirmaciones": [
+      "A09"
+     ]
+    },
+    {
+     "x": 0.68,
+     "y": 0.55,
+     "texto": "En Wembley (Londres), 1992: Barcelona 1, Sampdoria 0.",
+     "afirmaciones": [
+      "A09"
+     ]
+    }
+   ],
+   "afirmaciones": [
+    "A08",
+    "A09"
+   ],
+   "notas": "El equipo que Cruyff formó en Barcelona recibió el apodo de Dream Team, que significa equipo de ensueño. Ganó cuatro Ligas seguidas, de la temporada 1990-91 a la 1993-94. En 1992 consiguió además la primera Copa de Europa del club, al vencer a la Sampdoria con un gol de falta de Ronald Koeman en la prórroga. Koeman llevaba estas botas aquel día."
+  },
+  {
+   "tipo": "comparativa",
+   "titulo": "Ganó jugando y ganó entrenando",
+   "columnas": [
+    "Como jugador",
+    "Como entrenador"
+   ],
+   "filas": [
+    {
+     "criterio": "Copa de Europa",
+     "valores": [
+      "Tres seguidas con el Ajax (1971-1973)",
+      "La primera del Barcelona (1992)"
+     ],
+     "afirmaciones": [
+      "A04",
+      "A09"
+     ]
+    },
+    {
+     "criterio": "Liga española",
+     "valores": [
+      "La de 1973-74, tras 14 años sin ganarla",
+      "Cuatro seguidas (1991-1994)"
+     ],
+     "afirmaciones": [
+      "A06",
+      "A08"
+     ]
+    },
+    {
+     "criterio": "Clubes",
+     "valores": [
+      "Ajax, Barcelona y Feyenoord",
+      "Ajax y Barcelona"
+     ],
+     "afirmaciones": [
+      "A06",
+      "A07",
+      "A12",
+      "A15",
+      "A16"
+     ]
+    }
+   ],
+   "afirmaciones": [
+    "A04",
+    "A06",
+    "A07",
+    "A08",
+    "A09",
+    "A12",
+    "A15",
+    "A16",
+    "A17"
+   ],
+   "notas": "La tabla junta las dos carreras. La Recopa de Europa era otro torneo europeo, distinto de la Copa de Europa, así que no conviene confundirlos. Cruyff la ganó como entrenador con el Ajax en 1987 y con el Barcelona en 1989. Como futbolista había levantado la Copa de Europa con el Ajax; como entrenador la consiguió con el Barcelona. Muy distinto papel, pero éxitos en los dos."
+  },
+  {
+   "tipo": "proceso",
+   "titulo": "La historia siguió con uno de sus jugadores",
+   "pasos": [
+    {
+     "texto": "Michels desarrolla el fútbol total en el Ajax.",
+     "afirmaciones": [
+      "A03"
+     ]
+    },
+    {
+     "texto": "Cruyff es su principal figura en el campo.",
+     "afirmaciones": [
+      "A03"
+     ]
+    },
+    {
+     "texto": "Ya entrenador, pide en Barcelona tener el balón y atacar.",
+     "destacado": true,
+     "afirmaciones": [
+      "A10",
+      "A11",
+      "A07"
+     ]
+    },
+    {
+     "texto": "Guardiola juega a sus órdenes.",
+     "afirmaciones": [
+      "A19"
+     ]
+    },
+    {
+     "texto": "Guardiola entrena al Barcelona de 2008 a 2012.",
+     "afirmaciones": [
+      "A20"
+     ]
+    }
+   ],
+   "afirmaciones": [
+    "A03",
+    "A10",
+    "A19",
+    "A20",
+    "A21"
+   ],
+   "notas": "Estos cinco pasos enlazan el origen del fútbol total con lo que vino después. Guardiola jugó a las órdenes de Cruyff y, años después, dirigió al primer equipo del Barcelona. Según un artículo de la revista Cambio 16, publicado al morir Cruyff, el sistema de juego de este permitió al Barcelona situarse en la primera línea mundial desde 1991. El propio Cruyff decía estar orgulloso de que algunos de sus jugadores se hicieran entrenadores."
+  },
+  {
+   "tipo": "resumen",
+   "titulo": "Cinco cosas para recordar",
+   "puntos": [
+    {
+     "texto": "El fútbol total, atribuido a Michels, tuvo en Cruyff su gran figura.",
+     "afirmaciones": [
+      "A03"
+     ]
+    },
+    {
+     "texto": "Con el Ajax ganó tres Copas de Europa seguidas como jugador.",
+     "afirmaciones": [
+      "A04"
+     ]
+    },
+    {
+     "texto": "Con su país llegó a la final del Mundial de 1974.",
+     "afirmaciones": [
+      "A05"
+     ]
+    },
+    {
+     "texto": "Entrenando al Barcelona apostó por el balón, el ataque y los jóvenes.",
+     "afirmaciones": [
+      "A10",
+      "A11",
+      "A19"
+     ]
+    },
+    {
+     "texto": "Guardiola, que jugó a sus órdenes, dirigió después al Barcelona.",
+     "afirmaciones": [
+      "A20"
+     ]
+    }
+   ],
+   "afirmaciones": [
+    "A01",
+    "A10",
+    "A11",
+    "A18",
+    "A22",
+    "A21"
+   ],
+   "notas": "Cruyff murió en 2016. Además de los títulos, dejó una fundación que lleva su nombre y que fomenta el deporte entre los niños, en especial los que tienen alguna discapacidad. A Cruyff se le recuerda también por el número 14 de su camiseta. La respuesta a la pregunta queda así: defendió el balón y el ataque, y algunos de sus jugadores se hicieron después entrenadores."
+  }
+ ],
+ "imagenes": [
+  {
+   "clave": "I1",
+   "archivo": "medios/i1.jpg",
+   "alt": "Retrato de Johan Cruyff en 1974",
+   "autor": "Rob Mieremet / Anefo",
+   "licencia": "CC0",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Johan_Cruijff_(1974).jpg"
+  },
+  {
+   "clave": "I2",
+   "archivo": "medios/i2.jpg",
+   "alt": "Cruyff, con el dorsal 14, conduce el balón ante un jugador alemán en la final de 1974",
+   "autor": "Ricardo Alfieri",
+   "licencia": "Dominio público",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Beckenbauer_cruyff_alfieri.jpg"
+  },
+  {
+   "clave": "I3",
+   "archivo": "medios/i3.jpg",
+   "alt": "La Masia, antigua casa de campo, con el Camp Nou detrás",
+   "autor": "Barçelonista",
+   "licencia": "CC0",
+   "enlace": "https://commons.wikimedia.org/wiki/File:La_Masia_(back).JPG"
+  },
+  {
+   "clave": "I4",
+   "archivo": "medios/i4.jpg",
+   "alt": "Las botas que llevaba Ronald Koeman en la final de Wembley de 1992",
+   "autor": "Mutari",
+   "licencia": "Dominio público",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Ronald_Koeman_-_Botas_de_Wembley.jpg"
+  },
+  {
+   "clave": "I5",
+   "archivo": "medios/i5.jpg",
+   "alt": "Rinus Michels, en el centro, junto a un campo de entrenamiento",
+   "autor": "Rob Bogaerts / Anefo",
+   "licencia": "CC0",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Nederlands_elftal_oefent_in_Zeist_voor_wedstrijd_tegen_Cyprus_bondscoach_Rinus_,_Bestanddeelnr_933-8448.jpg"
+  }
+ ]
+}

@@ -1,0 +1,709 @@
+{
+ "tema_id": "2026-12-30-johan-cruyff",
+ "pregunta_guia": "¿Cómo convirtió Cruyff una idea de fútbol (tener el balón y atacar con todos) en una forma de jugar que le sobrevivió?",
+ "polemico": false,
+ "afirmaciones": [
+  {
+   "id": "A01",
+   "texto": "Johan Cruyff (en neerlandés, Cruijff) fue un futbolista y entrenador neerlandés, nacido en Ámsterdam el 25 de abril de 1947 y fallecido en Barcelona el 24 de marzo de 2016.",
+   "tipo": "fecha",
+   "nucleo": true,
+   "caduca": false,
+   "fuentes": [
+    {
+     "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/johan-cruyff",
+     "titulo": "Johan Cruyff",
+     "editor": "Gran Enciclopèdia Catalana",
+     "nivel": 2,
+     "consultada": "2026-12-30",
+     "apoyo": "Nacido en Ámsterdam el 25 de abril de 1947 y muerto en Barcelona el 24 de marzo de 2016; futbolista neerlandés."
+    },
+    {
+     "url": "https://www.uefa.com/news-media/news/0253-0d80edf7b41b-a67e2c285d67-1000--remembering-johan-cruyff-the-people-s-player/",
+     "titulo": "Remembering Johan Cruyff, the people's player",
+     "editor": "UEFA",
+     "nivel": 1,
+     "consultada": "2026-12-30",
+     "apoyo": "Nació en Ámsterdam el 25 de abril de 1947 y murió a los 68 años."
+    }
+   ]
+  },
+  {
+   "id": "A02",
+   "texto": "El «fútbol total» es una forma de jugar en la que los futbolistas pueden atacar y defender e intercambian sus posiciones según lo pide la jugada.",
+   "tipo": "definicion",
+   "nucleo": true,
+   "caduca": false,
+   "fuentes": [
+    {
+     "url": "https://www.treccani.it/vocabolario/calcio2/",
+     "titulo": "Calcio (Vocabolario)",
+     "editor": "Treccani",
+     "nivel": 2,
+     "consultada": "2026-12-30",
+     "apoyo": "Juego basado en velocidad, vigor y resistencia, con jugadores capaces de asumir a la vez tareas de ataque y de defensa."
+    },
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/0230-0e94a8068d01-a93b114660e2-1000--in-profile-rinus-michels/",
+     "titulo": "In profile: Rinus Michels",
+     "editor": "UEFA",
+     "nivel": 1,
+     "consultada": "2026-12-30",
+     "apoyo": "Estilo en el que los jugadores de campo cambiaban de posición según la jugada y presionaban arriba al rival."
+    }
+   ]
+  },
+  {
+   "id": "A03",
+   "texto": "El entrenador Rinus Michels es considerado el creador del fútbol total, que desarrolló en el Ajax de Ámsterdam; Cruyff fue su principal figura sobre el césped.",
+   "tipo": "hecho",
+   "nucleo": true,
+   "caduca": false,
+   "fuentes": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/0253-0d7ff54908f6-5927d0a16600-1000--the-greatest-teams-of-all-time-ajax-1971-73/",
+     "titulo": "The greatest teams of all time: Ajax 1971-73",
+     "editor": "UEFA",
+     "nivel": 1,
+     "consultada": "2026-12-30",
+     "apoyo": "El sistema de Michels transformó al Ajax; Cruyff fue la cara visible del fútbol total."
+    },
+    {
+     "url": "https://www.treccani.it/enciclopedia/marinus-hendrikus-jacobus-michels_(Enciclopedia-dello-Sport)/",
+     "titulo": "Michels, Rinus (Enciclopedia dello Sport)",
+     "editor": "Treccani",
+     "nivel": 2,
+     "consultada": "2026-12-30",
+     "apoyo": "Atribuye a Michels la invención del fútbol total; dirigió al Ajax y contó con Cruyff."
+    }
+   ]
+  },
+  {
+   "id": "A04",
+   "texto": "Con Cruyff como figura, el Ajax ganó tres Copas de Europa consecutivas, en 1971, 1972 y 1973.",
+   "tipo": "hecho",
+   "nucleo": true,
+   "caduca": false,
+   "fuentes": [
+    {
+     "url": "https://www.larousse.fr/encyclopedie/personnage/Hendrik_Johannes_Cruyff_dit_Johan_Cruyff/115281",
+     "titulo": "Johan Cruyff",
+     "editor": "Larousse",
+     "nivel": 2,
+     "consultada": "2026-12-30",
+     "apoyo": "El Ajax ganó la Copa de Europa de clubes campeones tres veces seguidas: 1971, 1972 y 1973."
+    },
+    {
+     "url": "https://www.uefa.com/news-media/news/0253-0d80edf7b41b-a67e2c285d67-1000--remembering-johan-cruyff-the-people-s-player/",
+     "titulo": "Remembering Johan Cruyff, the people's player",
+     "editor": "UEFA",
+     "nivel": 1,
+     "consultada": "2026-12-30",
+     "apoyo": "Cruyff lideró el Ajax de Michels que ganó tres Copas de Europa consecutivas entre 1971 y 1973."
+    }
+   ]
+  },
+  {
+   "id": "A05",
+   "texto": "En el Mundial de 1974, Cruyff llevó a la selección de los Países Bajos hasta la final, que perdió 2-1 contra Alemania Occidental.",
+   "tipo": "hecho",
+   "nucleo": true,
+   "caduca": false,
+   "fuentes": [
+    {
+     "url": "https://inside.fifa.com/es/news/en-memoria-del-maestro-holandes-2772870",
+     "titulo": "En memoria del maestro holandés",
+     "editor": "FIFA",
+     "nivel": 1,
+     "consultada": "2026-12-30",
+     "apoyo": "En Alemania 1974 Holanda fue la sorpresa y perdió la final 2-1 ante Alemania Occidental; Cruyff fue elegido mejor jugador."
+    },
+    {
+     "url": "https://www.larousse.fr/encyclopedie/personnage/Hendrik_Johannes_Cruyff_dit_Johan_Cruyff/115281",
+     "titulo": "Johan Cruyff",
+     "editor": "Larousse",
+     "nivel": 2,
+     "consultada": "2026-12-30",
+     "apoyo": "Capitán de la selección en la final del Mundial de 1974, perdida 2-1 ante Alemania Occidental."
+    }
+   ]
+  },
+  {
+   "id": "A06",
+   "texto": "Cruyff fichó en 1973 por el FC Barcelona, que en su primera temporada (1973-74) ganó la Liga por primera vez en 14 años.",
+   "tipo": "hecho",
+   "nucleo": true,
+   "caduca": false,
+   "fuentes": [
+    {
+     "url": "https://www.uefa.com/news-media/news/0253-0d80edf7b41b-a67e2c285d67-1000--remembering-johan-cruyff-the-people-s-player/",
+     "titulo": "Remembering Johan Cruyff, the people's player",
+     "editor": "UEFA",
+     "nivel": 1,
+     "consultada": "2026-12-30",
+     "apoyo": "En 1974 ayudó al Barcelona a ganar su primera Liga española en 14 años."
+    },
+    {
+     "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/futbol-club-barcelona",
+     "titulo": "Futbol Club Barcelona",
+     "editor": "Gran Enciclopèdia Catalana",
+     "nivel": 2,
+     "consultada": "2026-12-30",
+     "apoyo": "Cruyff llegó como jugador y el Barcelona ganó la Liga 1973-74, con un 5-0 en el campo del Real Madrid."
+    }
+   ]
+  },
+  {
+   "id": "A07",
+   "texto": "Cruyff volvió al Barcelona como entrenador en 1988 y lo dirigió hasta 1996, cuando fue destituido.",
+   "tipo": "fecha",
+   "nucleo": true,
+   "caduca": false,
+   "fuentes": [
+    {
+     "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/johan-cruyff",
+     "titulo": "Johan Cruyff",
+     "editor": "Gran Enciclopèdia Catalana",
+     "nivel": 2,
+     "consultada": "2026-12-30",
+     "apoyo": "Entrenador del Barcelona desde 1988; fue destituido en 1996 tras desavenencias con la directiva y falta de resultados."
+    },
+    {
+     "url": "https://www.larousse.fr/encyclopedie/personnage/Hendrik_Johannes_Cruyff_dit_Johan_Cruyff/115281",
+     "titulo": "Johan Cruyff",
+     "editor": "Larousse",
+     "nivel": 2,
+     "consultada": "2026-12-30",
+     "apoyo": "Entrenó al Barcelona y dejó el cargo en 1996."
+    }
+   ]
+  },
+  {
+   "id": "A08",
+   "texto": "El equipo que Cruyff formó como entrenador del Barcelona, apodado «Dream Team» («equipo de ensueño»), ganó cuatro Ligas consecutivas, de 1990-91 a 1993-94.",
+   "tipo": "hecho",
+   "nucleo": true,
+   "caduca": false,
+   "fuentes": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/0239-0e9709b4e83d-ed699e84dbcd-1000--25-years-on-meet-barcelona-s-first-european-champions/",
+     "titulo": "25 years on: Meet Barcelona's first European champions",
+     "editor": "UEFA",
+     "nivel": 1,
+     "consultada": "2026-12-30",
+     "apoyo": "Con Cruyff, el Barcelona ganó cuatro Ligas consecutivas entre 1990-91 y 1993-94."
+    },
+    {
+     "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/futbol-club-barcelona",
+     "titulo": "Futbol Club Barcelona",
+     "editor": "Gran Enciclopèdia Catalana",
+     "nivel": 2,
+     "consultada": "2026-12-30",
+     "apoyo": "El apodo Dream Team designa la plantilla que ganó cuatro Ligas seguidas, de 1991 a 1994."
+    }
+   ]
+  },
+  {
+   "id": "A09",
+   "texto": "El 20 de mayo de 1992, en el estadio londinense de Wembley, el Barcelona de Cruyff ganó su primera Copa de Europa al vencer 1-0 a la Sampdoria, con un gol de falta de Ronald Koeman en la prórroga.",
+   "tipo": "hecho",
+   "nucleo": true,
+   "caduca": false,
+   "fuentes": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/0239-0e9709b4e83d-ed699e84dbcd-1000--25-years-on-meet-barcelona-s-first-european-champions/",
+     "titulo": "25 years on: Meet Barcelona's first European champions",
+     "editor": "UEFA",
+     "nivel": 1,
+     "consultada": "2026-12-30",
+     "apoyo": "Final del 20 de mayo de 1992 en Wembley: 1-0 a la Sampdoria, gol de falta de Koeman en la prórroga."
+    },
+    {
+     "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/futbol-club-barcelona",
+     "titulo": "Futbol Club Barcelona",
+     "editor": "Gran Enciclopèdia Catalana",
+     "nivel": 2,
+     "consultada": "2026-12-30",
+     "apoyo": "La Copa de Europa de 1992 se ganó 1-0 en Wembley ante la Sampdoria, con gol de Koeman en la prórroga."
+    }
+   ]
+  },
+  {
+   "id": "A10",
+   "texto": "La idea de fútbol de Cruyff se apoyaba en tener el balón: quería que su equipo mantuviera la posesión y, con él, a sus métodos se atribuye la llegada de esa expresión al lenguaje del fútbol.",
+   "tipo": "interpretacion",
+   "nucleo": true,
+   "caduca": false,
+   "fuentes": [
+    {
+     "url": "https://es.uefa.com/uefachampionsleague/news/0231-0e94eb1a3620-4cc96edb0054-1000--perfil-johan-cruyff/",
+     "titulo": "Perfil: Johan Cruyff",
+     "editor": "UEFA",
+     "nivel": 1,
+     "consultada": "2026-12-30",
+     "apoyo": "Priorizaba la posesión con pases cortos y paredes; decía que solo hay un balón y que hay que tenerlo."
+    },
+    {
+     "url": "https://dialnet.unirioja.es/descarga/articulo/7200700.pdf",
+     "titulo": "Reseña en Estudios Humanísticos. Filología, 41 (José García Pérez)",
+     "editor": "Dialnet",
+     "nivel": 2,
+     "consultada": "2026-12-30",
+     "apoyo": "La reseña atribuye a Cruyff nuevas prácticas que trajeron expresiones como «posesión del balón»."
+    }
+   ]
+  },
+  {
+   "id": "A11",
+   "texto": "Como entrenador, Cruyff apostó por un fútbol ofensivo y vistoso, aun a costa de asumir riesgos.",
+   "tipo": "interpretacion",
+   "nucleo": false,
+   "caduca": false,
+   "fuentes": [
+    {
+     "url": "https://www.treccani.it/enciclopedia/johannes-cruijff_(Enciclopedia-dello-Sport)/",
+     "titulo": "Cruijff, Johannes (Enciclopedia dello Sport)",
+     "editor": "Treccani",
+     "nivel": 2,
+     "consultada": "2026-12-30",
+     "apoyo": "En el Barcelona hizo un equipo a su imagen, que buscaba el espectáculo casi a cualquier precio."
+    },
+    {
+     "url": "https://www.uefa.com/news-media/news/0253-0d80edf7b41b-a67e2c285d67-1000--remembering-johan-cruyff-the-people-s-player/",
+     "titulo": "Remembering Johan Cruyff, the people's player",
+     "editor": "UEFA",
+     "nivel": 1,
+     "consultada": "2026-12-30",
+     "apoyo": "Prefería el fútbol de ataque y entretenido; los críticos veían a sus equipos temerarios."
+    }
+   ]
+  },
+  {
+   "id": "A12",
+   "texto": "Cruyff debutó con el primer equipo del Ajax en 1964, siendo un adolescente.",
+   "tipo": "fecha",
+   "nucleo": false,
+   "caduca": false,
+   "fuentes": [
+    {
+     "url": "https://www.treccani.it/enciclopedia/johannes-cruijff_(Enciclopedia-dello-Sport)/",
+     "titulo": "Cruijff, Johannes (Enciclopedia dello Sport)",
+     "editor": "Treccani",
+     "nivel": 2,
+     "consultada": "2026-12-30",
+     "apoyo": "Debutó en la liga con el Ajax el 15 de noviembre de 1964."
+    },
+    {
+     "url": "https://inside.fifa.com/es/news/en-memoria-del-maestro-holandes-2772870",
+     "titulo": "En memoria del maestro holandés",
+     "editor": "FIFA",
+     "nivel": 1,
+     "consultada": "2026-12-30",
+     "apoyo": "Se crió junto al estadio del Ajax y debutó en el primer equipo a los 17 años."
+    }
+   ]
+  },
+  {
+   "id": "A13",
+   "texto": "Cruyff ganó tres veces el Balón de Oro: en 1971, 1973 y 1974.",
+   "tipo": "hecho",
+   "nucleo": false,
+   "caduca": false,
+   "fuentes": [
+    {
+     "url": "https://www.uefa.com/news-media/news/0287-195e642735da-0594342b9554-1000--history-of-the-ballon-d-or-all-the-winners/",
+     "titulo": "History of the Ballon d'Or",
+     "editor": "UEFA",
+     "nivel": 1,
+     "consultada": "2026-12-30",
+     "apoyo": "La lista de ganadores recoge a Cruyff en 1971, 1973 y 1974."
+    },
+    {
+     "url": "https://www.larousse.fr/encyclopedie/personnage/Hendrik_Johannes_Cruyff_dit_Johan_Cruyff/115281",
+     "titulo": "Johan Cruyff",
+     "editor": "Larousse",
+     "nivel": 2,
+     "consultada": "2026-12-30",
+     "apoyo": "Elegido mejor jugador europeo (Balón de Oro) en 1971, 1973 y 1974."
+    }
+   ]
+  },
+  {
+   "id": "A14",
+   "texto": "Con la selección de los Países Bajos, Cruyff jugó 48 partidos y marcó 33 goles entre 1966 y 1977.",
+   "tipo": "cifra",
+   "nucleo": false,
+   "caduca": false,
+   "fuentes": [
+    {
+     "url": "https://www.larousse.fr/encyclopedie/personnage/Hendrik_Johannes_Cruyff_dit_Johan_Cruyff/115281",
+     "titulo": "Johan Cruyff",
+     "editor": "Larousse",
+     "nivel": 2,
+     "consultada": "2026-12-30",
+     "apoyo": "33 goles en 48 partidos con la selección entre 1966 y 1977."
+    },
+    {
+     "url": "https://www.uefa.com/news-media/news/0253-0d80edf7b41b-a67e2c285d67-1000--remembering-johan-cruyff-the-people-s-player/",
+     "titulo": "Remembering Johan Cruyff, the people's player",
+     "editor": "UEFA",
+     "nivel": 1,
+     "consultada": "2026-12-30",
+     "apoyo": "Marcó 33 goles en 48 partidos internacionales."
+    }
+   ],
+   "cifra": {
+    "valor": 48,
+    "unidad": "partidos internacionales",
+    "anio": 1977
+   }
+  },
+  {
+   "id": "A15",
+   "texto": "Tras regresar al Ajax en 1981, Cruyff se marchó al Feyenoord y ganó con él la Liga y la Copa neerlandesas en 1983-84, antes de retirarse.",
+   "tipo": "hecho",
+   "nucleo": false,
+   "caduca": false,
+   "fuentes": [
+    {
+     "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/johan-cruyff",
+     "titulo": "Johan Cruyff",
+     "editor": "Gran Enciclopèdia Catalana",
+     "nivel": 2,
+     "consultada": "2026-12-30",
+     "apoyo": "Volvió al Ajax en 1981 y en 1984 ganó Liga y Copa con el Feyenoord."
+    },
+    {
+     "url": "https://www.treccani.it/enciclopedia/johannes-cruijff_(Enciclopedia-dello-Sport)/",
+     "titulo": "Cruijff, Johannes (Enciclopedia dello Sport)",
+     "editor": "Treccani",
+     "nivel": 2,
+     "consultada": "2026-12-30",
+     "apoyo": "Regresó al Ajax en diciembre de 1981 y cerró su carrera en el Feyenoord en 1983-84, ganando la Liga."
+    }
+   ]
+  },
+  {
+   "id": "A16",
+   "texto": "En su primera etapa como entrenador, en el Ajax desde 1985, Cruyff ganó la Recopa de Europa de 1987.",
+   "tipo": "hecho",
+   "nucleo": false,
+   "caduca": false,
+   "fuentes": [
+    {
+     "url": "https://www.larousse.fr/encyclopedie/personnage/Hendrik_Johannes_Cruyff_dit_Johan_Cruyff/115281",
+     "titulo": "Johan Cruyff",
+     "editor": "Larousse",
+     "nivel": 2,
+     "consultada": "2026-12-30",
+     "apoyo": "Entrenó al Ajax de 1985 a 1987 y ganó la Recopa en 1987."
+    },
+    {
+     "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/johan-cruyff",
+     "titulo": "Johan Cruyff",
+     "editor": "Gran Enciclopèdia Catalana",
+     "nivel": 2,
+     "consultada": "2026-12-30",
+     "apoyo": "Entrenador del Ajax entre 1985 y 1988, con dos Copas y la Recopa de 1987."
+    }
+   ]
+  },
+  {
+   "id": "A17",
+   "texto": "La Recopa de Europa, ganada por Cruyff como entrenador con el Ajax y con el Barcelona (1989), no debe confundirse con la Copa de Europa, que el Barcelona logró con él en 1992.",
+   "tipo": "hecho",
+   "nucleo": false,
+   "caduca": false,
+   "fuentes": [
+    {
+     "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/johan-cruyff",
+     "titulo": "Johan Cruyff",
+     "editor": "Gran Enciclopèdia Catalana",
+     "nivel": 2,
+     "consultada": "2026-12-30",
+     "apoyo": "Distingue la Recopa (Ajax 1987, Barcelona 1989) de la Copa de Europa de 1992."
+    },
+    {
+     "url": "https://www.larousse.fr/encyclopedie/personnage/Hendrik_Johannes_Cruyff_dit_Johan_Cruyff/115281",
+     "titulo": "Johan Cruyff",
+     "editor": "Larousse",
+     "nivel": 2,
+     "consultada": "2026-12-30",
+     "apoyo": "Ganó la Recopa con Ajax (1987) y Barcelona (1989) y la Copa de Europa de clubes campeones en 1992."
+    }
+   ]
+  },
+  {
+   "id": "A18",
+   "texto": "Cruyff está identificado con el dorsal número 14, con el que se le recuerda.",
+   "tipo": "hecho",
+   "nucleo": false,
+   "caduca": false,
+   "fuentes": [
+    {
+     "url": "https://inside.fifa.com/news/wednesday-march-18-ajax-celebrate-120th-anniversary-3068613",
+     "titulo": "Ajax celebrate 120th anniversary",
+     "editor": "FIFA",
+     "nivel": 1,
+     "consultada": "2026-12-30",
+     "apoyo": "El Ajax retiró en 2007 la camiseta número 14 en honor de Cruyff."
+    },
+    {
+     "url": "https://www.uefa.com/news-media/news/0253-0d80edf8ac4c-176533eac1a4-1000--johan-cruyff-dies-aged-68/",
+     "titulo": "Johan Cruyff dies aged 68",
+     "editor": "UEFA",
+     "nivel": 1,
+     "consultada": "2026-12-30",
+     "apoyo": "El presidente de la federación neerlandesa lo despidió llamándolo «nuestro número 14»."
+    }
+   ]
+  },
+  {
+   "id": "A19",
+   "texto": "En el Barcelona, Cruyff confió en jóvenes de la cantera como Josep Guardiola, que debutó con el primer equipo en 1990 y formó parte del Dream Team.",
+   "tipo": "hecho",
+   "nucleo": false,
+   "caduca": false,
+   "fuentes": [
+    {
+     "url": "https://es.uefa.com/uefachampionsleague/news/0231-0e94eb1a3620-4cc96edb0054-1000--perfil-johan-cruyff/",
+     "titulo": "Perfil: Johan Cruyff",
+     "editor": "UEFA",
+     "nivel": 1,
+     "consultada": "2026-12-30",
+     "apoyo": "Cruyff confió en los jóvenes y dio minutos a jugadores de La Masia como Guardiola."
+    },
+    {
+     "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/futbol-club-barcelona",
+     "titulo": "Futbol Club Barcelona",
+     "editor": "Gran Enciclopèdia Catalana",
+     "nivel": 2,
+     "consultada": "2026-12-30",
+     "apoyo": "Guardiola, jugador de la cantera, formó parte del Dream Team."
+    },
+    {
+     "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/josep-guardiola-i-sala",
+     "titulo": "Josep Guardiola i Sala",
+     "editor": "Gran Enciclopèdia Catalana",
+     "nivel": 2,
+     "consultada": "2026-12-30",
+     "apoyo": "Guardiola debutó con el primer equipo del Barcelona en 1990."
+    }
+   ]
+  },
+  {
+   "id": "A20",
+   "texto": "Guardiola, formado como futbolista a las órdenes de Cruyff, fue después entrenador del primer equipo del Barcelona, de 2008 a 2012.",
+   "tipo": "hecho",
+   "nucleo": false,
+   "caduca": false,
+   "fuentes": [
+    {
+     "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/josep-guardiola-i-sala",
+     "titulo": "Josep Guardiola i Sala",
+     "editor": "Gran Enciclopèdia Catalana",
+     "nivel": 2,
+     "consultada": "2026-12-30",
+     "apoyo": "Guardiola entrenó al primer equipo del Barcelona desde la temporada 2008-09 hasta el final de la 2011-12."
+    },
+    {
+     "url": "https://es.uefa.com/uefachampionsleague/news/0231-0e94eb1a3620-4cc96edb0054-1000--perfil-johan-cruyff/",
+     "titulo": "Perfil: Johan Cruyff",
+     "editor": "UEFA",
+     "nivel": 1,
+     "consultada": "2026-12-30",
+     "apoyo": "Cruyff dio minutos a Guardiola cuando era un joven de la cantera."
+    }
+   ]
+  },
+  {
+   "id": "A21",
+   "texto": "Según un artículo publicado al morir Cruyff, el sistema de juego que implantó en el Barcelona permitió al club mantenerse en la primera línea mundial desde 1991; el propio Cruyff destacaba que varios de sus jugadores se hicieron entrenadores.",
+   "tipo": "interpretacion",
+   "nucleo": false,
+   "caduca": false,
+   "fuentes": [
+    {
+     "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=5414783",
+     "titulo": "El legado de Johan Cruyff (Cambio 16, 2016)",
+     "editor": "Dialnet",
+     "nivel": 2,
+     "consultada": "2026-12-30",
+     "apoyo": "Resumen: instauró un sistema que, con pequeños ajustes, mantuvo al Barcelona en la élite mundial desde 1991."
+    },
+    {
+     "url": "https://es.uefa.com/uefachampionsleague/news/020d-0e8616ccc9ef-52a06bf8903a-1000--cruyff-habla-de-su-legado/",
+     "titulo": "Cruyff habla de su legado",
+     "editor": "UEFA",
+     "nivel": 1,
+     "consultada": "2026-12-30",
+     "apoyo": "Cruyff se declara orgulloso de que jugadores a los que entrenó sean entrenadores, con Guardiola como mayor ejemplo."
+    }
+   ]
+  },
+  {
+   "id": "A22",
+   "texto": "La Fundación Johan Cruyff, creada por el exfutbolista para fomentar el deporte infantil, en especial de niños con discapacidad, nació en 1997 según la UEFA y en 1995 según la Gran Enciclopèdia Catalana.",
+   "tipo": "fecha",
+   "nucleo": false,
+   "caduca": false,
+   "fuentes": [
+    {
+     "url": "https://www.uefa.com/news-media/news/0254-0d7ef5d2e62b-45bc7eff4e87-1000--uefa-award-boosts-cruyff-foundation/",
+     "titulo": "UEFA award boosts Cruyff Foundation",
+     "editor": "UEFA",
+     "nivel": 1,
+     "consultada": "2026-12-30",
+     "apoyo": "La Fundación Johan Cruyff se puso en marcha en 1997."
+    },
+    {
+     "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/johan-cruyff",
+     "titulo": "Johan Cruyff",
+     "editor": "Gran Enciclopèdia Catalana",
+     "nivel": 2,
+     "consultada": "2026-12-30",
+     "apoyo": "Creó en 1995 la fundación para apoyar proyectos deportivos para niños con discapacidad."
+    }
+   ]
+  },
+  {
+   "id": "A23",
+   "texto": "Cruyff murió de cáncer a los 68 años; la enfermedad se le había diagnosticado en octubre de 2015.",
+   "tipo": "hecho",
+   "nucleo": false,
+   "caduca": false,
+   "fuentes": [
+    {
+     "url": "https://www.uefa.com/news-media/news/0253-0d80edf8ac4c-176533eac1a4-1000--johan-cruyff-dies-aged-68/",
+     "titulo": "Johan Cruyff dies aged 68",
+     "editor": "UEFA",
+     "nivel": 1,
+     "consultada": "2026-12-30",
+     "apoyo": "Murió el 24 de marzo de 2016, a los 68 años, de un cáncer diagnosticado en octubre."
+    },
+    {
+     "url": "https://inside.fifa.com/es/news/en-memoria-del-maestro-holandes-2772870",
+     "titulo": "En memoria del maestro holandés",
+     "editor": "FIFA",
+     "nivel": 1,
+     "consultada": "2026-12-30",
+     "apoyo": "Murió a los 68 años en Barcelona tras luchar contra un cáncer de pulmón."
+    }
+   ]
+  },
+  {
+   "id": "A24",
+   "texto": "El Balón de Oro es un premio anual al mejor futbolista, creado por la revista francesa France Football y entregado desde 1956.",
+   "tipo": "definicion",
+   "nucleo": false,
+   "caduca": false,
+   "fuentes": [
+    {
+     "url": "https://www.larousse.fr/encyclopedie/divers/le_Ballon_dOr/179361",
+     "titulo": "Le Ballon d'or",
+     "editor": "Larousse",
+     "nivel": 2,
+     "consultada": "2026-12-30",
+     "apoyo": "Trofeo anual al mejor futbolista, entregado por primera vez en 1956, ligado a France Football."
+    },
+    {
+     "url": "https://www.uefa.com/news-media/news/0287-195e642735da-0594342b9554-1000--history-of-the-ballon-d-or-all-the-winners/",
+     "titulo": "History of the Ballon d'Or",
+     "editor": "UEFA",
+     "nivel": 1,
+     "consultada": "2026-12-30",
+     "apoyo": "Premio anual desde 1956, creado por la revista France Football."
+    }
+   ]
+  },
+  {
+   "id": "A25",
+   "texto": "La Copa de Europa era el torneo anual de los clubes campeones de liga europeos, nacido en 1955 y que hoy se llama Liga de Campeones (Champions League).",
+   "tipo": "definicion",
+   "nucleo": false,
+   "caduca": false,
+   "fuentes": [
+    {
+     "url": "https://www.larousse.fr/encyclopedie/divers/Champions/184387",
+     "titulo": "Ligue des champions",
+     "editor": "Larousse",
+     "nivel": 2,
+     "consultada": "2026-12-30",
+     "apoyo": "Torneo anual de los mejores clubes, llamado mucho tiempo Copa de Europa de clubes campeones; creado en 1955."
+    },
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/0268-121578ca9f2b-3ebc8c09202b-1000--setting-the-standard-for-club-football/",
+     "titulo": "Setting the standard for club football",
+     "editor": "UEFA",
+     "nivel": 1,
+     "consultada": "2026-12-30",
+     "apoyo": "La Copa de Clubes Campeones Europeos empezó en 1955 y pasó a llamarse Champions League a comienzos de los noventa."
+    }
+   ]
+  },
+  {
+   "id": "A26",
+   "texto": "La Masia es la antigua casa de campo junto al Camp Nou que desde 1979 alojó a los jóvenes del Barcelona; por extensión, se llama así a la cantera (la escuela de futbolistas) del club.",
+   "tipo": "definicion",
+   "nucleo": false,
+   "caduca": false,
+   "fuentes": [
+    {
+     "url": "https://www.enciclopedia.cat/esportpedia/la-masia",
+     "titulo": "La Masia",
+     "editor": "Esportpedia (Enciclopèdia Catalana)",
+     "nivel": 2,
+     "consultada": "2026-12-30",
+     "apoyo": "Masía de 1702 junto al Camp Nou, abierta como residencia de jugadores juveniles el 20 de octubre de 1979."
+    },
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/01d5-0e70aceecbc0-57a9e073db30-1000--barca-kids-at-home-at-la-masia/",
+     "titulo": "Barça kids at home at La Masia",
+     "editor": "UEFA",
+     "nivel": 1,
+     "consultada": "2026-12-30",
+     "apoyo": "Antigua casa de campo de los jóvenes fichajes; el nombre designa también el sistema de cantera."
+    }
+   ]
+  },
+  {
+   "id": "A27",
+   "texto": "El fuera de juego es una posición antirreglamentaria del jugador atacante que, cuando su equipo le envía el balón, está demasiado adelantado respecto a la defensa rival.",
+   "tipo": "definicion",
+   "nucleo": false,
+   "caduca": false,
+   "fuentes": [
+    {
+     "url": "https://www.treccani.it/vocabolario/fuorigioco/",
+     "titulo": "Fuorigioco (Vocabolario)",
+     "editor": "Treccani",
+     "nivel": 2,
+     "consultada": "2026-12-30",
+     "apoyo": "Posición de quien inicia un ataque por detrás de la línea defensiva rival, sin defensores delante salvo el portero."
+    },
+    {
+     "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/fora-de-joc",
+     "titulo": "Fora de joc",
+     "editor": "Gran Enciclopèdia Catalana",
+     "nivel": 2,
+     "consultada": "2026-12-30",
+     "apoyo": "Posición irregular del jugador situado entre el balón y el fondo rival sin suficientes adversarios por delante."
+    }
+   ]
+  }
+ ],
+ "posturas": [],
+ "dudas": [
+  "No jugó el Mundial de 1978: la versión de que fue por un intento de secuestro en Barcelona (contada por él en 2008) solo se halló en Wikipedia y en medios fuera de la lista (Irish Times). Sería el mejor mito que corregir; queda fuera.",
+  "RTVE, BBC, EFE, Reuters y AP no se pudieron abrir o no admiten búsqueda; Britannica tampoco. El DLE (dle.rae.es) devolvió error 403.",
+  "Retirada del dorsal 14 por el Ajax en 2007: el año solo lo da FIFA. La anécdota de cómo eligió el 14 (1970) no se pudo leer en una página abierta.",
+  "Treccani (entrada breve) fecha la etapa de entrenador del Barcelona en 1987-1996; el resto de fuentes dan 1988. Se usa 1988.",
+  "Ligas neerlandesas: 6 en la primera etapa del Ajax, 8 con el Ajax en total y 9 con la del Feyenoord; evitar citar una cifra sin precisar.",
+  "Premio Presidente de la UEFA: las fuentes dan 2013 o 2014. Johan Cruijff ArenA: solo se halló la UEFA como fuente.",
+  "El sistema 3-4-3 y la frase «el portero es el primer atacante y el delantero el primer defensor» solo se hallaron en textos de la UEFA (perfil en inglés y en español, mismo origen)."
+ ],
+ "dominios_que_faltan": [
+  "britannica.com (está en la lista, pero no se puede abrir)",
+  "irishtimes.com (entrevista y relato sobre la ausencia en el Mundial de 1978)"
+ ]
+}

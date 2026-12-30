@@ -1,0 +1,299 @@
+{
+  "tema_id": "2026-12-30-johan-cruyff",
+  "entidades": [
+    {
+      "clave": "E01",
+      "qid": "Q17163",
+      "nombre": "Johan Cruyff",
+      "tipo": "persona"
+    },
+    {
+      "clave": "E02",
+      "qid": "Q2154479",
+      "nombre": "Rinus Michels",
+      "tipo": "persona"
+    },
+    {
+      "clave": "E03",
+      "qid": "Q164038",
+      "nombre": "Josep Guardiola",
+      "tipo": "persona"
+    },
+    {
+      "clave": "E04",
+      "qid": "Q192635",
+      "nombre": "Ronald Koeman",
+      "tipo": "persona"
+    },
+    {
+      "clave": "E05",
+      "qid": "Q81888",
+      "nombre": "Ajax de Ámsterdam",
+      "tipo": "organizacion"
+    },
+    {
+      "clave": "E06",
+      "qid": "Q7156",
+      "nombre": "Fútbol Club Barcelona",
+      "tipo": "organizacion"
+    },
+    {
+      "clave": "E07",
+      "qid": "Q134241",
+      "nombre": "Feyenoord Rotterdam",
+      "tipo": "organizacion"
+    },
+    {
+      "clave": "E08",
+      "qid": "Q47050",
+      "nombre": "Selección de fútbol de los Países Bajos",
+      "tipo": "organizacion"
+    },
+    {
+      "clave": "E09",
+      "qid": "Q25245567",
+      "nombre": "Fundación Johan Cruyff",
+      "tipo": "organizacion"
+    },
+    {
+      "clave": "E10",
+      "qid": "Q727",
+      "nombre": "Ámsterdam",
+      "tipo": "lugar",
+      "clase": "ciudad"
+    },
+    {
+      "clave": "E11",
+      "qid": "Q1492",
+      "nombre": "Barcelona",
+      "tipo": "lugar",
+      "clase": "ciudad"
+    },
+    {
+      "clave": "E12",
+      "qid": "Q713750",
+      "nombre": "Alemania Occidental",
+      "tipo": "lugar",
+      "clase": "pais"
+    },
+    {
+      "clave": "E13",
+      "qid": "Q166121",
+      "nombre": "Copa Mundial de Fútbol de 1974",
+      "tipo": "hecho"
+    },
+    {
+      "clave": "E14",
+      "qid": "Q18756",
+      "nombre": "Copa de Europa (hoy Liga de Campeones)",
+      "tipo": "hecho"
+    },
+    {
+      "clave": "E15",
+      "qid": "Q40241",
+      "nombre": "Recopa de Europa",
+      "tipo": "hecho"
+    },
+    {
+      "clave": "E16",
+      "qid": "Q738761",
+      "nombre": "Fútbol total",
+      "tipo": "concepto"
+    },
+    {
+      "clave": "E17",
+      "qid": null,
+      "nombre": "Posesión del balón",
+      "tipo": "concepto"
+    },
+    {
+      "clave": "E18",
+      "qid": "Q932739",
+      "nombre": "La Masia",
+      "tipo": "organizacion"
+    },
+    {
+      "clave": "E19",
+      "qid": "Q166177",
+      "nombre": "Balón de Oro",
+      "tipo": "concepto"
+    },
+    {
+      "clave": "E20",
+      "qid": "Q308705",
+      "nombre": "France Football",
+      "tipo": "organizacion"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "E01",
+      "tipo": "nacio_en",
+      "destino": "E10",
+      "afirmacion": "A01"
+    },
+    {
+      "origen": "E01",
+      "tipo": "murio_en",
+      "destino": "E11",
+      "afirmacion": "A01"
+    },
+    {
+      "origen": "E01",
+      "tipo": "miembro_de",
+      "destino": "E05",
+      "afirmacion": "A12"
+    },
+    {
+      "origen": "E01",
+      "tipo": "miembro_de",
+      "destino": "E06",
+      "afirmacion": "A06"
+    },
+    {
+      "origen": "E01",
+      "tipo": "miembro_de",
+      "destino": "E07",
+      "afirmacion": "A15"
+    },
+    {
+      "origen": "E01",
+      "tipo": "miembro_de",
+      "destino": "E08",
+      "afirmacion": "A14"
+    },
+    {
+      "origen": "E01",
+      "tipo": "participo_en",
+      "destino": "E13",
+      "afirmacion": "A05"
+    },
+    {
+      "origen": "E01",
+      "tipo": "participo_en",
+      "destino": "E14",
+      "afirmacion": "A04"
+    },
+    {
+      "origen": "E01",
+      "tipo": "participo_en",
+      "destino": "E15",
+      "afirmacion": "A16"
+    },
+    {
+      "origen": "E01",
+      "tipo": "relacionado_con",
+      "destino": "E05",
+      "afirmacion": "A16"
+    },
+    {
+      "origen": "E01",
+      "tipo": "relacionado_con",
+      "destino": "E06",
+      "afirmacion": "A07"
+    },
+    {
+      "origen": "E01",
+      "tipo": "relacionado_con",
+      "destino": "E16",
+      "afirmacion": "A03"
+    },
+    {
+      "origen": "E01",
+      "tipo": "relacionado_con",
+      "destino": "E17",
+      "afirmacion": "A10"
+    },
+    {
+      "origen": "E01",
+      "tipo": "relacionado_con",
+      "destino": "E19",
+      "afirmacion": "A13"
+    },
+    {
+      "origen": "E09",
+      "tipo": "fundado_por",
+      "destino": "E01",
+      "afirmacion": "A22"
+    },
+    {
+      "origen": "E16",
+      "tipo": "creado_por",
+      "destino": "E02",
+      "afirmacion": "A03"
+    },
+    {
+      "origen": "E03",
+      "tipo": "miembro_de",
+      "destino": "E06",
+      "afirmacion": "A19"
+    },
+    {
+      "origen": "E03",
+      "tipo": "relacionado_con",
+      "destino": "E06",
+      "afirmacion": "A20"
+    },
+    {
+      "origen": "E03",
+      "tipo": "relacionado_con",
+      "destino": "E01",
+      "afirmacion": "A19"
+    },
+    {
+      "origen": "E04",
+      "tipo": "participo_en",
+      "destino": "E14",
+      "afirmacion": "A09"
+    },
+    {
+      "origen": "E05",
+      "tipo": "participo_en",
+      "destino": "E14",
+      "afirmacion": "A04"
+    },
+    {
+      "origen": "E05",
+      "tipo": "relacionado_con",
+      "destino": "E16",
+      "afirmacion": "A03"
+    },
+    {
+      "origen": "E06",
+      "tipo": "participo_en",
+      "destino": "E14",
+      "afirmacion": "A09"
+    },
+    {
+      "origen": "E06",
+      "tipo": "participo_en",
+      "destino": "E15",
+      "afirmacion": "A17"
+    },
+    {
+      "origen": "E18",
+      "tipo": "forma_parte_de",
+      "destino": "E06",
+      "afirmacion": "A26"
+    },
+    {
+      "origen": "E08",
+      "tipo": "participo_en",
+      "destino": "E13",
+      "afirmacion": "A05"
+    },
+    {
+      "origen": "E12",
+      "tipo": "participo_en",
+      "destino": "E13",
+      "afirmacion": "A05"
+    },
+    {
+      "origen": "E19",
+      "tipo": "creado_por",
+      "destino": "E20",
+      "afirmacion": "A24"
+    }
+  ],
+  "conexiones": []
+}

@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-30-johan-cruyff",
+  "numero": 5,
+  "fecha": "2026-12-30",
+  "catalogo_id": "europa-deporte-003",
+  "titulo": "Johan Cruyff",
+  "pregunta": "¿Qué idea del fútbol defendió Cruyff?",
+  "qid": "Q17163",
+  "ambito": "europa",
+  "categoria": "deporte",
+  "prob_ambito": 0.346535,
+  "prob_categoria": 0.131148,
+  "semilla": 254689293045826,
+  "version_pesos": "2f809cfb"
+}
