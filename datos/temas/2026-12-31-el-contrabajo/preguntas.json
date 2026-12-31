@@ -1,0 +1,123 @@
+{
+ "tema_id": "2026-12-31-el-contrabajo",
+ "preguntas": [
+  {
+   "id": "2026-12-31-P1",
+   "enunciado": "¿En qué postura se suele tocar el contrabajo?",
+   "opciones": [
+    "Sentado, sujetándolo en vertical entre las rodillas",
+    "De pie, con el instrumento apoyado en el suelo",
+    "De pie, sujetándolo bajo la barbilla",
+    "Sentado, con el instrumento sobre las piernas"
+   ],
+   "correcta": 1,
+   "explicacion": "El contrabajo se coloca en vertical, apoyado en el suelo, y lo normal es que el intérprete esté de pie. Sujetarlo bajo la barbilla puede tentar porque también se toca con arco, como otros instrumentos, pero el contrabajo va apoyado en el suelo.",
+   "dificultad": "facil",
+   "afirmaciones": [
+    "A02"
+   ],
+   "diapositiva": 4,
+   "caduca": false,
+   "retirada": false
+  },
+  {
+   "id": "2026-12-31-P2",
+   "enunciado": "En el jazz, ¿cómo se hacen sonar sobre todo las cuerdas del contrabajo?",
+   "opciones": [
+    "Frotándolas con un arco",
+    "Golpeándolas con unos macillos",
+    "Pellizcándolas con los dedos",
+    "Rasgueándolas con una púa"
+   ],
+   "correcta": 2,
+   "explicacion": "En el jazz se toca sobre todo pellizcando las cuerdas con los dedos, lo que se llama pizzicato. El arco puede tentar porque es la otra forma de tocar el contrabajo, la que consiste en frotar las cuerdas.",
+   "dificultad": "facil",
+   "afirmaciones": [
+    "A07",
+    "A27"
+   ],
+   "diapositiva": 7,
+   "caduca": false,
+   "retirada": false
+  },
+  {
+   "id": "2026-12-31-P3",
+   "enunciado": "Durante mucho tiempo, ¿cuál fue la tarea principal del contrabajo en la orquesta?",
+   "opciones": [
+    "Llevar la melodía principal por delante de los violines",
+    "Reforzar a los violonchelos, tocando más grave",
+    "Marcar el compás a los demás músicos con golpes en la madera",
+    "Acompañar a los cantantes cuando callaba el resto"
+   ],
+   "correcta": 1,
+   "explicacion": "Su tarea fue sobre todo doblar a los violonchelos, es decir, tocar lo mismo que ellos pero más grave. Llevar la melodía es lo contrario de ese papel de apoyo, del que fue saliendo con compositores como Beethoven y con los grandes solistas.",
+   "dificultad": "facil",
+   "afirmaciones": [
+    "A13"
+   ],
+   "diapositiva": 3,
+   "caduca": false,
+   "retirada": false
+  },
+  {
+   "id": "2026-12-31-P4",
+   "enunciado": "¿Cuántas cuerdas tiene normalmente un contrabajo actual?",
+   "opciones": [
+    "Cuatro",
+    "Siete",
+    "Nueve",
+    "Doce"
+   ],
+   "correcta": 0,
+   "explicacion": "Lo normal son cuatro cuerdas, aunque algunos contrabajos añaden una quinta para llegar más abajo. A lo largo de la historia el número varió entre tres y seis, así que las cifras mayores no corresponden al instrumento.",
+   "dificultad": "facil",
+   "afirmaciones": [
+    "A04",
+    "A05",
+    "A12"
+   ],
+   "diapositiva": 6,
+   "caduca": false,
+   "retirada": false
+  },
+  {
+   "id": "2026-12-31-P5",
+   "enunciado": "¿Qué contrabajista de la orquesta de Duke Ellington ayudó a que el contrabajo pudiera lucirse como solista en el jazz?",
+   "opciones": [
+    "Paul Chambers",
+    "Ray Brown",
+    "Ron Carter",
+    "Jimmy Blanton"
+   ],
+   "correcta": 3,
+   "explicacion": "Jimmy Blanton tocó con la orquesta de Duke Ellington desde 1939 y contribuyó a que el contrabajo dejara de ser solo acompañamiento. Ray Brown puede tentar por ser otro nombre conocido del contrabajo de jazz, pero el músico de la orquesta de Ellington al que se atribuye ese cambio es Blanton.",
+   "dificultad": "media",
+   "afirmaciones": [
+    "A21"
+   ],
+   "diapositiva": 10,
+   "caduca": false,
+   "retirada": false
+  },
+  {
+   "id": "2026-12-31-P6",
+   "enunciado": "Si un contrabajo toca las notas de su partitura, ¿cómo suenan respecto a lo que está escrito?",
+   "opciones": [
+    "Una cuarta más graves",
+    "Una octava más agudas",
+    "Una octava más graves",
+    "Una cuarta más agudas"
+   ],
+   "correcta": 2,
+   "explicacion": "El contrabajo suena una octava por debajo de las notas escritas en su partitura. La cuarta confunde porque es la distancia a la que se afinan sus cuerdas entre sí, no la diferencia entre lo escrito y lo que se oye.",
+   "dificultad": "dificil",
+   "afirmaciones": [
+    "A06",
+    "A04"
+   ],
+   "diapositiva": 6,
+   "caduca": false,
+   "retirada": false
+  }
+ ]
+}

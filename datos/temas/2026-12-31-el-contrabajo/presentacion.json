@@ -1,0 +1,451 @@
+{
+  "tema_id": "2026-12-31-el-contrabajo",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "El contrabajo",
+      "gancho": "Del fondo de la orquesta a tocar como protagonista",
+      "imagen": "I1",
+      "afirmaciones": [
+        "A01",
+        "A15",
+        "A20"
+      ],
+      "notas": ""
+    },
+    {
+      "tipo": "contexto",
+      "titulo": "El grande de las cuerdas",
+      "que_es": {
+        "texto": "Un instrumento de cuerda que se toca con arco, el más grande y grave de la orquesta.",
+        "afirmaciones": [
+          "A01"
+        ]
+      },
+      "donde_y_cuando": {
+        "texto": "Suena en la orquesta y, desde el siglo XX, tiene un papel muy importante en el jazz.",
+        "afirmaciones": [
+          "A01",
+          "A20"
+        ]
+      },
+      "por_que_importa": {
+        "texto": "En el jazz, junto con la batería, sostiene el ritmo.",
+        "afirmaciones": [
+          "A20"
+        ]
+      },
+      "afirmaciones": [
+        "A01",
+        "A20",
+        "A26"
+      ],
+      "notas": "El contrabajo es un cordófono, es decir, un instrumento cuyo sonido nace de la vibración de cuerdas tensas, como ocurre en la guitarra. Entre los instrumentos de arco de la orquesta es el más grande y el que suena más grave. Lo encontramos sobre todo en la orquesta y en el jazz, un tipo de música en el que se hizo muy importante durante el siglo XX."
+    },
+    {
+      "tipo": "idea_clave",
+      "titulo": "De apoyar a otros a tener voz propia",
+      "frases": [
+        {
+          "texto": "Durante mucho tiempo repitió, más grave, lo que tocaban los violonchelos.",
+          "afirmaciones": [
+            "A13"
+          ]
+        },
+        {
+          "texto": "Compositores como Beethoven y algunos intérpretes le dieron un papel propio.",
+          "afirmaciones": [
+            "A14",
+            "A15"
+          ]
+        },
+        {
+          "texto": "En el jazz pasó de acompañar a poder lucirse como solista.",
+          "afirmaciones": [
+            "A21"
+          ]
+        }
+      ],
+      "afirmaciones": [
+        "A13",
+        "A14",
+        "A15",
+        "A20",
+        "A21"
+      ],
+      "notas": "Esta es la respuesta corta. Durante mucho tiempo, en la orquesta, su tarea principal fue reforzar a los violonchelos, otros instrumentos de arco. Después algunos compositores e intérpretes le dieron un papel más destacado. Lo mismo pasó más tarde en el jazz. Antes de ver ese camino conviene conocer el instrumento y cómo suena."
+    },
+    {
+      "tipo": "imagen_comentada",
+      "titulo": "Es el gigante de los instrumentos de arco",
+      "imagen": "I4",
+      "llamadas": [
+        {
+          "x": 0.58,
+          "y": 0.1,
+          "texto": "Mide aproximadamente entre 1,80 y 2 metros.",
+          "afirmaciones": [
+            "A03"
+          ]
+        },
+        {
+          "x": 0.3,
+          "y": 0.4,
+          "texto": "Quien lo toca suele estar de pie.",
+          "afirmaciones": [
+            "A02"
+          ]
+        },
+        {
+          "x": 0.7,
+          "y": 0.88,
+          "texto": "Se apoya en el suelo, en vertical.",
+          "afirmaciones": [
+            "A02"
+          ]
+        }
+      ],
+      "afirmaciones": [
+        "A01",
+        "A02",
+        "A03"
+      ],
+      "notas": "El contrabajo se toca en posición vertical, apoyado en el suelo, y lo normal es que el intérprete esté de pie. Su altura ronda entre 1,80 y 2 metros: las enciclopedias dan 1,80, 1,95 o unos 2 metros. Entre los instrumentos de arco de la orquesta, es el mayor y el de sonido más grave. En la fotografía aparece con Giovanni Bottesini, un músico que conoceremos más adelante."
+    },
+    {
+      "tipo": "imagen_comentada",
+      "titulo": "El sonido nace en las cuerdas",
+      "imagen": "I2",
+      "llamadas": [
+        {
+          "x": 0.53,
+          "y": 0.14,
+          "texto": "Las cuerdas vibran y producen el sonido.",
+          "afirmaciones": [
+            "A26"
+          ]
+        },
+        {
+          "x": 0.33,
+          "y": 0.52,
+          "texto": "El arco, con crines de caballo, las frota.",
+          "afirmaciones": [
+            "A28"
+          ]
+        },
+        {
+          "x": 0.68,
+          "y": 0.82,
+          "texto": "Dentro, el alma, un cilindro de madera, transmite la vibración.",
+          "afirmaciones": [
+            "A09"
+          ]
+        }
+      ],
+      "afirmaciones": [
+        "A09",
+        "A26",
+        "A28"
+      ],
+      "notas": "Un cordófono suena porque sus cuerdas tensas vibran, y el contrabajo es uno de ellos. Para moverlas se usa el arco, una vara con una cinta de crines de caballo tensadas que las frota. Dentro hay además una pieza que no se ve desde fuera, el alma: un pequeño cilindro de madera colocado entre la tapa delantera y el fondo, que transmite la vibración y refuerza la tapa."
+    },
+    {
+      "tipo": "cifras",
+      "titulo": "Sus notas suenan más bajas de lo escrito",
+      "cifras": [
+        {
+          "valor": "4",
+          "unidad": "cuerdas",
+          "contexto": "Lo normal: mi, la, re y sol, de la más grave a la más aguda.",
+          "afirmaciones": [
+            "A04"
+          ]
+        },
+        {
+          "valor": "5",
+          "unidad": "cuerdas",
+          "contexto": "Algunos añaden una, que suele llegar hasta un do más grave.",
+          "afirmaciones": [
+            "A05"
+          ]
+        },
+        {
+          "valor": "1",
+          "unidad": "octava",
+          "contexto": "Lo que baja el sonido respecto a la partitura, el papel con las notas.",
+          "destacado": true,
+          "afirmaciones": [
+            "A06"
+          ]
+        }
+      ],
+      "afirmaciones": [
+        "A04",
+        "A05",
+        "A06",
+        "A29",
+        "A30"
+      ],
+      "notas": "Quien toca lee unas notas, pero el instrumento suena una octava más grave. La octava es la distancia entre una nota y la siguiente del mismo nombre, como de un do al do siguiente. Las cuerdas se afinan por cuartas: cada salto abarca cuatro notas contando la primera y la última, como de mi a la. Algunos modelos añaden una quinta cuerda para bajar todavía más."
+    },
+    {
+      "tipo": "comparativa",
+      "titulo": "Se puede frotar o pellizcar",
+      "columnas": [
+        "Con arco",
+        "Con los dedos"
+      ],
+      "filas": [
+        {
+          "criterio": "Qué se hace",
+          "valores": [
+            "Las cuerdas se frotan",
+            "Las cuerdas se pellizcan"
+          ],
+          "afirmaciones": [
+            "A07"
+          ]
+        },
+        {
+          "criterio": "Con qué",
+          "valores": [
+            "Arco francés o arco alemán",
+            "Los dedos, sin arco"
+          ],
+          "afirmaciones": [
+            "A08",
+            "A27"
+          ]
+        },
+        {
+          "criterio": "Para saber más",
+          "valores": [
+            "El arco es una vara con crines de caballo",
+            "Se llama pizzicato y es lo más usado en el jazz"
+          ],
+          "afirmaciones": [
+            "A28",
+            "A07",
+            "A27"
+          ]
+        }
+      ],
+      "afirmaciones": [
+        "A07",
+        "A08",
+        "A27",
+        "A28"
+      ],
+      "notas": "Las mismas cuerdas admiten dos maneras de tocar. Con el arco se frotan. Con los dedos se pellizcan, y eso se llama pizzicato. En el jazz se usa sobre todo esta segunda forma. Quienes tocan con arco utilizan dos tipos: el francés y el alemán, también llamado Simandl. Esta doble posibilidad explica que el mismo instrumento pueda sonar de modos muy distintos según la música."
+    },
+    {
+      "tipo": "proceso",
+      "titulo": "Tardó en tomar su forma actual",
+      "pasos": [
+        {
+          "texto": "Se considera que viene del violone, un instrumento grave de las violas.",
+          "afirmaciones": [
+            "A10"
+          ]
+        },
+        {
+          "texto": "De él conservó parte de la estructura.",
+          "afirmaciones": [
+            "A10"
+          ]
+        },
+        {
+          "texto": "Llegó a tener entre tres y seis cuerdas.",
+          "afirmaciones": [
+            "A12"
+          ]
+        },
+        {
+          "texto": "Al final se impusieron, sobre todo, las cuatro cuerdas.",
+          "destacado": true,
+          "afirmaciones": [
+            "A12"
+          ]
+        }
+      ],
+      "afirmaciones": [
+        "A10",
+        "A11",
+        "A12",
+        "A23",
+        "A24",
+        "A25"
+      ],
+      "notas": "La historia del contrabajo tiene zonas oscuras. Las fuentes no coinciden en cuándo apareció: unas lo sitúan en el siglo XVI y otras hacia finales del XVII. Se le suele incluir en la familia del violín, pero mezcla rasgos de violines y violas. En España fue ocupando el lugar del violón, un instrumento grave de arco usado al menos desde el siglo XVI."
+    },
+    {
+      "tipo": "fichas",
+      "titulo": "Dos italianos lo pusieron delante",
+      "fichas": [
+        {
+          "nombre": "Domenico Dragonetti",
+          "texto": "Veneciano, vivió en Londres desde 1794 y ayudó a convertir el contrabajo en solista.",
+          "imagen": "I3",
+          "afirmaciones": [
+            "A15"
+          ]
+        },
+        {
+          "nombre": "Giovanni Bottesini",
+          "texto": "Célebre virtuoso, escribió un método para aprender a tocarlo y obras para lucirlo.",
+          "imagen": "I4",
+          "afirmaciones": [
+            "A17",
+            "A18"
+          ]
+        }
+      ],
+      "afirmaciones": [
+        "A15",
+        "A16",
+        "A17",
+        "A18",
+        "A19"
+      ],
+      "notas": "En la orquesta, el contrabajo solía quedar en segundo plano. Estos dos músicos demostraron que también podía ser solista, es decir, llevar la parte principal. Domenico Dragonetti trató a los compositores Haydn y Beethoven. Giovanni Bottesini, nacido más tarde, fue además compositor y director de orquesta: en 1871 dirigió en El Cairo el estreno de Aida, una ópera de Verdi."
+    },
+    {
+      "tipo": "comparativa",
+      "titulo": "Ganó voz en la orquesta y en el jazz",
+      "columnas": [
+        "En la orquesta",
+        "En el jazz"
+      ],
+      "filas": [
+        {
+          "criterio": "Papel de apoyo",
+          "valores": [
+            "Doblar a los violonchelos, tocando más grave",
+            "Sostener el ritmo junto a la batería"
+          ],
+          "afirmaciones": [
+            "A13",
+            "A20"
+          ]
+        },
+        {
+          "criterio": "Quién ayudó a cambiarlo",
+          "valores": [
+            "Beethoven, Dragonetti y Bottesini",
+            "El estadounidense Jimmy Blanton"
+          ],
+          "afirmaciones": [
+            "A14",
+            "A15",
+            "A17",
+            "A18",
+            "A21"
+          ]
+        },
+        {
+          "criterio": "Qué ganó",
+          "valores": [
+            "Un papel propio y obras para lucirse",
+            "Poder lucirse como solista"
+          ],
+          "afirmaciones": [
+            "A14",
+            "A18",
+            "A21"
+          ]
+        }
+      ],
+      "afirmaciones": [
+        "A13",
+        "A14",
+        "A15",
+        "A20",
+        "A21",
+        "A22"
+      ],
+      "notas": "Aquí se ve el recorrido completo. En la orquesta, doblar a los violonchelos significaba tocar lo mismo que ellos, pero una octava más grave. Beethoven fue uno de los compositores que le dieron un papel propio. En el jazz del siglo XX se volvió muy importante, y Jimmy Blanton tocó desde 1939 en la orquesta de Duke Ellington. Más tarde, el bajo eléctrico ocupó su puesto en buena parte de la música popular."
+    },
+    {
+      "tipo": "resumen",
+      "titulo": "Cinco cosas para recordar",
+      "puntos": [
+        {
+          "texto": "Es el instrumento de arco más grande y grave de la orquesta.",
+          "afirmaciones": [
+            "A01"
+          ]
+        },
+        {
+          "texto": "Suena una octava más grave de lo que indica su partitura.",
+          "afirmaciones": [
+            "A06"
+          ]
+        },
+        {
+          "texto": "Se frota con arco o se pellizca con los dedos.",
+          "afirmaciones": [
+            "A07"
+          ]
+        },
+        {
+          "texto": "Pasó de doblar a los violonchelos a tener solistas como Dragonetti y Bottesini.",
+          "afirmaciones": [
+            "A13",
+            "A15",
+            "A17"
+          ]
+        },
+        {
+          "texto": "En el jazz, Blanton ayudó a que pudiera lucirse solo.",
+          "afirmaciones": [
+            "A21"
+          ]
+        }
+      ],
+      "afirmaciones": [
+        "A01",
+        "A06",
+        "A07",
+        "A13",
+        "A15",
+        "A17",
+        "A21"
+      ],
+      "notas": "El contrabajo empezó muchas veces como apoyo de otros, y con el tiempo aprendió a brillar solo. Sigue siendo el gigante grave de los instrumentos de arco de la orquesta. La próxima vez que escuches una orquesta o un grupo de jazz, busca el sonido más bajo: fíjate si acompaña a los demás o si toma la palabra."
+    }
+  ],
+  "imagenes": [
+    {
+      "clave": "I1",
+      "archivo": "medios/i1.jpg",
+      "alt": "Contrabajista tocando en un concierto, visto a través de un arpa",
+      "autor": "Violinistman",
+      "licencia": "CC BY 4.0",
+      "enlace": "https://commons.wikimedia.org/wiki/File:Classical_concert_doublebass_player_framing_by_harp_2026.jpg"
+    },
+    {
+      "clave": "I2",
+      "archivo": "medios/i2.jpg",
+      "alt": "Arco frotando las cuerdas de un contrabajo",
+      "autor": "Michael Coghlan from Adelaide, Australia",
+      "licencia": "CC BY-SA 2.0",
+      "enlace": "https://commons.wikimedia.org/wiki/File:Bowing_a_Double_Bass_(25750970570).jpg"
+    },
+    {
+      "clave": "I3",
+      "archivo": "medios/i3.jpg",
+      "alt": "Retrato en acuarela de Domenico Dragonetti con su contrabajo",
+      "autor": "George Richmond (1809-96)",
+      "licencia": "Dominio público",
+      "enlace": "https://commons.wikimedia.org/wiki/File:Domenico_Dragonetti_by_George_Richmond.png"
+    },
+    {
+      "clave": "I4",
+      "archivo": "medios/i4.jpg",
+      "alt": "Fotografía de Giovanni Bottesini junto a su contrabajo",
+      "autor": "Autor desconocido",
+      "licencia": "Dominio público",
+      "enlace": "https://commons.wikimedia.org/wiki/File:BottesiniTestore.jpg"
+    }
+  ]
+}

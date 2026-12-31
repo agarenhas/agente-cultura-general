@@ -1,0 +1,882 @@
+{
+  "tema_id": "2026-12-31-el-contrabajo",
+  "pregunta_guia": "¿Cómo pasó el contrabajo de reforzar a otros desde el fondo de la orquesta a tener voz propia?",
+  "polemico": false,
+  "afirmaciones": [
+    {
+      "id": "A01",
+      "texto": "El contrabajo es un instrumento de cuerda que se toca con arco y es el más grande y el de sonido más grave de los instrumentos de arco de la orquesta.",
+      "tipo": "hecho",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/violini-e-altri-strumenti-ad-arco_(Enciclopedia-dei-ragazzi)/",
+          "titulo": "Violini e altri strumenti ad arco",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "El contrabajo es el instrumento de arco más grande y grave; se toca vertical, apoyado en el suelo."
+        },
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/contrabaix",
+          "titulo": "Contrabaix (Gran Enciclopèdia Catalana)",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Instrumento de cuerda, el más grande y grave de la familia del violín."
+        },
+        {
+          "url": "https://blog.oup.com/2015/05/double-bass/",
+          "titulo": "All about that double bass (OUPblog)",
+          "editor": "Oxford University Press",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Es el instrumento de arco más grande y grave de la orquesta sinfónica moderna."
+        }
+      ]
+    },
+    {
+      "id": "A02",
+      "texto": "El contrabajo se toca en posición vertical, apoyado en el suelo sobre una pica o puntal, y es tan alto que el intérprete suele tocar de pie.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-de-la-musica/contrabaix-0",
+          "titulo": "Contrabaix (Gran Enciclopèdia de la Música)",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Mide unos dos metros, se toca de pie y se apoya en una pica telescópica."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/violini-e-altri-strumenti-ad-arco_(Enciclopedia-dei-ragazzi)/",
+          "titulo": "Violini e altri strumenti ad arco",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Como el violonchelo, se toca en posición vertical y apoyado en el suelo."
+        }
+      ]
+    },
+    {
+      "id": "A03",
+      "texto": "Un contrabajo mide aproximadamente entre 1,80 y 2 metros de alto; las enciclopedias dan 1,80, 1,95 o unos 2 metros, porque la forma y el tamaño varían.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/contrabbasso/",
+          "titulo": "Contrabbasso (Enciclopedia on line)",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Instrumento de unos 1,80 metros de altura."
+        },
+        {
+          "url": "https://www.larousse.fr/encyclopedie/musdico/contrebasse/166969",
+          "titulo": "Contrebasse (Dictionnaire de la musique)",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Mide alrededor de 1,95 metros; existe un modelo pequeño de unos 1,60."
+        },
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-de-la-musica/contrabaix-0",
+          "titulo": "Contrabaix (Gran Enciclopèdia de la Música)",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Mide unos dos metros de altura."
+        }
+      ]
+    },
+    {
+      "id": "A04",
+      "texto": "El contrabajo actual tiene normalmente cuatro cuerdas, afinadas por cuartas: de la más grave a la más aguda, mi, la, re y sol.",
+      "tipo": "hecho",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/contrabaix",
+          "titulo": "Contrabaix (Gran Enciclopèdia Catalana)",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Hoy tiene cuatro cuerdas, afinadas del grave al agudo en mi, la, re y sol."
+        },
+        {
+          "url": "https://www.larousse.fr/encyclopedie/musdico/contrebasse/166969",
+          "titulo": "Contrebasse (Dictionnaire de la musique)",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Hoy suele tener cuatro cuerdas: de aguda a grave, sol, re, la y mi."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/contrabbasso/",
+          "titulo": "Contrabbasso (Enciclopedia on line)",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Tiene cuatro o cinco cuerdas afinadas por cuartas."
+        }
+      ]
+    },
+    {
+      "id": "A05",
+      "texto": "Algunos contrabajos tienen una quinta cuerda, que suele ampliar el registro grave hasta un do.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-de-la-musica/contrabaix-0",
+          "titulo": "Contrabaix (Gran Enciclopèdia de la Música)",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Los de cinco cuerdas añaden un do grave por debajo del mi."
+        },
+        {
+          "url": "https://www.larousse.fr/encyclopedie/musdico/contrebasse/166969",
+          "titulo": "Contrebasse (Dictionnaire de la musique)",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Algunos tienen quinta cuerda, un do grave o un do agudo sobre el sol."
+        }
+      ]
+    },
+    {
+      "id": "A06",
+      "texto": "El contrabajo suena una octava más grave de lo que indican las notas escritas en su partitura.",
+      "tipo": "hecho",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/contrabbasso/",
+          "titulo": "Contrabbasso (Enciclopedia on line)",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Es instrumento transpositor: el sonido resulta una octava por debajo de lo escrito."
+        },
+        {
+          "url": "https://www.larousse.fr/encyclopedie/musdico/contrebasse/166969",
+          "titulo": "Contrebasse (Dictionnaire de la musique)",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Los sonidos reales están una octava por debajo de las notas escritas."
+        },
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/contrabaix",
+          "titulo": "Contrabaix (Gran Enciclopèdia Catalana)",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Se escribe en clave de fa, como el violonchelo, pero suena una octava más grave."
+        }
+      ]
+    },
+    {
+      "id": "A07",
+      "texto": "Las cuerdas del contrabajo pueden frotarse con el arco o pellizcarse con los dedos (pizzicato); en el jazz se toca sobre todo de la segunda manera.",
+      "tipo": "hecho",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/contrabbasso/",
+          "titulo": "Contrabbasso (Enciclopedia on line)",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "En el jazz del siglo XX se usó mucho, sin arco y pellizcando las cuerdas con los dedos."
+        },
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-de-la-musica/contrabaix-0",
+          "titulo": "Contrabaix (Gran Enciclopèdia de la Música)",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "En jazz y música ligera se toca principalmente en pizzicato."
+        },
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/contrabaix",
+          "titulo": "Contrabaix (Gran Enciclopèdia Catalana)",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "En jazz y música ligera suele tocarse en pizzicato."
+        }
+      ]
+    },
+    {
+      "id": "A08",
+      "texto": "Los contrabajistas usan dos tipos de arco: el francés, que se sujeta por encima como el del violín, y el alemán o Simandl, que se sujeta con la palma hacia arriba.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-de-la-musica/contrabaix-0",
+          "titulo": "Contrabaix (Gran Enciclopèdia de la Música)",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Describe el arco francés, sujetado por encima, y el Simandl o alemán, sujetado con la palma hacia arriba."
+        },
+        {
+          "url": "https://blog.oup.com/2015/05/double-bass/",
+          "titulo": "All about that double bass (OUPblog)",
+          "editor": "Oxford University Press",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Se usan dos tipos de arco: el francés y el alemán, llamado Simandl o Butler."
+        }
+      ]
+    },
+    {
+      "id": "A09",
+      "texto": "Dentro del contrabajo hay una pequeña pieza cilíndrica de madera, el alma, colocada entre la tapa delantera y el fondo, que transmite la vibración y refuerza la caja.",
+      "tipo": "definicion",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/musdico/%C3%A2me/165819",
+          "titulo": "Âme (Dictionnaire de la musique)",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "En los instrumentos de arco, cilindro de abeto entre tapa y fondo que refuerza la tapa y transmite vibraciones."
+        },
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-de-la-musica/contrabaix-0",
+          "titulo": "Contrabaix (Gran Enciclopèdia de la Música)",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "El alma es un cilindro de madera de un centímetro situado entre el fondo y la tapa."
+        }
+      ]
+    },
+    {
+      "id": "A10",
+      "texto": "El contrabajo desciende del violone, un instrumento grave de la familia de las violas, del que conservó parte de la estructura.",
+      "tipo": "hecho",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/contrabbasso_(Enciclopedia-Italiana)/",
+          "titulo": "Contrabbasso (Enciclopedia Italiana)",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Deriva de las violas graves o violones, de las que conserva parte de la estructura y la silueta."
+        },
+        {
+          "url": "https://www.larousse.fr/encyclopedie/musdico/contrebasse/166969",
+          "titulo": "Contrebasse (Dictionnaire de la musique)",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Procede del violone, el contrabajo de la familia de las violas."
+        },
+        {
+          "url": "https://www.treccani.it/vocabolario/violone/",
+          "titulo": "Violone (Vocabolario)",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Violone: instrumento antiguo de la familia de las violas, antepasado del contrabajo."
+        }
+      ]
+    },
+    {
+      "id": "A11",
+      "texto": "Las fuentes no coinciden en cuándo apareció el contrabajo: unas lo sitúan en el siglo XVI y otras hacia finales del siglo XVII.",
+      "tipo": "fecha",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-de-la-musica/contrabaix-0",
+          "titulo": "Contrabaix (Gran Enciclopèdia de la Música)",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Los primeros contrabajos son del siglo XVI; Agricola menciona en 1529 uno de seis cuerdas."
+        },
+        {
+          "url": "https://www.larousse.fr/encyclopedie/musdico/contrebasse/166969",
+          "titulo": "Contrebasse (Dictionnaire de la musique)",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Apareció en el sur de Alemania en la segunda mitad del siglo XVI y en Francia un siglo después."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/contrabbasso/",
+          "titulo": "Contrabbasso (Enciclopedia on line)",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Entró en uso hacia finales del siglo XVII, junto al violone, su antepasado directo."
+        }
+      ]
+    },
+    {
+      "id": "A12",
+      "texto": "El número de cuerdas del contrabajo ha variado mucho a lo largo de la historia, entre tres y seis, antes de estabilizarse sobre todo en cuatro.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/contrabaix",
+          "titulo": "Contrabaix (Gran Enciclopèdia Catalana)",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Tuvo de tres a seis cuerdas y hoy se ha estandarizado en cuatro."
+        },
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-de-la-musica/contrabaix-0",
+          "titulo": "Contrabaix (Gran Enciclopèdia de la Música)",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Se documentan modelos de seis, cinco, cuatro y tres cuerdas según época y país."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/contrabbasso_(Enciclopedia-Italiana)/",
+          "titulo": "Contrabbasso (Enciclopedia Italiana)",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Se pasó a instrumentos de tres o cuatro cuerdas; hoy predominan las cuatro."
+        }
+      ]
+    },
+    {
+      "id": "A13",
+      "texto": "Durante mucho tiempo la tarea principal del contrabajo en la orquesta fue doblar a los violonchelos, es decir, tocar lo mismo que ellos pero una octava más grave.",
+      "tipo": "hecho",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/musdico/contrebasse/166969",
+          "titulo": "Contrebasse (Dictionnaire de la musique)",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "En las orquestas de teatro desde finales del XVII servía sobre todo para doblar los violonchelos a la octava inferior."
+        },
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/contrabaix",
+          "titulo": "Contrabaix (Gran Enciclopèdia Catalana)",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Entró en la orquesta de ópera y a menudo se limitaba a doblar los violonchelos."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/contrabbasso_(Enciclopedia-Italiana)/",
+          "titulo": "Contrabbasso (Enciclopedia Italiana)",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "En la ópera del XVIII solía doblar a los violonchelos una octava por debajo."
+        }
+      ]
+    },
+    {
+      "id": "A14",
+      "texto": "Beethoven fue uno de los compositores que dio al contrabajo un papel propio y más expresivo, más allá de reforzar el bajo.",
+      "tipo": "interpretacion",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/musdico/contrebasse/166969",
+          "titulo": "Contrebasse (Dictionnaire de la musique)",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Beethoven le confió partes más importantes y expresivas."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/contrabbasso_(Enciclopedia-Italiana)/",
+          "titulo": "Contrabbasso (Enciclopedia Italiana)",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Beethoven le dio identidad propia en la Tercera, la Quinta y la Novena sinfonías."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/contrabbasso/",
+          "titulo": "Contrabbasso (Enciclopedia on line)",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Se liberó de su función de refuerzo gracias a Mozart, Boccherini y Beethoven."
+        }
+      ]
+    },
+    {
+      "id": "A15",
+      "texto": "El italiano Domenico Dragonetti (1763-1846), nacido en Venecia y afincado en Londres desde 1794, fue un gran virtuoso que ayudó a convertir el contrabajo en instrumento solista.",
+      "tipo": "hecho",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/domenico-carlo-maria-dragonetti_(Dizionario-Biografico)/",
+          "titulo": "Dragonetti, Domenico (Dizionario Biografico degli Italiani)",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Nacido en Venecia en 1763, se estableció en Londres en 1794 y murió allí en 1846."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/contrabbasso_(Enciclopedia-Italiana)/",
+          "titulo": "Contrabbasso (Enciclopedia Italiana)",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Dragonetti, establecido en Londres en 1794, fue decisivo para la técnica solista del contrabajo."
+        },
+        {
+          "url": "https://www.larousse.fr/encyclopedie/musdico/contrebasse/166969",
+          "titulo": "Contrebasse (Dictionnaire de la musique)",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Dragonetti (1763-1846) demostró sus posibilidades y ayudó a emanciparlo como solista."
+        },
+        {
+          "url": "https://global.oup.com/academic/product/domenico-dragonetti-in-england-1794-1846-9780198165910",
+          "titulo": "Domenico Dragonetti in England (1794-1846)",
+          "editor": "Oxford University Press",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Dragonetti (1763-1846), célebre contrabajista, dominó la vida musical inglesa durante más de medio siglo."
+        }
+      ]
+    },
+    {
+      "id": "A16",
+      "texto": "Dragonetti trató a Haydn y a Beethoven, los dos grandes compositores de su época.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/domenico-carlo-maria-dragonetti_(Dizionario-Biografico)/",
+          "titulo": "Dragonetti, Domenico (Dizionario Biografico degli Italiani)",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Conoció a Haydn en Londres en 1795 y a Beethoven en Viena en 1798, de quien fue amigo."
+        },
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-de-la-musica/contrabaix-0",
+          "titulo": "Contrabaix (Gran Enciclopèdia de la Música)",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Fue amigo de Haydn, Beethoven, Liszt y Rossini."
+        }
+      ]
+    },
+    {
+      "id": "A17",
+      "texto": "Giovanni Bottesini (1821-1889), italiano, contrabajista, compositor y director de orquesta, fue un virtuoso tan célebre que lo llamaron el Paganini del contrabajo.",
+      "tipo": "hecho",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-bottesini_(Dizionario-Biografico)/",
+          "titulo": "Bottesini, Giovanni (Dizionario Biografico degli Italiani)",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Nacido en Crema en 1821 y muerto en Parma en 1889, apodado el Paganini del contrabajo."
+        },
+        {
+          "url": "https://www.larousse.fr/encyclopedie/musdico/Giovanni_Bottesini/166376",
+          "titulo": "Giovanni Bottesini (Dictionnaire de la musique)",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Contrabajista, compositor y director italiano, apodado el Paganini del contrabajo."
+        }
+      ]
+    },
+    {
+      "id": "A18",
+      "texto": "Bottesini escribió un método para aprender a tocar el contrabajo y obras para lucir el instrumento como solista.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/musdico/Giovanni_Bottesini/166376",
+          "titulo": "Giovanni Bottesini (Dictionnaire de la musique)",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Escribió un método completo para contrabajo, un concierto, un gran dúo concertante y una tarantela."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-bottesini_(Dizionario-Biografico)/",
+          "titulo": "Bottesini, Giovanni (Dizionario Biografico degli Italiani)",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Sus recursos quedaron recogidos en su Método completo para contrabajo, reimpreso y usado en conservatorios."
+        }
+      ]
+    },
+    {
+      "id": "A19",
+      "texto": "Bottesini, además de contrabajista, dirigió en 1871 en El Cairo el estreno de la ópera Aida, de Verdi.",
+      "tipo": "fecha",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-bottesini_(Dizionario-Biografico)/",
+          "titulo": "Bottesini, Giovanni (Dizionario Biografico degli Italiani)",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "El 24 de diciembre de 1871 dirigió en El Cairo la primera representación de Aida."
+        },
+        {
+          "url": "https://www.larousse.fr/encyclopedie/musdico/Giovanni_Bottesini/166376",
+          "titulo": "Giovanni Bottesini (Dictionnaire de la musique)",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Dirigió el estreno de Aida de Verdi en El Cairo."
+        }
+      ]
+    },
+    {
+      "id": "A20",
+      "texto": "En el siglo XX el contrabajo se convirtió en un instrumento muy importante del jazz, donde junto con la batería sostiene el ritmo.",
+      "tipo": "hecho",
+      "nucleo": true,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/contrabaix",
+          "titulo": "Contrabaix (Gran Enciclopèdia Catalana)",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "En jazz, con la batería, proporciona el soporte rítmico esencial en grupos y orquestas."
+        },
+        {
+          "url": "https://www.larousse.fr/encyclopedie/musdico/contrebasse/166969",
+          "titulo": "Contrebasse (Dictionnaire de la musique)",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Siempre ha tenido un papel importante en el jazz."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/contrabbasso/",
+          "titulo": "Contrabbasso (Enciclopedia on line)",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "En el siglo XX encontró amplio uso en el jazz."
+        }
+      ]
+    },
+    {
+      "id": "A21",
+      "texto": "El estadounidense Jimmy Blanton, que tocó con la orquesta de Duke Ellington desde 1939, contribuyó a que el contrabajo dejara de ser solo acompañamiento y pudiera lucirse como solista en el jazz.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.larousse.fr/archives/grande-encyclopedie/page/3632",
+          "titulo": "Grande Encyclopédie Larousse: contrebassistes de jazz",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Con Ellington (1939-1941), Blanton sacó al contrabajo del mero acompañamiento con solos melódicos."
+        },
+        {
+          "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Blanton-Webster-Era-Recordings_Bower.pdf",
+          "titulo": "Blanton-Webster Era Recordings (National Recording Registry)",
+          "editor": "Library of Congress",
+          "nivel": 1,
+          "consultada": "2026-12-31",
+          "apoyo": "En 1940 la banda de Ellington grabó Jack the Bear, pieza de lucimiento para el contrabajista Blanton."
+        }
+      ]
+    },
+    {
+      "id": "A22",
+      "texto": "En buena parte de la música popular, el bajo eléctrico ha ocupado el puesto que tenía el contrabajo.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-de-la-musica/contrabaix-0",
+          "titulo": "Contrabaix (Gran Enciclopèdia de la Música)",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "En la música popular moderna el bajo eléctrico ha sustituido en gran medida al contrabajo."
+        },
+        {
+          "url": "https://blog.oup.com/2015/05/double-bass/",
+          "titulo": "All about that double bass (OUPblog)",
+          "editor": "Oxford University Press",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "El contrabajo era el bajo más usado en los años cincuenta, antes de extenderse el bajo eléctrico."
+        }
+      ]
+    },
+    {
+      "id": "A23",
+      "texto": "No es del todo exacto decir que el contrabajo es un violín gigante: aunque se le suele incluir en la familia del violín, desciende de las violas y mezcla rasgos de ambas familias.",
+      "tipo": "interpretacion",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/musdico/violone/170562",
+          "titulo": "Violone (Dictionnaire de la musique)",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "El violone evolucionó al contrabajo actual, más emparentado con las violas que con los violines."
+        },
+        {
+          "url": "https://blog.oup.com/2015/05/double-bass/",
+          "titulo": "All about that double bass (OUPblog)",
+          "editor": "Oxford University Press",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Es un híbrido, influido por la familia de las violas y por la del violín."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/contrabbasso_(Enciclopedia-Italiana)/",
+          "titulo": "Contrabbasso (Enciclopedia Italiana)",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Se desarrolló a partir de las violas graves."
+        }
+      ]
+    },
+    {
+      "id": "A24",
+      "texto": "En España el contrabajo fue ocupando el lugar del violón, un antiguo instrumento grave de arco, con el que llegó a convivir durante un tiempo.",
+      "tipo": "hecho",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=40155",
+          "titulo": "La escuela de contrabajo en España (X. C. Gándara, Revista de Musicología, 2000)",
+          "editor": "Dialnet",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "El contrabajo llegó a España con intérpretes italianos y sustituyó al violón como acompañante del violonchelo."
+        },
+        {
+          "url": "https://anuariomusical.revistas.csic.es/index.php/anuariomusical/article/download/155/156",
+          "titulo": "Estilo galante y sinfonías de Haydn en la catedral de Santiago (F. J. Garbayo, Anuario Musical 68, 2013)",
+          "editor": "CSIC",
+          "nivel": 1,
+          "consultada": "2026-12-31",
+          "apoyo": "En la catedral de Santiago había contrabajo desde los años 1770; los violones debieron convivir un tiempo con él."
+        }
+      ]
+    },
+    {
+      "id": "A25",
+      "texto": "El violón era un instrumento grave de arco que se usó en España al menos desde el siglo XVI y al que se considera un antecedente del contrabajo.",
+      "tipo": "definicion",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=40148",
+          "titulo": "El violón ibérico (X. C. Gándara, Revista de Musicología, 1999)",
+          "editor": "Dialnet",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Bajo de arco ibérico de los siglos XVII y XVIII, llegado a mediados del XVI; hipótesis: antecesor del contrabajo."
+        },
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-de-la-musica/violo",
+          "titulo": "Violó (Gran Enciclopèdia de la Música)",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Violó designa instrumentos graves de arco; en España se usaba violón, como en Diego Ortiz (1553)."
+        }
+      ]
+    },
+    {
+      "id": "A26",
+      "texto": "Un cordófono es un instrumento cuyo sonido nace de la vibración de cuerdas tensas, como la guitarra o el contrabajo.",
+      "tipo": "definicion",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.enciclopedia.cat/gran-enciclopedia-de-la-musica/cordofon",
+          "titulo": "Cordòfon (Gran Enciclopèdia de la Música)",
+          "editor": "Enciclopèdia Catalana",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Instrumento cuyo sonido procede de una o varias cuerdas en tensión."
+        },
+        {
+          "url": "https://www.treccani.it/vocabolario/cordofono/",
+          "titulo": "Cordofono (Vocabolario)",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Clase de instrumentos cuyo cuerpo vibrante son cuerdas."
+        }
+      ]
+    },
+    {
+      "id": "A27",
+      "texto": "El pizzicato es la forma de tocar un instrumento de arco pellizcando las cuerdas con los dedos en lugar de frotarlas con el arco.",
+      "tipo": "definicion",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/musdico/pizzicato/169601",
+          "titulo": "Pizzicato (Dictionnaire de la musique)",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "En instrumentos de cuerda frotada, pellizcar la cuerda con el dedo en vez de frotarla con el arco."
+        },
+        {
+          "url": "https://www.treccani.it/vocabolario/pizzicato/",
+          "titulo": "Pizzicato (Vocabolario)",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Hacer vibrar las cuerdas con la yema de los dedos en lugar del arco."
+        }
+      ]
+    },
+    {
+      "id": "A28",
+      "texto": "El arco es una vara con una cinta de crines de caballo tensadas que, al frotar las cuerdas, las hace vibrar.",
+      "tipo": "definicion",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/musdico/archet/165889",
+          "titulo": "Archet (Dictionnaire de la musique)",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Vara, normalmente de madera de pernambuco, con crines tensadas que ponen en vibración las cuerdas."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/violini-e-altri-strumenti-ad-arco_(Enciclopedia-dei-ragazzi)/",
+          "titulo": "Violini e altri strumenti ad arco",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Vara de madera con un haz de crines tensadas; al frotar las cuerdas las hace vibrar."
+        }
+      ]
+    },
+    {
+      "id": "A29",
+      "texto": "Una octava es la distancia entre una nota y la siguiente del mismo nombre, por ejemplo de un do al do siguiente.",
+      "tipo": "definicion",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/musdico/octave/169372",
+          "titulo": "Octave (Dictionnaire de la musique)",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Intervalo entre dos notas del mismo nombre y distinta altura."
+        },
+        {
+          "url": "https://www.treccani.it/vocabolario/ottava/",
+          "titulo": "Ottava (Vocabolario)",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Intervalo de ocho grados de la escala, como de do a do."
+        }
+      ]
+    },
+    {
+      "id": "A30",
+      "texto": "Una cuarta es la distancia que abarca cuatro notas de la escala contando la primera y la última, como de mi a la.",
+      "tipo": "definicion",
+      "nucleo": false,
+      "caduca": false,
+      "fuentes": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/musdico/quarte/169728",
+          "titulo": "Quarte (Dictionnaire de la musique)",
+          "editor": "Larousse",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Intervalo de cuatro grados de la escala, contando el de partida y el de llegada."
+        },
+        {
+          "url": "https://www.treccani.it/vocabolario/quarta/",
+          "titulo": "Quarta (Vocabolario)",
+          "editor": "Treccani",
+          "nivel": 2,
+          "consultada": "2026-12-31",
+          "apoyo": "Intervalo que comprende cuatro notas de la escala."
+        }
+      ]
+    }
+  ],
+  "posturas": [],
+  "dudas": [
+    "Britannica no se puede abrir (bloqueada al agente), y rtve.es tampoco.",
+    "dle.rae.es y rae.es/dhle respondieron 403: las definiciones usan Larousse, Treccani y Enciclopèdia Catalana.",
+    "metmuseum.org respondió 429: no se cita ningún instrumento conservado en el museo.",
+    "Fecha de aparición discrepante (siglo XVI frente a finales del XVII); recogida en A11.",
+    "Familia: Larousse (diccionario) y GEC lo ponen en la del violín; Larousse (violone) lo acerca a las violas; recogido en A23.",
+    "Jimmy Blanton: Larousse y la Library of Congress podrían discrepar en lugar y año de nacimiento; no se incluyen.",
+    "Conciertos de Bottesini en Barcelona (1863) y Madrid (1866): solo en Treccani, sin segunda fuente; fuera.",
+    "La llegada del contrabajo con músicos italianos solo consta en X. C. Gándara; fuera como afirmación propia.",
+    "A12: la cifra de cuerdas (tres a seis) resume modelos de distintas épocas según las fuentes."
+  ],
+  "dominios_que_faltan": []
+}

@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-31-el-contrabajo",
+  "numero": 6,
+  "fecha": "2026-12-31",
+  "catalogo_id": "global-musica_cine-001",
+  "titulo": "El contrabajo",
+  "pregunta": "¿Cómo suena y qué papel tiene el contrabajo?",
+  "qid": "Q80019",
+  "ambito": "global",
+  "categoria": "musica_cine",
+  "prob_ambito": 0.135,
+  "prob_categoria": 0.148454,
+  "semilla": 172784433566078,
+  "version_pesos": "2f809cfb"
+}
