@@ -34,6 +34,10 @@ TERCEROS = {
     "reveal/LICENSE": "reveal.js/LICENSE",
     "minisearch/minisearch.js": "minisearch/dist/umd/index.js",
     "minisearch/LICENSE": "minisearch/LICENSE.txt",
+    "three/three.module.js": "three/build/three.module.js",
+    "three/three.core.js": "three/build/three.core.js",
+    "three/OrbitControls.js": "three/examples/jsm/controls/OrbitControls.js",
+    "three/LICENSE": "three/LICENSE",
 }
 FUENTES = {
     "Archivo Variable": ("@fontsource-variable/archivo", "archivo"),

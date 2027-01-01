@@ -11,8 +11,6 @@ import numpy as np
 import pytest
 
 from cultura.construir.grafo_web import (
-    ALTO_LIENZO,
-    ANCHO_LIENZO,
     EntradaGrafo,
     TemaEnGrafo,
     colocar,
@@ -62,8 +60,9 @@ def test_disposicion_determinista_finita_y_dentro_del_radio() -> None:
     assert np.array_equal(a, b)
     assert np.isfinite(a).all()
     assert np.linalg.norm(a, axis=1).max() == pytest.approx(1.0)
-    assert disposicion_fuerzas(1, [], 7).tolist() == [[0.0, 0.0]]
-    assert disposicion_fuerzas(0, [], 7).shape == (0, 2)
+    assert a.shape == (6, 3)
+    assert disposicion_fuerzas(1, [], 7).tolist() == [[0.0, 0.0, 0.0]]
+    assert disposicion_fuerzas(0, [], 7, dimensiones=2).shape == (0, 2)
 
 
 def test_separar_aparta_los_puntos_pegados() -> None:
@@ -82,13 +81,19 @@ def test_colocar_deja_todo_dentro_del_lienzo() -> None:
     unido = unir_grafos(entradas)
     colocar(unido)
     for nodo in unido.nodos.values():
-        assert 0 <= nodo.x <= ANCHO_LIENZO and 0 <= nodo.y <= ALTO_LIENZO
+        if len(nodo.temas) == 1:  # dentro de la esfera de su tema
+            tema = unido.temas[nodo.temas[0]]
+            distancia = np.linalg.norm([nodo.x - tema.x, nodo.y - tema.y, nodo.z - tema.z])
+            assert distancia <= unido.radio_halo
     assert unido.radio_halo > 0
+    assert any(abs(n.z) > 1 for n in unido.nodos.values())  # de verdad en 3D
     assert len(unido.nodos["Q1"].temas) == 6
 
 
 def _distancia_minima_entre_temas(unido: object) -> float:
-    centros = np.array([[t.x, t.y] for t in unido.temas.values()])  # type: ignore[attr-defined]
+    # Los centros están en un plano (z = 0): de frente, tampoco se pisan al proyectarse.
+    centros = np.array([[t.x, t.y, t.z] for t in unido.temas.values()])  # type: ignore[attr-defined]
+    assert np.allclose(centros[:, 2], 0.0)
     distancias = np.linalg.norm(centros[:, None] - centros[None, :], axis=-1)
     np.fill_diagonal(distancias, np.inf)
     return float(distancias.min())
@@ -105,7 +110,7 @@ def test_los_temas_no_se_pisan_aunque_compartan_una_entidad() -> None:
         entradas.append(entrada(f"t{t}", grafo(f"t{t}", entidades, relaciones), {"A01": "x"}))
     unido = unir_grafos(entradas)
     colocar(unido)
-    # En el lienzo, dos círculos de radio radio_halo no se tocan.
+    # Dos esferas de radio radio_halo no se tocan.
     assert _distancia_minima_entre_temas(unido) > 2 * unido.radio_halo
 
 
@@ -122,7 +127,7 @@ def test_escala_a_muchos_temas() -> None:
     colocar(unido)
     assert time.perf_counter() - inicio < 120
     assert _distancia_minima_entre_temas(unido) > 2 * unido.radio_halo * 0.98
-    assert all(np.isfinite([n.x, n.y]).all() for n in unido.nodos.values())
+    assert all(np.isfinite([n.x, n.y, n.z]).all() for n in unido.nodos.values())
 
 
 def test_la_pagina_se_construye_con_sus_datos(tmp_path: Path) -> None:
@@ -140,5 +145,8 @@ def test_la_pagina_se_construye_con_sus_datos(tmp_path: Path) -> None:
     datos = json.loads(incrustado.group(1))
     assert len(datos["temas"]) == 2
     assert any(len(n["temas"]) == 2 for n in datos["nodos"].values())
-    assert len(re.findall(r'class="nodo[ "]', html)) == len(datos["nodos"])
+    assert all(len(n["p"]) == 3 for n in datos["nodos"].values())
+    assert 'src="../estaticos/grafo.js"' in html and "importmap" in html
+    assert (sitio / "estaticos" / "three" / "three.module.js").exists()
+    assert datos["nodos"].keys() == set(re.findall(r'data-elegir="([^"]+)"', html))
     assert 'href="grafo/"' in (sitio / "index.html").read_text("utf-8")

@@ -22,19 +22,25 @@ SCRIPT = RAIZ / "herramientas" / "capturas.mjs"
 @dataclass(frozen=True)
 class Encargo:
     tipo: str  # "presentacion" o "pagina"
-    url: str
+    url: str  # relativa a `raiz`; el script la sirve por HTTP
     carpeta: str
+    raiz: str
     total: int = 1
 
 
 def encargo_tema(carpeta_sitio: Path, tema_id: str, total: int) -> Encargo:
-    pagina = (carpeta_sitio / "temas" / tema_id / "index.html").resolve().as_uri()
-    return Encargo("presentacion", pagina, str(carpeta_sitio.parent / "capturas" / tema_id), total)
+    pagina = f"temas/{tema_id}/index.html"
+    return Encargo(
+        "presentacion", pagina, str(carpeta_sitio.parent / "capturas" / tema_id),
+        str(carpeta_sitio.resolve()), total,
+    )
 
 
 def encargo_pagina(carpeta_sitio: Path, relativa: str, nombre: str, consulta: str = "") -> Encargo:
-    pagina = (carpeta_sitio / relativa).resolve().as_uri() + consulta
-    return Encargo("pagina", pagina, str(carpeta_sitio.parent / "capturas" / nombre))
+    return Encargo(
+        "pagina", relativa + consulta, str(carpeta_sitio.parent / "capturas" / nombre),
+        str(carpeta_sitio.resolve()),
+    )
 
 
 def capturar(encargos: list[Encargo]) -> list[Path]:

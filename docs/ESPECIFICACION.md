@@ -284,7 +284,11 @@ Funciona con una mano en un móvil de 360 px, con teclado y con lector de pantal
 
 La portada enseña el tema del día en grande, el último test y el archivo, que se filtra por sala y ámbito y se busca con MiniSearch, sin tildes ni mayúsculas. En cada tema se ven sus correcciones, si las hay.
 
-La página `/grafo/` junta los grafos de todos los temas: una entidad con `qid` es la misma en todos los que la nombran y hace de puente entre ellos. La disposición la calcula el código con una semilla fija, en dos niveles (primero los temas, después las entidades de cada uno) para que siga siendo rápida con miles de entidades. Se mueve, se acerca, se filtra por sala y se busca sin tildes; al elegir una entidad se ven sus relaciones, la afirmación de la que sale cada una y el enlace a su diapositiva. Debajo está la misma información como lista, para el lector de pantalla.
+La página `/grafo/` junta los grafos de todos los temas: una entidad con `qid` es la misma en todos los que la nombran y hace de puente entre ellos. Se ve en 3D con three.js, servido desde el propio sitio. La disposición la calcula el código con una semilla fija, en dos niveles, para que siga siendo rápida con miles de entidades. Primero van los temas, en un plano y separados al menos dos radios y un hueco. Después van las entidades de cada tema, dentro de una esfera. Así, de frente ninguna esfera tapa a otra, y al girar se ve el volumen de cada tema.
+
+La cámara gira al arrastrar, se acerca con la rueda o pellizcando y se desplaza con el botón derecho o con dos dedos. La página también se filtra por sala y se busca sin tildes. Al elegir una entidad se ven sus relaciones, la afirmación de la que sale cada una y el enlace a su diapositiva.
+
+Los nombres se colocan en pantalla en cada movimiento, por orden de importancia: la elegida, sus vecinas, los puentes y las más conectadas. Un nombre solo aparece si no pisa a otro ni a la esfera de otro nodo. Lo demás se ve al acercarse o al pasar por encima. Debajo está la misma información como lista, para el lector de pantalla.
 
 El grafo también se publica como datos, en `/datos/`:
 

@@ -1,11 +1,11 @@
-"""Página del grafo: las entidades de todos los temas, unidas, y su sitio en el plano.
+"""Página del grafo: las entidades de todos los temas, unidas, y su sitio en el espacio (3D).
 
 Una entidad con `qid` es la misma en todos los temas que la nombran; sin `qid`, es de su tema.
 La disposición se calcula aquí, con una semilla fija, en dos niveles para que escale:
 
 1. Los temas se colocan con un algoritmo de fuerzas (Fruchterman y Reingold): dos temas que
    comparten entidades se atraen, y todos se repelen.
-2. Las entidades de cada tema se colocan igual, dentro de un círculo alrededor de su tema.
+2. Las entidades de cada tema se colocan igual, dentro de una esfera alrededor de su tema.
    Una entidad que está en varios temas queda en el punto medio de sus posiciones, y así
    hace de puente entre ellos.
 
@@ -28,13 +28,10 @@ from cultura.construir.vista import VistaTema
 from cultura.datos import TemaCargado
 from cultura.modelos import Grafo, Ontologia, Presentacion, clave_global
 
-ANCHO_LIENZO = 1600.0
-ALTO_LIENZO = 1000.0
-MARGEN_LIENZO = 60.0
-RADIO_TEMA = 1.0          # radio del círculo de entidades de un tema, en unidades del plano
-SEPARACION_TEMAS = 2.6    # distancia típica entre temas, en las mismas unidades
-DISTANCIA_MINIMA_TEMAS = 2 * RADIO_TEMA * 1.15 * 1.12  # dos círculos y un hueco
-MUCHAS_ENTIDADES = 30     # por debajo se ven todos los nombres sin acercarse
+ESCALA_MUNDO = 100.0      # unidades de la escena 3D por unidad de la disposición
+RADIO_TEMA = 1.0          # radio de la esfera de entidades de un tema, en unidades de la disposición
+SEPARACION_TEMAS = 3.2    # distancia típica entre temas, en las mismas unidades
+DISTANCIA_MINIMA_TEMAS = 2 * RADIO_TEMA * 1.15 * 1.35  # dos esferas y un hueco holgado
 SEMILLA = 20261226
 NOMBRES_TIPO = {
     "persona": "Persona",
@@ -55,6 +52,7 @@ class TemaEnGrafo:
     color: str
     x: float = 0.0
     y: float = 0.0
+    z: float = 0.0
 
 
 @dataclass
@@ -67,6 +65,7 @@ class NodoGrafo:
     temas: list[str] = field(default_factory=list)
     x: float = 0.0
     y: float = 0.0
+    z: float = 0.0
 
     @property
     def es_puente(self) -> bool:
@@ -88,7 +87,7 @@ class GrafoGlobal:
     temas: dict[str, TemaEnGrafo]
     nodos: dict[str, NodoGrafo]
     aristas: list[AristaGrafo]
-    radio_halo: float = 0.0  # radio, en el lienzo, del círculo que rodea cada tema
+    radio_halo: float = 0.0  # radio, en la escena, de la esfera que rodea cada tema
 
 
 @dataclass(frozen=True)
@@ -160,19 +159,21 @@ def unir_grafos(entradas: Sequence[EntradaGrafo]) -> GrafoGlobal:
 
 
 def disposicion_fuerzas(
-    n: int, enlaces: Sequence[tuple[int, int, float]], semilla: int, iteraciones: int = 300
+    n: int,
+    enlaces: Sequence[tuple[int, int, float]],
+    semilla: int,
+    iteraciones: int = 300,
+    dimensiones: int = 3,
 ) -> np.ndarray:
     """Fruchterman y Reingold con una pequeña gravedad hacia el centro.
 
-    Devuelve un array (n, 2) centrado en el origen y con radio máximo 1.
+    Devuelve un array (n, dimensiones) centrado en el origen y con radio máximo 1.
     """
-    if n == 0:
-        return np.zeros((0, 2))
-    if n == 1:
-        return np.zeros((1, 2))
+    if n <= 1:
+        return np.zeros((n, dimensiones))
     aleatorio = np.random.default_rng(semilla)
-    posiciones = aleatorio.uniform(-1.0, 1.0, size=(n, 2))
-    k = np.sqrt(4.0 / n)  # distancia ideal para un cuadrado de lado 2
+    posiciones = aleatorio.uniform(-1.0, 1.0, size=(n, dimensiones))
+    k = (2.0**dimensiones / n) ** (1.0 / dimensiones)  # distancia ideal en un cubo de lado 2
     temperatura = 0.2
     enfriamiento = temperatura / (iteraciones + 1)
     if enlaces:
@@ -239,14 +240,19 @@ def colocar(grafo: GrafoGlobal, semilla: int = SEMILLA) -> None:
             for b in nodo.temas[i + 1:]:
                 par = tuple(sorted((indice_tema[a], indice_tema[b])))
                 compartidas[(par[0], par[1])] += 1.0
-    centros = disposicion_fuerzas(
-        len(ids_temas), [(a, b, w) for (a, b), w in sorted(compartidas.items())], semilla
+    # Los temas, en un plano; la profundidad es para las entidades de cada uno. Así, de frente,
+    # ninguna esfera tapa a otra, y al girar la cámara se ve el volumen de cada tema.
+    plano = disposicion_fuerzas(
+        len(ids_temas), [(a, b, w) for (a, b), w in sorted(compartidas.items())], semilla,
+        dimensiones=2,
     )
-    centros *= SEPARACION_TEMAS * np.sqrt(len(ids_temas)) / 2
+    plano *= SEPARACION_TEMAS * np.sqrt(len(ids_temas)) / 2
+    centros = np.column_stack([plano, np.zeros(len(ids_temas))])
     # Compartir entidades acerca los temas, pero sus círculos nunca se pisan.
     centros = separar(centros, DISTANCIA_MINIMA_TEMAS, pasadas=400, radio_maximo=None)
-    for tema_id, (x, y) in zip(ids_temas, centros, strict=True):
-        grafo.temas[tema_id].x, grafo.temas[tema_id].y = float(x), float(y)
+    for tema_id, (x, y, z) in zip(ids_temas, centros, strict=True):
+        tema = grafo.temas[tema_id]
+        tema.x, tema.y, tema.z = float(x), float(y), float(z)
 
     locales: dict[str, list[np.ndarray]] = defaultdict(list)
     for numero, tema_id in enumerate(ids_temas):
@@ -258,37 +264,41 @@ def colocar(grafo: GrafoGlobal, semilla: int = SEMILLA) -> None:
             if a.tema_id == tema_id and a.origen in indice and a.destino in indice
         ]
         puntos = disposicion_fuerzas(len(miembros), enlaces, semilla + numero + 1, 200)
-        puntos = separar(puntos, min(0.42, 2.6 / np.sqrt(max(len(miembros), 1))), pasadas=200)
-        centro = np.array([grafo.temas[tema_id].x, grafo.temas[tema_id].y])
+        minimo = min(0.45, 1.6 / max(len(miembros), 1) ** (1 / 3))
+        puntos = separar(puntos, minimo, pasadas=200)
+        tema = grafo.temas[tema_id]
+        centro = np.array([tema.x, tema.y, tema.z])
         for clave, punto in zip(miembros, puntos, strict=True):
             locales[clave].append(centro + RADIO_TEMA * punto)
     for clave, nodo in grafo.nodos.items():
-        nodo.x, nodo.y = (float(v) for v in np.mean(locales[clave], axis=0))
-    escala = _ajustar_al_lienzo(grafo)
-    grafo.radio_halo = round(RADIO_TEMA * escala * 1.15, 1)
+        nodo.x, nodo.y, nodo.z = (float(v) for v in np.mean(locales[clave], axis=0))
+    _a_la_escena(grafo)
+    grafo.radio_halo = round(RADIO_TEMA * ESCALA_MUNDO * 1.15, 1)
 
 
-def _ajustar_al_lienzo(grafo: GrafoGlobal) -> float:
-    """Escala y centra todo en el lienzo, con margen para el círculo de cada tema."""
-    # Los círculos de los temas sobresalen de su centro: se cuentan en la caja.
-    borde = RADIO_TEMA * 1.15
-    xs = [n.x for n in grafo.nodos.values()] + [v for t in grafo.temas.values() for v in (t.x - borde, t.x + borde)]
-    ys = [n.y for n in grafo.nodos.values()] + [v for t in grafo.temas.values() for v in (t.y - borde, t.y + borde)]
-    ancho, alto = max(xs) - min(xs), max(ys) - min(ys)
-    if max(ancho, alto) < 1e-6:  # un solo punto: al centro
-        escala = 1.0
-    else:
-        escala = min(
-            (ANCHO_LIENZO - 2 * MARGEN_LIENZO) / max(ancho, 1e-6),
-            (ALTO_LIENZO - 2 * MARGEN_LIENZO) / max(alto, 1e-6),
-        )
-    desplazamiento_x = (ANCHO_LIENZO - ancho * escala) / 2 - min(xs) * escala
-    desplazamiento_y = (ALTO_LIENZO - alto * escala) / 2 - min(ys) * escala
+def ejes_principales(centros: np.ndarray) -> np.ndarray:
+    """Giro en el plano que pone a lo ancho (x) la mayor dispersión de los temas, porque la
+    pantalla es más ancha que alta. z, la profundidad, no se toca."""
+    rotacion = np.eye(3)
+    if len(centros) < 2:
+        return rotacion
+    _, vectores = np.linalg.eigh(np.cov(centros[:, :2].T))
+    principal = vectores[:, -1]
+    angulo = -np.arctan2(principal[1], principal[0])
+    coseno, seno = np.cos(angulo), np.sin(angulo)
+    rotacion[:2, :2] = [[coseno, -seno], [seno, coseno]]
+    return rotacion
+
+
+def _a_la_escena(grafo: GrafoGlobal) -> None:
+    """Centra en el origen, orienta por los ejes principales y pasa a unidades de la escena."""
     puntos: list[NodoGrafo | TemaEnGrafo] = [*grafo.nodos.values(), *grafo.temas.values()]
+    centros = np.array([[t.x, t.y, t.z] for t in grafo.temas.values()])
+    centro = centros.mean(axis=0)
+    rotacion = ejes_principales(centros - centro)
     for punto in puntos:
-        punto.x = round(punto.x * escala + desplazamiento_x, 1)
-        punto.y = round(punto.y * escala + desplazamiento_y, 1)
-    return escala
+        x, y, z = rotacion @ (np.array([punto.x, punto.y, punto.z]) - centro) * ESCALA_MUNDO
+        punto.x, punto.y, punto.z = round(float(x), 1), round(float(y), 1), round(float(z), 1)
 
 
 def entrada_de_tema(vista: VistaTema, cargado: TemaCargado) -> EntradaGrafo | None:
@@ -299,15 +309,28 @@ def entrada_de_tema(vista: VistaTema, cargado: TemaCargado) -> EntradaGrafo | No
     return EntradaGrafo(tema, cargado.grafo, textos, primera_diapositiva(cargado.presentacion))
 
 
+def grados(grafo: GrafoGlobal) -> dict[str, int]:
+    grado: dict[str, int] = defaultdict(int)
+    for arista in grafo.aristas:
+        grado[arista.origen] += 1
+        grado[arista.destino] += 1
+    return dict(grado)
+
+
 def datos_de_pagina(grafo: GrafoGlobal, ontologia: Ontologia | None = None) -> dict[str, object]:
     """Lo que lee grafo.js: nombres cortos para que el HTML pese poco."""
+    grado = grados(grafo)
     return {
         "temas": {
-            t.id: {"titulo": t.titulo, "pieza": t.pieza, "sala": t.sala, "color": t.color}
+            t.id: {"titulo": t.titulo, "pieza": t.pieza, "sala": t.sala, "color": t.color,
+                   "p": [t.x, t.y, t.z]}
             for t in grafo.temas.values()
         },
+        "radio_tema": grafo.radio_halo,
         "nodos": {
-            n.id: {"nombre": n.nombre, "tipo": nombre_de_clase(n, ontologia), "temas": n.temas, "qid": n.qid}
+            n.id: {"nombre": n.nombre, "tipo": nombre_de_clase(n, ontologia), "temas": n.temas,
+                   "qid": n.qid, "p": [n.x, n.y, n.z], "r": radio_de_nodo(n, grado.get(n.id, 0)),
+                   "g": grado.get(n.id, 0)}
             for n in grafo.nodos.values()
         },
         "aristas": [
@@ -319,7 +342,8 @@ def datos_de_pagina(grafo: GrafoGlobal, ontologia: Ontologia | None = None) -> d
 
 
 def radio_de_nodo(nodo: NodoGrafo, grado: int) -> float:
-    return round(min(9.0 + 1.5 * grado + 5.0 * (len(nodo.temas) - 1), 26.0), 1)
+    """Radio de la esfera del nodo en la escena: crece con sus relaciones y si es puente."""
+    return round(min(4.5 + 0.7 * grado + 2.5 * (len(nodo.temas) - 1), 12.0), 2)
 
 
 def construir_pagina_grafo(
@@ -334,25 +358,15 @@ def construir_pagina_grafo(
     ]
     grafo = unir_grafos(entradas)
     colocar(grafo)
-    grado: dict[str, int] = defaultdict(int)
-    for arista in grafo.aristas:
-        grado[arista.origen] += 1
-        grado[arista.destino] += 1
     salas = sorted({t.sala for t in grafo.temas.values()})
     html = entorno.get_template("grafo.html").render(
         raiz="../",
         grafo=grafo,
-        nodos=sorted(grafo.nodos.values(), key=lambda n: (-grado[n.id], n.nombre)),
-        grado=grado,
-        radio=radio_de_nodo,
         salas=salas,
-        ancho=ANCHO_LIENZO,
-        alto=ALTO_LIENZO,
         datos=json_para_html(datos_de_pagina(grafo, ontologia)),
         por_nombre=sorted(grafo.nodos.values(), key=lambda n: n.nombre.casefold()),
         n_puentes=sum(n.es_puente for n in grafo.nodos.values()),
         nombre_clase=lambda nodo: nombre_de_clase(nodo, ontologia),
-        pocas=len(grafo.nodos) < MUCHAS_ENTIDADES,
     )
     destino = carpeta_sitio / "grafo"
     destino.mkdir(parents=True, exist_ok=True)
