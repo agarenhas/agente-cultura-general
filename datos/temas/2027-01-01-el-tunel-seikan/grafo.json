@@ -1,0 +1,128 @@
+{
+  "tema_id": "2027-01-01-el-tunel-seikan",
+  "entidades": [
+    {
+      "clave": "E01",
+      "qid": "Q99250",
+      "nombre": "Túnel Seikan",
+      "tipo": "obra"
+    },
+    {
+      "clave": "E02",
+      "qid": "Q17",
+      "nombre": "Japón",
+      "tipo": "lugar",
+      "clase": "pais"
+    },
+    {
+      "clave": "E03",
+      "qid": "Q13989",
+      "nombre": "Honshu",
+      "tipo": "lugar"
+    },
+    {
+      "clave": "E04",
+      "qid": "Q35581",
+      "nombre": "Hokkaido",
+      "tipo": "lugar"
+    },
+    {
+      "clave": "E05",
+      "qid": "Q271521",
+      "nombre": "Estrecho de Tsugaru",
+      "tipo": "lugar",
+      "clase": "masa_de_agua"
+    },
+    {
+      "clave": "E06",
+      "qid": "Q98",
+      "nombre": "Océano Pacífico",
+      "tipo": "lugar",
+      "clase": "masa_de_agua"
+    },
+    {
+      "clave": "E07",
+      "qid": "Q27092",
+      "nombre": "Mar del Japón",
+      "tipo": "lugar",
+      "clase": "masa_de_agua"
+    },
+    {
+      "clave": "E08",
+      "qid": null,
+      "nombre": "Desastre marítimo de 1954",
+      "tipo": "hecho"
+    },
+    {
+      "clave": "E09",
+      "qid": "Q164338",
+      "nombre": "Shinkansen",
+      "tipo": "concepto"
+    },
+    {
+      "clave": "E10",
+      "qid": "Q1364115",
+      "nombre": "Hokkaido Shinkansen",
+      "tipo": "obra"
+    },
+    {
+      "clave": "E11",
+      "qid": "Q193002",
+      "nombre": "Túnel de base del San Gotardo",
+      "tipo": "obra"
+    },
+    {
+      "clave": "E12",
+      "qid": "Q39",
+      "nombre": "Suiza",
+      "tipo": "lugar",
+      "clase": "pais"
+    },
+    {
+      "clave": "E13",
+      "qid": "Q34640",
+      "nombre": "Canal de la Mancha",
+      "tipo": "lugar",
+      "clase": "masa_de_agua"
+    },
+    {
+      "clave": "E14",
+      "qid": "Q10257",
+      "nombre": "Túnel bajo el canal de la Mancha",
+      "tipo": "obra"
+    },
+    {
+      "clave": "E15",
+      "qid": null,
+      "nombre": "Galería piloto",
+      "tipo": "concepto"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "E01",
+      "tipo": "situado_en",
+      "destino": "E02",
+      "afirmacion": "A01"
+    },
+    {
+      "origen": "E10",
+      "tipo": "forma_parte_de",
+      "destino": "E09",
+      "afirmacion": "A18"
+    },
+    {
+      "origen": "E11",
+      "tipo": "situado_en",
+      "destino": "E12",
+      "afirmacion": "A20"
+    },
+    {
+      "origen": "E15",
+      "tipo": "forma_parte_de",
+      "destino": "E01",
+      "afirmacion": "A11"
+    }
+  ],
+  "conexiones": []
+}

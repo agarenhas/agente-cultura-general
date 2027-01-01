@@ -1,0 +1,446 @@
+{
+ "tema_id": "2027-01-01-el-tunel-seikan",
+ "rehacer": false,
+ "motivo_rehacer": null,
+ "polemico": false,
+ "afirmaciones": [
+  {
+   "id": "A01",
+   "veredicto": "confirmada",
+   "texto_final": "El túnel Seikan es un túnel ferroviario de Japón que une las islas de Honshu y Hokkaido pasando por debajo del estrecho de Tsugaru.",
+   "paginas_abiertas": [
+    "https://www.enciclopedia.cat/gran-enciclopedia-catalana/tunel-de-seikan",
+    "https://www.larousse.fr/encyclopedie/divers/tunnel_de_Seikan/143794",
+    "https://api.openalex.org/works/W4248142413"
+   ],
+   "fuentes_nuevas": [
+    {
+     "url": "https://api.openalex.org/works/W4248142413",
+     "titulo": "青函トンネル海底部の地質 地質調査方法と地質の概要 １",
+     "editor": "Journal of the Japan Society of Engineering Geology, vía OpenAlex",
+     "nivel": 2,
+     "consultada": "2027-01-01",
+     "apoyo": "El túnel pasa bajo el paso occidental del estrecho de Tsugaru, con 53,850 km, 23,300 de ellos submarinos."
+    }
+   ],
+   "motivo": null
+  },
+  {
+   "id": "A02",
+   "veredicto": "confirmada",
+   "texto_final": "El túnel mide casi 54 kilómetros (53,85), de los que unos 23 discurren bajo el mar.",
+   "paginas_abiertas": [
+    "https://www.larousse.fr/encyclopedie/divers/tunnel/99874",
+    "https://link.springer.com/chapter/10.1007/978-3-642-77958-9_23",
+    "https://www.treccani.it/enciclopedia/galleria_(Lessico-del-XXI-Secolo)/"
+   ],
+   "fuentes_nuevas": [],
+   "motivo": null
+  },
+  {
+   "id": "A03",
+   "veredicto": "confirmada",
+   "texto_final": "El estrecho de Tsugaru es el brazo de mar que separa Hokkaido de Honshu y comunica el mar del Japón con el océano Pacífico.",
+   "paginas_abiertas": [
+    "https://www.larousse.fr/encyclopedie/divers/Tsugaru/147603",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9326424/"
+   ],
+   "fuentes_nuevas": [],
+   "motivo": null
+  },
+  {
+   "id": "A04",
+   "veredicto": "confirmada",
+   "texto_final": "Bajo el estrecho, el túnel va unos 100 metros por debajo del fondo marino, con hasta 140 metros de agua encima: en total, unos 240 o 250 metros bajo la superficie, según la fuente.",
+   "paginas_abiertas": [
+    "https://api.openalex.org/works/doi:10.5110/jjseg.29.160",
+    "https://api.openalex.org/works/doi:10.1061/jcceaz.0000983",
+    "https://api.openalex.org/works/W638818827"
+   ],
+   "fuentes_nuevas": [],
+   "motivo": null
+  },
+  {
+   "id": "A05",
+   "veredicto": "confirmada",
+   "texto_final": "La idea del túnel y sus primeros planes son anteriores a la Segunda Guerra Mundial (los ferrocarriles japoneses empezaron a planearlo en 1939), pero los estudios geológicos a fondo no arrancaron hasta después, en 1946.",
+   "paginas_abiertas": [
+    "https://link.springer.com/chapter/10.1007/978-3-642-77958-9_23",
+    "https://api.openalex.org/works/doi:10.22629/kabh.2019.34.1.001"
+   ],
+   "fuentes_nuevas": [],
+   "motivo": null
+  },
+  {
+   "id": "A06",
+   "veredicto": "confirmada",
+   "texto_final": "En 1954 un temporal hundió varios transbordadores en Japón, un desastre marítimo que fue decisivo para que se construyera el túnel.",
+   "paginas_abiertas": [
+    "https://link.springer.com/chapter/10.1007/3-540-28500-8_10",
+    "https://api.openalex.org/works/doi:10.22629/kabh.2019.34.1.001",
+    "https://api.openalex.org/works/W2324863847"
+   ],
+   "fuentes_nuevas": [
+    {
+     "url": "https://api.openalex.org/works/W2324863847",
+     "titulo": "On the Disaster of the Ferry-Boat “Toya Maru”",
+     "editor": "Society of Naval Architects of Japan, vía OpenAlex",
+     "nivel": 2,
+     "consultada": "2027-01-01",
+     "apoyo": "Un tifón volcó cinco transbordadores en el puerto de Hakodate el 26 de septiembre de 1954."
+    }
+   ],
+   "motivo": null
+  },
+  {
+   "id": "A07",
+   "veredicto": "confirmada",
+   "texto_final": "Es un error creer que el túnel se le ocurrió a alguien a raíz de los naufragios de 1954: la idea ya existía antes; la tragedia fue lo que la impulsó.",
+   "paginas_abiertas": [
+    "https://api.openalex.org/works/doi:10.22629/kabh.2019.34.1.001",
+    "https://link.springer.com/chapter/10.1007/978-3-642-77958-9_23"
+   ],
+   "fuentes_nuevas": [],
+   "motivo": null
+  },
+  {
+   "id": "A08",
+   "veredicto": "corregida",
+   "texto_final": "En 1964 empezaron las obras, con excavaciones previas a la del túnel principal.",
+   "paginas_abiertas": [
+    "https://link.springer.com/chapter/10.1007/978-3-642-77958-9_23",
+    "https://api.openalex.org/works/doi:10.22629/kabh.2019.34.1.001",
+    "https://ja.wikipedia.org/wiki/%E9%9D%92%E5%87%BD%E3%83%88%E3%83%B3%E3%83%8D%E3%83%AB"
+   ],
+   "fuentes_nuevas": [],
+   "motivo": "«Desde las dos orillas» en 1964 solo consta en un resumen de Springer; la cronología de Wikipedia en japonés sitúa la excavación del lado de Honshu entre 1965 y 1966."
+  },
+  {
+   "id": "A09",
+   "veredicto": "confirmada",
+   "texto_final": "La excavación del túnel principal comenzó en 1971, tras unos 25 años de estudios previos.",
+   "paginas_abiertas": [
+    "https://api.openalex.org/works/doi:10.1061/(asce)0733-9364(1983)109:1(25)",
+    "https://link.springer.com/chapter/10.1007/978-3-642-77958-9_23",
+    "https://www.enciclopedia.cat/gran-enciclopedia-catalana/tunel-de-seikan"
+   ],
+   "fuentes_nuevas": [],
+   "motivo": null
+  },
+  {
+   "id": "A10",
+   "veredicto": "confirmada",
+   "texto_final": "El túnel Seikan entró en servicio en 1988.",
+   "paginas_abiertas": [
+    "https://link.springer.com/chapter/10.1007/978-3-642-77958-9_23",
+    "https://www.larousse.fr/encyclopedie/divers/tunnel_de_Seikan/143794",
+    "https://www.treccani.it/enciclopedia/galleria_(Lessico-del-XXI-Secolo)/",
+    "https://documents1.worldbank.org/curated/en/434651560830510154/pdf/Case-Study-on-Territorial-Development-in-Japan.pdf"
+   ],
+   "fuentes_nuevas": [
+    {
+     "url": "https://documents1.worldbank.org/curated/en/434651560830510154/pdf/Case-Study-on-Territorial-Development-in-Japan.pdf",
+     "titulo": "Case Study on Territorial Development in Japan",
+     "editor": "World Bank",
+     "nivel": 1,
+     "consultada": "2027-01-01",
+     "apoyo": "El túnel se abrió en 1988 y conectó la red ferroviaria de Hokkaido con Honshu."
+    }
+   ],
+   "motivo": null
+  },
+  {
+   "id": "A11",
+   "veredicto": "corregida",
+   "texto_final": "Para construirlo no se excavó un solo túnel, sino tres galerías: una piloto que iba por delante, otra de servicio y el túnel principal por donde pasan los trenes.",
+   "paginas_abiertas": [
+    "https://www.enciclopedia.cat/gran-enciclopedia-catalana/tunel-de-seikan",
+    "https://api.openalex.org/works/W569701883",
+    "https://api.openalex.org/works/doi:10.1061/jcceaz.0000983",
+    "https://api.openalex.org/works/W653054580"
+   ],
+   "fuentes_nuevas": [
+    {
+     "url": "https://api.openalex.org/works/W653054580",
+     "titulo": "Present status of Seikan undersea tunnel",
+     "editor": "TRID (resumen de 1977), vía OpenAlex",
+     "nivel": 2,
+     "consultada": "2027-01-01",
+     "apoyo": "Describe túneles piloto y túneles de servicio, estos a 30 metros de la ruta del túnel principal."
+    }
+   ],
+   "motivo": "Ninguna fuente admitida de las abiertas precisa que las tres galerías se limiten a la zona submarina."
+  },
+  {
+   "id": "A12",
+   "veredicto": "confirmada",
+   "texto_final": "Antes de avanzar, los constructores perforaban sondeos desde dentro de la propia obra para averiguar qué roca tenían delante, porque desde la superficie del mar no se podía estudiar bien el terreno.",
+   "paginas_abiertas": [
+    "https://api.openalex.org/works/doi:10.5110/jjseg.29.160",
+    "https://api.openalex.org/works/doi:10.1061/jcceaz.0000983",
+    "https://api.openalex.org/works/W4248142413"
+   ],
+   "fuentes_nuevas": [
+    {
+     "url": "https://api.openalex.org/works/W4248142413",
+     "titulo": "青函トンネル海底部の地質 地質調査方法と地質の概要 １",
+     "editor": "Journal of the Japan Society of Engineering Geology, vía OpenAlex",
+     "nivel": 2,
+     "consultada": "2027-01-01",
+     "apoyo": "Desde el túnel se hacían largos sondeos horizontales de exploración antes de excavar cada nuevo tramo."
+    }
+   ],
+   "motivo": null
+  },
+  {
+   "id": "A13",
+   "veredicto": "confirmada",
+   "texto_final": "El terreno bajo el estrecho era muy difícil: rocas volcánicas y sedimentarias, fallas y capas cargadas de agua a gran presión.",
+   "paginas_abiertas": [
+    "https://api.openalex.org/works/doi:10.1061/jcceaz.0000983",
+    "https://api.openalex.org/works/W569701883",
+    "https://api.openalex.org/works/doi:10.1680/igeng.1996.28131",
+    "https://api.openalex.org/works/W2327639939"
+   ],
+   "fuentes_nuevas": [
+    {
+     "url": "https://api.openalex.org/works/W2327639939",
+     "titulo": "The Geological Outline of the Undersea Portion of the Seikan Tunnel",
+     "editor": "Journal of the Japan Society of Engineering Geology, vía OpenAlex",
+     "nivel": 2,
+     "consultada": "2027-01-01",
+     "apoyo": "Describe numerosas fallas, toba y lutita, y cuatro accidentes por irrupción de agua en zona de fallas."
+    }
+   ],
+   "motivo": null
+  },
+  {
+   "id": "A14",
+   "veredicto": "confirmada",
+   "texto_final": "Para frenar el agua, antes de excavar se inyectaban en la roca productos que la sellaban.",
+   "paginas_abiertas": [
+    "https://api.openalex.org/works/doi:10.1061/jcceaz.0000983",
+    "https://api.openalex.org/works/doi:10.1061/(asce)0733-9364(1983)109:1(25)",
+    "https://api.openalex.org/works/W569701883",
+    "https://api.openalex.org/works/W653054580"
+   ],
+   "fuentes_nuevas": [
+    {
+     "url": "https://api.openalex.org/works/W653054580",
+     "titulo": "Present status of Seikan undersea tunnel",
+     "editor": "TRID (resumen de 1977), vía OpenAlex",
+     "nivel": 2,
+     "consultada": "2027-01-01",
+     "apoyo": "Entre las técnicas contra las inundaciones cita las inyecciones químicas."
+    }
+   ],
+   "motivo": null
+  },
+  {
+   "id": "A15",
+   "veredicto": "confirmada",
+   "texto_final": "Durante las obras hubo graves irrupciones de agua que llegaron a inundar tramos de las galerías.",
+   "paginas_abiertas": [
+    "https://api.openalex.org/works/W569701883",
+    "https://api.openalex.org/works/doi:10.1680/igeng.1996.28131",
+    "https://api.openalex.org/works/W2327639939"
+   ],
+   "fuentes_nuevas": [
+    {
+     "url": "https://api.openalex.org/works/W2327639939",
+     "titulo": "The Geological Outline of the Undersea Portion of the Seikan Tunnel",
+     "editor": "Journal of the Japan Society of Engineering Geology, vía OpenAlex",
+     "nivel": 2,
+     "consultada": "2027-01-01",
+     "apoyo": "Hubo cuatro accidentes por irrupción de agua; cada recuperación llevó de cinco a doce meses."
+    }
+   ],
+   "motivo": null
+  },
+  {
+   "id": "A16",
+   "veredicto": "confirmada",
+   "texto_final": "El túnel se proyectó para que circularan por él tanto trenes de alta velocidad (Shinkansen) como trenes convencionales.",
+   "paginas_abiertas": [
+    "https://api.openalex.org/works/doi:10.1061/jcceaz.0000983",
+    "https://www.enciclopedia.cat/gran-enciclopedia-catalana/tunel-de-seikan"
+   ],
+   "fuentes_nuevas": [],
+   "motivo": null
+  },
+  {
+   "id": "A17",
+   "veredicto": "corregida",
+   "texto_final": "Por seguridad, el túnel se dotó en su interior de dos puntos, llamados estaciones, donde detener un tren en caso de incendio.",
+   "paginas_abiertas": [
+    "https://api.openalex.org/works/doi:10.1541/ieejias.110.227",
+    "https://api.openalex.org/works/W577909649",
+    "https://ja.wikipedia.org/wiki/%E5%90%89%E5%B2%A1%E5%AE%9A%E7%82%B9"
+   ],
+   "fuentes_nuevas": [],
+   "motivo": "Las dos fuentes son de 1988 y 1990: sostienen cómo se equipó el túnel, no su estado actual."
+  },
+  {
+   "id": "A18",
+   "veredicto": "confirmada",
+   "texto_final": "Desde 2016 la línea de alta velocidad Hokkaido Shinkansen cruza el túnel, que comparte con las líneas convencionales.",
+   "paginas_abiertas": [
+    "https://api.openalex.org/works/doi:10.2208/jscejipm.74.i_827",
+    "https://api.openalex.org/works/doi:10.1201/9781042001064-565",
+    "https://documents1.worldbank.org/curated/en/434651560830510154/pdf/Case-Study-on-Territorial-Development-in-Japan.pdf",
+    "https://api.openalex.org/works/W4409595594"
+   ],
+   "fuentes_nuevas": [
+    {
+     "url": "https://documents1.worldbank.org/curated/en/434651560830510154/pdf/Case-Study-on-Territorial-Development-in-Japan.pdf",
+     "titulo": "Case Study on Territorial Development in Japan",
+     "editor": "World Bank",
+     "nivel": 1,
+     "consultada": "2027-01-01",
+     "apoyo": "La red Shinkansen llegó a Hakodate en 2016, tras adaptar el túnel Seikan a dos anchos de vía."
+    }
+   ],
+   "motivo": null
+  },
+  {
+   "id": "A19",
+   "veredicto": "corregida",
+   "texto_final": "Cuando se inauguró era el túnel ferroviario más largo del mundo.",
+   "paginas_abiertas": [
+    "https://ec.europa.eu/eurostat/documents/3217494/5711595/KS-DA-09-001-EN.PDF/9c90d489-5009-4acc-9810-ae39612897d3",
+    "https://www.treccani.it/enciclopedia/galleria_(Lessico-del-XXI-Secolo)/",
+    "https://documents1.worldbank.org/curated/en/434651560830510154/pdf/Case-Study-on-Territorial-Development-in-Japan.pdf"
+   ],
+   "fuentes_nuevas": [
+    {
+     "url": "https://documents1.worldbank.org/curated/en/434651560830510154/pdf/Case-Study-on-Territorial-Development-in-Japan.pdf",
+     "titulo": "Case Study on Territorial Development in Japan",
+     "editor": "World Bank",
+     "nivel": 1,
+     "consultada": "2027-01-01",
+     "apoyo": "Seikan fue el túnel ferroviario más largo del mundo hasta 2016."
+    }
+   ],
+   "motivo": "El Banco Mundial (nivel 1) limita el récord a los túneles ferroviarios; sin ese matiz el superlativo es demasiado amplio."
+  },
+  {
+   "id": "A20",
+   "veredicto": "corregida",
+   "texto_final": "Ya no es el túnel ferroviario más largo del mundo: lo superó el túnel de base del San Gotardo, en Suiza, de unos 57 kilómetros.",
+   "paginas_abiertas": [
+    "https://link.springer.com/chapter/10.1007/978-3-030-96725-3_16",
+    "https://ec.europa.eu/eurostat/documents/3217494/5711595/KS-DA-09-001-EN.PDF/9c90d489-5009-4acc-9810-ae39612897d3",
+    "https://documents1.worldbank.org/curated/en/434651560830510154/pdf/Case-Study-on-Territorial-Development-in-Japan.pdf",
+    "https://www.larousse.fr/encyclopedie/divers/tunnel/99874"
+   ],
+   "fuentes_nuevas": [
+    {
+     "url": "https://documents1.worldbank.org/curated/en/434651560830510154/pdf/Case-Study-on-Territorial-Development-in-Japan.pdf",
+     "titulo": "Case Study on Territorial Development in Japan",
+     "editor": "World Bank",
+     "nivel": 1,
+     "consultada": "2027-01-01",
+     "apoyo": "Seikan fue el túnel ferroviario más largo del mundo hasta 2016."
+    }
+   ],
+   "motivo": "Mismo matiz que en A19: el récord es de túneles ferroviarios."
+  },
+  {
+   "id": "A21",
+   "veredicto": "confirmada",
+   "texto_final": "El túnel bajo el canal de la Mancha, entre Francia e Inglaterra, es algo más corto que el Seikan (unos 50 kilómetros), pero tiene mucho más tramo bajo el mar: unos 38 kilómetros frente a 23.",
+   "paginas_abiertas": [
+    "https://www.larousse.fr/encyclopedie/divers/tunnel_sous_la_Manche/131443",
+    "https://www.treccani.it/enciclopedia/la-manica/",
+    "https://www.larousse.fr/encyclopedie/divers/tunnel/99874"
+   ],
+   "fuentes_nuevas": [],
+   "motivo": null
+  },
+  {
+   "id": "A22",
+   "veredicto": "confirmada",
+   "texto_final": "Un estrecho es un paso de mar angosto entre dos tierras.",
+   "paginas_abiertas": [
+    "https://www.enciclopedia.cat/gran-enciclopedia-catalana/estret",
+    "https://www.treccani.it/vocabolario/stretto2/"
+   ],
+   "fuentes_nuevas": [],
+   "motivo": null
+  },
+  {
+   "id": "A23",
+   "veredicto": "confirmada",
+   "texto_final": "Una falla es una fractura del terreno a cuyos lados los bloques de roca se han desplazado uno respecto al otro.",
+   "paginas_abiertas": [
+    "https://www.enciclopedia.cat/gran-enciclopedia-catalana/falla-0",
+    "https://www.larousse.fr/dictionnaires/francais/faille/32688"
+   ],
+   "fuentes_nuevas": [],
+   "motivo": null
+  },
+  {
+   "id": "A24",
+   "veredicto": "confirmada",
+   "texto_final": "Una galería piloto o de avance es una excavación más pequeña que se abre primero y va por delante del túnel definitivo.",
+   "paginas_abiertas": [
+    "https://www.enciclopedia.cat/gran-enciclopedia-catalana/tunel-1",
+    "https://www.treccani.it/enciclopedia/galleria_(Enciclopedia-Italiana)/",
+    "https://api.openalex.org/works/W652357024"
+   ],
+   "fuentes_nuevas": [
+    {
+     "url": "https://api.openalex.org/works/W652357024",
+     "titulo": "Seikan undersea tunnel to link Honshu and Hokkaido",
+     "editor": "TRID (resumen de 1972), vía OpenAlex",
+     "nivel": 2,
+     "consultada": "2027-01-01",
+     "apoyo": "Los túneles piloto se excavaron por delante del túnel principal."
+    }
+   ],
+   "motivo": null
+  },
+  {
+   "id": "A25",
+   "veredicto": "confirmada",
+   "texto_final": "Inyectar el terreno consiste en meter a presión un material, como cemento, que se endurece y lo refuerza o lo vuelve impermeable.",
+   "paginas_abiertas": [
+    "https://www.larousse.fr/dictionnaires/francais/injection/43156",
+    "https://www.treccani.it/vocabolario/iniezione/"
+   ],
+   "fuentes_nuevas": [],
+   "motivo": null
+  },
+  {
+   "id": "A26",
+   "veredicto": "confirmada",
+   "texto_final": "Shinkansen es el nombre de la red japonesa de trenes de alta velocidad.",
+   "paginas_abiertas": [
+    "https://www.enciclopedia.cat/gran-enciclopedia-catalana/shinkansen",
+    "https://www.larousse.fr/encyclopedie/divers/Shinkansen/144170"
+   ],
+   "fuentes_nuevas": [],
+   "motivo": null
+  },
+  {
+   "id": "A27",
+   "veredicto": "confirmada",
+   "texto_final": "Un transbordador (o ferri) es un barco preparado para cruzar de una orilla a otra viajeros junto con vehículos o trenes.",
+   "paginas_abiertas": [
+    "https://www.larousse.fr/dictionnaires/francais/ferry-boat/33391",
+    "https://www.treccani.it/vocabolario/traghetto/"
+   ],
+   "fuentes_nuevas": [],
+   "motivo": null
+  }
+ ],
+ "neutralidad": {
+  "veredicto": "correcta",
+  "notas": [
+   "Tema técnico: ninguna afirmación trata como pacífico algo que las fuentes abiertas discutan, y no hay adjetivos que juzguen.",
+   "A06 y A07 separan la idea, anterior a la guerra, del impulso de 1954; no presentan los naufragios como causa única.",
+   "El dosier deja fuera, por falta de dos fuentes admitidas, los obreros fallecidos y el coste; conviene no presentar la obra solo como una hazaña.",
+   "Muchas fuentes son resúmenes servidos por OpenAlex; no se ha leído el texto completo de esos artículos."
+  ]
+ }
+}

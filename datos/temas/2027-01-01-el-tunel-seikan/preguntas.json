@@ -1,0 +1,125 @@
+{
+ "tema_id": "2027-01-01-el-tunel-seikan",
+ "preguntas": [
+  {
+   "id": "2027-01-01-P1",
+   "enunciado": "¿Por dónde pasa el túnel Seikan, en Japón?",
+   "opciones": [
+    "Por debajo de una cadena de montañas",
+    "Por debajo del mar, entre dos islas",
+    "Por debajo del centro de una gran ciudad",
+    "Por debajo de un río muy caudaloso"
+   ],
+   "correcta": 1,
+   "explicacion": "El túnel Seikan cruza por debajo del estrecho de Tsugaru, un paso de mar que separa dos islas japonesas. Las montañas pueden tentar porque muchos túneles largos las atraviesan, pero este es submarino.",
+   "dificultad": "facil",
+   "afirmaciones": [
+    "A01",
+    "A03"
+   ],
+   "diapositiva": 2,
+   "caduca": false,
+   "retirada": false
+  },
+  {
+   "id": "2027-01-01-P2",
+   "enunciado": "¿Qué dos islas de Japón une el túnel Seikan?",
+   "opciones": [
+    "Honshu y Kyushu",
+    "Shikoku y Kyushu",
+    "Honshu y Hokkaido",
+    "Honshu y Shikoku"
+   ],
+   "correcta": 2,
+   "explicacion": "El túnel une Honshu con Hokkaido, que queda al norte, al otro lado del estrecho de Tsugaru. Honshu y Kyushu puede tentar porque también son dos grandes islas de Japón, pero Kyushu está en el otro extremo, al suroeste.",
+   "dificultad": "facil",
+   "afirmaciones": [
+    "A01"
+   ],
+   "diapositiva": 4,
+   "caduca": false,
+   "retirada": false
+  },
+  {
+   "id": "2027-01-01-P3",
+   "enunciado": "¿Cuál fue una de las grandes dificultades al excavar el túnel Seikan?",
+   "opciones": [
+    "La lava que salía de un volcán en erupción",
+    "El hielo que bloqueaba las galerías",
+    "La arena del desierto que cubría las obras",
+    "El agua que llegaba a inundar las galerías"
+   ],
+   "correcta": 3,
+   "explicacion": "La roca bajo el estrecho tenía fallas y capas con agua a gran presión, y hubo irrupciones que inundaron tramos de las galerías. La lava puede tentar porque allí había rocas de origen volcánico, pero el problema fue el agua.",
+   "dificultad": "facil",
+   "afirmaciones": [
+    "A13",
+    "A15"
+   ],
+   "diapositiva": 8,
+   "caduca": false,
+   "retirada": false
+  },
+  {
+   "id": "2027-01-01-P4",
+   "enunciado": "¿Qué desgracia de 1954 dio el impulso decisivo para construir el túnel Seikan?",
+   "opciones": [
+    "El hundimiento de varios barcos en un temporal",
+    "El derrumbe de un gran puente por un terremoto",
+    "El incendio de un puerto lleno de mercancías",
+    "El choque de dos trenes en una fuerte nevada"
+   ],
+   "correcta": 0,
+   "explicacion": "Un temporal hundió varios transbordadores, y aquella tragedia impulsó un proyecto que ya se había empezado a planear antes. El terremoto puede tentar por ser frecuente en Japón, pero el desastre decisivo ocurrió en el mar.",
+   "dificultad": "facil",
+   "afirmaciones": [
+    "A06",
+    "A07"
+   ],
+   "diapositiva": 5,
+   "caduca": false,
+   "retirada": false
+  },
+  {
+   "id": "2027-01-01-P5",
+   "enunciado": "¿Qué túnel superó al Seikan como el túnel ferroviario más largo del mundo?",
+   "opciones": [
+    "El del canal de la Mancha",
+    "El de base del San Gotardo",
+    "El de base del Lötschberg",
+    "El del Simplón"
+   ],
+   "correcta": 1,
+   "explicacion": "Lo superó el túnel de base del San Gotardo, en Suiza, de unos 57 kilómetros frente a los casi 54 del Seikan. El del canal de la Mancha es el más tentador, pero en total mide unos 50 kilómetros, menos que el japonés.",
+   "dificultad": "media",
+   "afirmaciones": [
+    "A20",
+    "A21",
+    "A02"
+   ],
+   "diapositiva": 12,
+   "caduca": false,
+   "retirada": false
+  },
+  {
+   "id": "2027-01-01-P6",
+   "enunciado": "Comparado con el túnel del canal de la Mancha, ¿cómo es el túnel Seikan?",
+   "opciones": [
+    "Más largo en total y más largo bajo el mar",
+    "Más corto en total y más corto bajo el mar",
+    "Más largo en total y más corto bajo el mar",
+    "Más corto en total y más largo bajo el mar"
+   ],
+   "correcta": 2,
+   "explicacion": "El Seikan mide casi 54 kilómetros frente a unos 50, pero solo unos 23 van bajo el mar, frente a unos 38 del canal de la Mancha. Pensar que el más largo tiene también más tramo submarino es el error más fácil, y no se cumple.",
+   "dificultad": "dificil",
+   "afirmaciones": [
+    "A02",
+    "A21"
+   ],
+   "diapositiva": 12,
+   "caduca": false,
+   "retirada": false
+  }
+ ]
+}

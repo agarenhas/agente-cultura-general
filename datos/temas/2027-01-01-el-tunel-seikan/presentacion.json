@@ -1,0 +1,526 @@
+{
+  "tema_id": "2027-01-01-el-tunel-seikan",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "El túnel Seikan",
+      "gancho": "Un tren que pasa por debajo del mar, en Japón",
+      "imagen": "I1",
+      "afirmaciones": [
+        "A01",
+        "A02"
+      ],
+      "notas": ""
+    },
+    {
+      "tipo": "contexto",
+      "titulo": "Un tren por debajo del mar",
+      "que_es": {
+        "texto": "Un túnel para trenes que une las islas japonesas de Honshu y Hokkaido.",
+        "afirmaciones": [
+          "A01"
+        ]
+      },
+      "donde_y_cuando": {
+        "texto": "Pasa bajo el estrecho de Tsugaru, en Japón. Los trenes lo usan desde 1988.",
+        "afirmaciones": [
+          "A01",
+          "A10"
+        ]
+      },
+      "por_que_importa": {
+        "texto": "Cuando se inauguró era el túnel ferroviario más largo del mundo.",
+        "afirmaciones": [
+          "A19"
+        ]
+      },
+      "afirmaciones": [
+        "A01",
+        "A02",
+        "A06",
+        "A19",
+        "A22"
+      ],
+      "notas": "El túnel Seikan es un túnel ferroviario, es decir, hecho para trenes. Está en Japón y une dos de sus islas, Honshu y Hokkaido. Entre ellas hay un estrecho, que es un paso de mar angosto entre dos tierras. El túnel lo cruza por debajo. Entró en servicio en 1988 y en aquel momento ningún otro túnel ferroviario del mundo era tan largo."
+    },
+    {
+      "tipo": "idea_clave",
+      "titulo": "Se avanzó averiguando y sellando la roca",
+      "frases": [
+        {
+          "texto": "Antes de avanzar, se perforaba para saber qué roca había delante.",
+          "afirmaciones": [
+            "A12"
+          ]
+        },
+        {
+          "texto": "Contra el agua, se inyectaban en la roca productos que la sellaban.",
+          "afirmaciones": [
+            "A14"
+          ]
+        },
+        {
+          "texto": "Una galería más pequeña, llamada piloto, iba abriendo camino.",
+          "afirmaciones": [
+            "A11",
+            "A24"
+          ]
+        }
+      ],
+      "afirmaciones": [
+        "A11",
+        "A12",
+        "A14",
+        "A24"
+      ],
+      "notas": "Esta es la respuesta corta a cómo se excavó. Desde la superficie del mar no se podía estudiar bien el terreno, así que había que explorarlo desde dentro de la propia obra. Además, el agua amenazaba con entrar, y antes de excavar se sellaba la roca. Y no se abrió un único túnel: una galería piloto, es decir, una excavación más pequeña, iba por delante. En las siguientes diapositivas se ve cada paso."
+    },
+    {
+      "tipo": "mapa",
+      "titulo": "El estrecho separa dos grandes islas",
+      "region": "mundo",
+      "lugares": [
+        {
+          "nombre": "Honshu",
+          "lat": 37.0,
+          "lon": 138.6,
+          "texto": "La isla al sur del estrecho.",
+          "afirmaciones": [
+            "A01",
+            "A03"
+          ]
+        },
+        {
+          "nombre": "Estrecho de Tsugaru",
+          "lat": 41.45,
+          "lon": 140.5,
+          "texto": "El paso de mar que cruza el túnel.",
+          "destacado": true,
+          "afirmaciones": [
+            "A01",
+            "A03"
+          ]
+        },
+        {
+          "nombre": "Hokkaido",
+          "lat": 43.4,
+          "lon": 142.8,
+          "texto": "La isla al norte del estrecho.",
+          "afirmaciones": [
+            "A01",
+            "A03"
+          ]
+        }
+      ],
+      "afirmaciones": [
+        "A01",
+        "A03",
+        "A22"
+      ],
+      "notas": "Honshu y Hokkaido están separadas por el estrecho de Tsugaru. Un estrecho es un paso de mar angosto entre dos tierras, y este además comunica dos grandes masas de agua: el mar del Japón, al oeste, y el océano Pacífico, al este. El túnel se construyó para que los trenes pudieran pasar de una isla a la otra por debajo de ese brazo de mar."
+    },
+    {
+      "tipo": "foto",
+      "titulo": "Un temporal dio el empujón decisivo",
+      "imagen": "I2",
+      "texto": {
+        "texto": "En 1954 se hundieron varios transbordadores, barcos que llevaban pasajeros y trenes o vehículos. La idea del túnel ya existía; la tragedia la impulsó.",
+        "afirmaciones": [
+          "A06",
+          "A07",
+          "A27"
+        ]
+      },
+      "afirmaciones": [
+        "A06",
+        "A07",
+        "A27"
+      ],
+      "notas": "Antes del túnel, el mar era un obstáculo que podía ser peligroso. En 1954 un temporal hundió varios transbordadores, que son barcos preparados para cruzar de una orilla a otra viajeros junto con vehículos o trenes. Aquel desastre fue decisivo para que el túnel se construyera. Pero no fue entonces cuando se le ocurrió a alguien: la idea ya existía y la tragedia la impulsó."
+    },
+    {
+      "tipo": "cronologia",
+      "titulo": "De los primeros planes al tren pasó medio siglo",
+      "hitos": [
+        {
+          "cuando": "1939",
+          "que": "Se empieza a planear el túnel.",
+          "afirmaciones": [
+            "A05"
+          ]
+        },
+        {
+          "cuando": "1946",
+          "que": "Arrancan los estudios a fondo del terreno.",
+          "afirmaciones": [
+            "A05"
+          ]
+        },
+        {
+          "cuando": "1954",
+          "que": "Un temporal hunde varios barcos.",
+          "afirmaciones": [
+            "A06"
+          ]
+        },
+        {
+          "cuando": "1964",
+          "que": "Comienzan las obras previas.",
+          "afirmaciones": [
+            "A08"
+          ]
+        },
+        {
+          "cuando": "1971",
+          "que": "Se empieza el túnel principal.",
+          "afirmaciones": [
+            "A09"
+          ]
+        },
+        {
+          "cuando": "1988",
+          "que": "Entra en servicio.",
+          "afirmaciones": [
+            "A10"
+          ],
+          "destacado": true
+        },
+        {
+          "cuando": "2016",
+          "que": "Llega el tren de alta velocidad.",
+          "afirmaciones": [
+            "A18"
+          ]
+        }
+      ],
+      "afirmaciones": [
+        "A05",
+        "A06",
+        "A08",
+        "A09",
+        "A10",
+        "A18"
+      ],
+      "notas": "La obra fue muy larga. Los ferrocarriles japoneses empezaron a planear el túnel antes de la Segunda Guerra Mundial, pero los estudios geológicos a fondo, los que analizan las rocas y el terreno, llegaron después. El temporal de 1954 dio el impulso. Primero hubo excavaciones previas y, tras unos 25 años de estudios, se empezó el túnel principal. El tren de alta velocidad tardó todavía más en llegar."
+    },
+    {
+      "tipo": "imagen_comentada",
+      "titulo": "Va muy por debajo del fondo del mar",
+      "imagen": "I3",
+      "llamadas": [
+        {
+          "x": 0.38,
+          "y": 0.45,
+          "texto": "Hasta 140 metros de agua.",
+          "afirmaciones": [
+            "A04"
+          ]
+        },
+        {
+          "x": 0.42,
+          "y": 0.584,
+          "texto": "Unos 100 metros de terreno entre el mar y el túnel.",
+          "afirmaciones": [
+            "A04"
+          ]
+        },
+        {
+          "x": 0.52,
+          "y": 0.69,
+          "texto": "En total, unos 240 o 250 metros bajo la superficie.",
+          "afirmaciones": [
+            "A04"
+          ]
+        },
+        {
+          "x": 0.72,
+          "y": 0.55,
+          "texto": "De casi 54 kilómetros, unos 23 van bajo el mar.",
+          "afirmaciones": [
+            "A02"
+          ]
+        }
+      ],
+      "afirmaciones": [
+        "A02",
+        "A04"
+      ],
+      "notas": "El dibujo muestra el túnel de lado, como si se cortara la tierra. Las alturas están exageradas para que se entienda. El túnel baja desde una isla, pasa por debajo del estrecho y vuelve a subir hasta la otra. Mide casi 54 kilómetros en total, y unos 23 discurren bajo el mar. En la parte más honda quedan por encima el agua y una gruesa capa de terreno."
+    },
+    {
+      "tipo": "foto",
+      "titulo": "La roca estaba rota y llena de agua",
+      "imagen": "I4",
+      "texto": {
+        "texto": "Había fallas, que son fracturas en las que la roca se ha desplazado, y capas con agua a gran presión. A veces el agua inundó las galerías.",
+        "afirmaciones": [
+          "A13",
+          "A15",
+          "A23"
+        ]
+      },
+      "afirmaciones": [
+        "A12",
+        "A13",
+        "A15",
+        "A23"
+      ],
+      "notas": "Aquí está la gran dificultad. Bajo el estrecho había rocas de origen volcánico y otras formadas por sedimentos, además de fallas: fracturas del terreno a cuyos lados los bloques de roca se han desplazado. Algunas capas guardaban agua a gran presión. Hubo irrupciones graves que llegaron a inundar tramos de las galerías. Y desde la superficie del mar no se podía estudiar bien lo que esperaba delante."
+    },
+    {
+      "tipo": "proceso",
+      "titulo": "Así avanzaban sin ver lo que venía",
+      "pasos": [
+        {
+          "texto": "Perforar agujeros de exploración desde dentro del túnel.",
+          "afirmaciones": [
+            "A12"
+          ]
+        },
+        {
+          "texto": "Averiguar qué roca hay más adelante.",
+          "afirmaciones": [
+            "A12"
+          ]
+        },
+        {
+          "texto": "Inyectar a presión productos que sellan la roca y frenan el agua.",
+          "afirmaciones": [
+            "A14",
+            "A25"
+          ],
+          "destacado": true
+        },
+        {
+          "texto": "Excavar el tramo ya preparado.",
+          "afirmaciones": [
+            "A14"
+          ]
+        }
+      ],
+      "afirmaciones": [
+        "A12",
+        "A14",
+        "A25"
+      ],
+      "notas": "Como desde arriba no se podía conocer bien el terreno, los constructores perforaban sondeos desde dentro de la obra, es decir, agujeros para explorar lo que había más adelante. Con esa información se preparaba el avance. Para frenar el agua se inyectaban productos en la roca. Inyectar el terreno consiste en meter a presión un material, como cemento, que se endurece y lo refuerza o lo vuelve impermeable."
+    },
+    {
+      "tipo": "comparativa",
+      "titulo": "Una galería pequeña iba abriendo camino",
+      "columnas": [
+        "Galería piloto",
+        "Túnel principal"
+      ],
+      "filas": [
+        {
+          "criterio": "Tamaño",
+          "valores": [
+            "Más pequeña",
+            "El mayor, el definitivo"
+          ],
+          "afirmaciones": [
+            "A24"
+          ]
+        },
+        {
+          "criterio": "Cuándo avanza",
+          "valores": [
+            "Primero, por delante",
+            "Después de la piloto"
+          ],
+          "afirmaciones": [
+            "A11",
+            "A24"
+          ]
+        },
+        {
+          "criterio": "Para qué",
+          "valores": [
+            "Abrir camino",
+            "Que pasen los trenes"
+          ],
+          "afirmaciones": [
+            "A11",
+            "A24"
+          ]
+        }
+      ],
+      "afirmaciones": [
+        "A11",
+        "A24"
+      ],
+      "notas": "No se excavó un solo túnel, sino tres galerías, es decir, tres excavaciones alargadas bajo tierra: una piloto, otra de servicio y el túnel principal. La piloto es más pequeña que el túnel definitivo, se abre primero y va por delante. El túnel principal es el que hoy recorren los trenes. Así, la excavación grande llegaba a un terreno por el que ya había pasado otra menor."
+    },
+    {
+      "tipo": "fichas",
+      "titulo": "Hoy pasan trenes rápidos y convencionales",
+      "fichas": [
+        {
+          "nombre": "Vías compartidas",
+          "imagen": "I7",
+          "texto": "Desde 2016 lo cruza el Shinkansen, el tren japonés de alta velocidad, junto a trenes convencionales.",
+          "afirmaciones": [
+            "A16",
+            "A18",
+            "A26"
+          ]
+        },
+        {
+          "nombre": "Paradas de emergencia",
+          "imagen": "I6",
+          "texto": "Se equipó con dos puntos, llamados estaciones, donde detener un tren en caso de incendio.",
+          "afirmaciones": [
+            "A17"
+          ]
+        }
+      ],
+      "afirmaciones": [
+        "A16",
+        "A17",
+        "A18",
+        "A26"
+      ],
+      "notas": "El túnel se proyectó desde el principio para dos clases de tren: los convencionales y los Shinkansen, que es el nombre de la red japonesa de trenes de alta velocidad. Desde 2016 la línea Hokkaido Shinkansen lo cruza y comparte el paso con los demás. Bajo tierra hay que prever emergencias, y por eso se dotó de dos puntos donde detener un tren si hay un incendio."
+    },
+    {
+      "tipo": "grafico",
+      "titulo": "Ya no es el más largo del mundo",
+      "forma": "barras",
+      "unidad": "Longitud total en kilómetros (aproximada)",
+      "fuente": "Larousse, Treccani y Banco Mundial",
+      "puntos": [
+        {
+          "etiqueta": "San Gotardo (Suiza)",
+          "valor": 57,
+          "afirmaciones": [
+            "A20"
+          ]
+        },
+        {
+          "etiqueta": "Seikan (Japón)",
+          "valor": 54,
+          "destacado": true,
+          "afirmaciones": [
+            "A02"
+          ]
+        },
+        {
+          "etiqueta": "Canal de la Mancha",
+          "valor": 50,
+          "afirmaciones": [
+            "A21"
+          ]
+        }
+      ],
+      "afirmaciones": [
+        "A02",
+        "A19",
+        "A20",
+        "A21"
+      ],
+      "notas": "Cuando se inauguró, el Seikan era el túnel ferroviario más largo del mundo. Después lo superó el túnel de base del San Gotardo, en Suiza. El túnel bajo el canal de la Mancha, entre Francia e Inglaterra, es algo más corto que el japonés, pero tiene mucho más tramo bajo el mar: unos 38 kilómetros frente a 23. Las cifras del gráfico son longitudes totales."
+    },
+    {
+      "tipo": "resumen",
+      "titulo": "Cinco cosas para recordar",
+      "puntos": [
+        {
+          "texto": "Une por tren las islas de Honshu y Hokkaido, bajo el estrecho de Tsugaru.",
+          "afirmaciones": [
+            "A01"
+          ]
+        },
+        {
+          "texto": "Mide casi 54 kilómetros; unos 23 van bajo el mar.",
+          "afirmaciones": [
+            "A02"
+          ]
+        },
+        {
+          "texto": "El temporal de 1954 impulsó una idea que ya existía.",
+          "afirmaciones": [
+            "A06",
+            "A07"
+          ]
+        },
+        {
+          "texto": "Se exploraba y sellaba la roca antes de excavar, con una galería piloto por delante.",
+          "afirmaciones": [
+            "A11",
+            "A12",
+            "A14"
+          ]
+        },
+        {
+          "texto": "Fue el túnel ferroviario más largo del mundo, hasta que lo superó el del San Gotardo.",
+          "afirmaciones": [
+            "A19",
+            "A20"
+          ]
+        }
+      ],
+      "afirmaciones": [
+        "A01",
+        "A02",
+        "A06",
+        "A11",
+        "A12",
+        "A14",
+        "A19",
+        "A20"
+      ],
+      "notas": "El Seikan muestra cómo se puede abrir camino donde apenas se ve lo que hay delante. La respuesta no fue una sola técnica, sino varias a la vez: explorar desde dentro, sellar la roca y avanzar con galerías auxiliares. Aunque otro túnel ferroviario lo haya superado en longitud, sigue uniendo por tren dos grandes islas de Japón por debajo del mar."
+    }
+  ],
+  "imagenes": [
+    {
+      "clave": "I1",
+      "archivo": "medios/i1.jpg",
+      "alt": "Boca del túnel Seikan en el lado de Honshu, con las vías entrando en la oscuridad",
+      "autor": "Bmazerolles",
+      "licencia": "CC BY-SA 4.0",
+      "enlace": "https://commons.wikimedia.org/wiki/File:Seikan_Tunnel_entrance_-_dual-gauge_track.jpg"
+    },
+    {
+      "clave": "I2",
+      "archivo": "medios/i2.jpg",
+      "alt": "Transbordador volcado en el mar, remolcado tras el temporal de 1954",
+      "autor": "朝日新聞社",
+      "licencia": "Dominio público",
+      "enlace": "https://commons.wikimedia.org/wiki/File:Toya-maru_1955.JPG"
+    },
+    {
+      "clave": "I3",
+      "archivo": "medios/i3.jpg",
+      "alt": "Perfil del túnel: baja desde Honshu, pasa bajo el fondo del mar y sube hasta Hokkaido",
+      "autor": "Commander Keane",
+      "licencia": "CC BY-SA 3.0",
+      "enlace": "https://commons.wikimedia.org/wiki/File:Seikan_Tunnel_profile_diagram.svg"
+    },
+    {
+      "clave": "I4",
+      "archivo": "medios/i4.jpg",
+      "alt": "Interior oscuro del túnel Seikan, con las vías y una luz al fondo",
+      "autor": "Risto Kaijaluoto",
+      "licencia": "CC BY 3.0",
+      "enlace": "https://commons.wikimedia.org/wiki/File:Inside_seikan_tunnel.JPG"
+    },
+    {
+      "clave": "I6",
+      "archivo": "medios/i6.jpg",
+      "alt": "Andén de la estación de Yoshioka, dentro del túnel",
+      "autor": "Encino ( talk / Contributions ) at the Chinese Wikipedia",
+      "licencia": "CC BY-SA 3.0",
+      "enlace": "https://commons.wikimedia.org/wiki/File:Seikan-tunnel-yoshioka.jpg"
+    },
+    {
+      "clave": "I7",
+      "archivo": "medios/i7.jpg",
+      "alt": "Tren de mercancías en la línea del túnel, en el lado de Hokkaido",
+      "autor": "Toshinori baba",
+      "licencia": "CC BY-SA 4.0",
+      "enlace": "https://commons.wikimedia.org/wiki/File:Kaikyou_line_kikonai_direction.JPG"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "2027-01-01-el-tunel-seikan",
+  "numero": 7,
+  "fecha": "2027-01-01",
+  "catalogo_id": "asia_oceania-ciencia-001",
+  "titulo": "El túnel Seikan",
+  "pregunta": "¿Cómo se excavó un túnel bajo el mar entre Honshu y Hokkaido?",
+  "qid": "Q99250",
+  "ambito": "asia_oceania",
+  "categoria": "ciencia",
+  "prob_ambito": 0.227273,
+  "prob_categoria": 0.229167,
+  "semilla": 207263125686729,
+  "version_pesos": "2f809cfb"
+}
