@@ -1,0 +1,15 @@
+{
+  "id": "2027-01-02-giovanni-boccaccio",
+  "numero": 8,
+  "fecha": "2027-01-02",
+  "catalogo_id": "europa-literatura-005",
+  "titulo": "Giovanni Boccaccio",
+  "pregunta": "¿Cómo está construido el Decamerón?",
+  "qid": "Q1402",
+  "ambito": "europa",
+  "categoria": "literatura",
+  "prob_ambito": 0.299539,
+  "prob_categoria": 0.257611,
+  "semilla": 44372461778666,
+  "version_pesos": "2f809cfb"
+}

@@ -1,0 +1,608 @@
+{
+  "tema_id": "2027-01-02-giovanni-boccaccio",
+  "rehacer": false,
+  "motivo_rehacer": null,
+  "polemico": false,
+  "afirmaciones": [
+    {
+      "id": "A01",
+      "veredicto": "corregida",
+      "texto_final": "Giovanni Boccaccio fue un escritor italiano nacido en 1313, probablemente en Florencia (también se han propuesto Certaldo y, con menos apoyo, París), y muerto en Certaldo en 1375.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/enciclopedia/giovanni-boccaccio_(Dizionario-Biografico)/",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/giovanni-boccaccio",
+        "https://www.larousse.fr/encyclopedie/personnage/Boccace/109210"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": "Faltaba Certaldo, que el Dizionario Biografico y Larousse dan como alternativa; ambos rechazan o ponen en duda París."
+    },
+    {
+      "id": "A02",
+      "veredicto": "confirmada",
+      "texto_final": "Boccaccio era hijo de un mercader y de joven fue enviado a Nápoles para aprender el oficio al servicio de la compañía bancaria florentina de los Bardi.",
+      "paginas_abiertas": [
+        "https://www.larousse.fr/encyclopedie/personnage/Boccace/109210",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/giovanni-boccaccio",
+        "https://www.treccani.it/enciclopedia/giovanni-boccaccio_(Dizionario-Biografico)/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A03",
+      "veredicto": "confirmada",
+      "texto_final": "El Decamerón es una colección de cien cuentos que Boccaccio escribió a mediados del siglo XIV, entre 1348 y 1353; las fuentes varían y algunas acotan la redacción entre 1349 y 1351.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/enciclopedia/giovanni-boccaccio_(Dizionario-Biografico)/",
+        "https://www.larousse.fr/encyclopedie/oeuvre/le_D%C3%A9cam%C3%A9ron/115876",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/el-decamero",
+        "https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/article/epidemics-black-death-terror-in-florence-1348-by-giovanni-boccaccio-psychiatry-in-literature/CA63F01A2086089EFEEA022FCF31D30C"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/article/epidemics-black-death-terror-in-florence-1348-by-giovanni-boccaccio-psychiatry-in-literature/CA63F01A2086089EFEEA022FCF31D30C",
+          "titulo": "Epidemics: black death terror in Florence, 1348",
+          "editor": "The British Journal of Psychiatry (Cambridge University Press)",
+          "nivel": 2,
+          "consultada": "2027-01-02",
+          "apoyo": "Fecha el Decamerón entre 1349 y 1353."
+        }
+      ],
+      "motivo": null
+    },
+    {
+      "id": "A04",
+      "veredicto": "confirmada",
+      "texto_final": "El título Decamerón alude a los diez días durante los que se cuentan las historias; procede de las palabras griegas para «diez días».",
+      "paginas_abiertas": [
+        "https://www.treccani.it/enciclopedia/decameron/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13235394/",
+        "https://cvc.cervantes.es/el_rinconete/anteriores/abril_00/10042000_resultados.htm",
+        "https://www.treccani.it/magazine/lingua_italiana/articoli/percorsi/percorsi_470.html"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://cvc.cervantes.es/el_rinconete/anteriores/abril_00/10042000_resultados.htm",
+          "titulo": "Rinconete. Ganadores de los concursos, 10 de abril de 2000",
+          "editor": "Centro Virtual Cervantes",
+          "nivel": 1,
+          "consultada": "2027-01-02",
+          "apoyo": "Decamerón significa diez días, de las voces griegas que designan «diez» y «día»."
+        }
+      ],
+      "motivo": null
+    },
+    {
+      "id": "A05",
+      "veredicto": "corregida",
+      "texto_final": "Tras un proemio, la primera jornada arranca con la descripción de la peste que asoló Florencia en 1348, de la que huyen los personajes que después contarán los cuentos.",
+      "paginas_abiertas": [
+        "https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/article/epidemics-black-death-terror-in-florence-1348-by-giovanni-boccaccio-psychiatry-in-literature/CA63F01A2086089EFEEA022FCF31D30C",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/el-decamero",
+        "https://dialnet.unirioja.es/descarga/articulo/6346619.pdf",
+        "https://dialnet.unirioja.es/descarga/articulo/10927101.pdf",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13235394/",
+        "https://www.larousse.fr/encyclopedie/personnage/Boccace/109210",
+        "https://www.treccani.it/enciclopedia/decameron/"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/6346619.pdf",
+          "titulo": "Del gentil conversador al discreto lector (J. R. Muñoz Sánchez), eHumanista 38",
+          "editor": "Dialnet",
+          "nivel": 2,
+          "consultada": "2027-01-02",
+          "apoyo": "Distingue el proemio, donde el autor presenta el libro, de la historia de los jóvenes que huyen de la peste de 1348."
+        }
+      ],
+      "motivo": "El libro no se abre con la peste, sino con un proemio; la peste abre la primera jornada."
+    },
+    {
+      "id": "A06",
+      "veredicto": "corregida",
+      "texto_final": "Los narradores del Decamerón son diez jóvenes, siete mujeres y tres hombres, que se retiran al campo, en las afueras de Florencia, para escapar de la peste.",
+      "paginas_abiertas": [
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/el-decamero",
+        "https://www.larousse.fr/encyclopedie/personnage/Boccace/109210",
+        "https://dialnet.unirioja.es/descarga/articulo/10927101.pdf",
+        "https://dialnet.unirioja.es/descarga/articulo/6346619.pdf",
+        "https://www.treccani.it/magazine/lingua_italiana/articoli/percorsi/percorsi_470.html"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/6346619.pdf",
+          "titulo": "Del gentil conversador al discreto lector (J. R. Muñoz Sánchez), eHumanista 38",
+          "editor": "Dialnet",
+          "nivel": 2,
+          "consultada": "2027-01-02",
+          "apoyo": "Siete mujeres y tres hombres se retiran sucesivamente a dos palacios del campo toscano para escapar de la peste."
+        }
+      ],
+      "motivo": "No se quedan en una sola villa: se alojan sucesivamente en dos casas."
+    },
+    {
+      "id": "A07",
+      "veredicto": "confirmada",
+      "texto_final": "Cada uno de los diez jóvenes cuenta un cuento por jornada durante diez jornadas, lo que suma los cien relatos.",
+      "paginas_abiertas": [
+        "https://www.larousse.fr/encyclopedie/personnage/Boccace/109210",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/el-decamero",
+        "https://www.cambridge.org/core/books/abs/boccaccio-decameron/decameron/BE19BC6EB7005755DC3041DB3793AC95"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://www.cambridge.org/core/books/abs/boccaccio-decameron/decameron/BE19BC6EB7005755DC3041DB3793AC95",
+          "titulo": "The Decameron (D. Wallace, Boccaccio: Decameron, cap. 2)",
+          "editor": "Cambridge University Press",
+          "nivel": 2,
+          "consultada": "2027-01-02",
+          "apoyo": "Cien cuentos narrados en diez días por siete mujeres y tres hombres jóvenes."
+        }
+      ],
+      "motivo": null
+    },
+    {
+      "id": "A08",
+      "veredicto": "confirmada",
+      "texto_final": "La obra es un relato marco: la historia de los diez jóvenes envuelve y ordena los cien cuentos que ellos mismos narran.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/magazine/lingua_italiana/articoli/percorsi/percorsi_470.html",
+        "https://dialnet.unirioja.es/descarga/articulo/4128842.pdf",
+        "https://dialnet.unirioja.es/descarga/articulo/6346619.pdf"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/6346619.pdf",
+          "titulo": "Del gentil conversador al discreto lector (J. R. Muñoz Sánchez), eHumanista 38",
+          "editor": "Dialnet",
+          "nivel": 2,
+          "consultada": "2027-01-02",
+          "apoyo": "El marco clasifica y cohesiona las novelas, les da unidad orgánica y determina su sentido."
+        }
+      ],
+      "motivo": null
+    },
+    {
+      "id": "A09",
+      "veredicto": "corregida",
+      "texto_final": "En cada jornada uno de los jóvenes actúa como rey o reina: dirige al grupo y, salvo en las dos jornadas de tema libre, fija el asunto de los cuentos.",
+      "paginas_abiertas": [
+        "https://www.larousse.fr/encyclopedie/personnage/Boccace/109210",
+        "https://dialnet.unirioja.es/descarga/articulo/4128842.pdf",
+        "https://dialnet.unirioja.es/descarga/articulo/6346619.pdf"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/6346619.pdf",
+          "titulo": "Del gentil conversador al discreto lector (J. R. Muñoz Sánchez), eHumanista 38",
+          "editor": "Dialnet",
+          "nivel": 2,
+          "consultada": "2027-01-02",
+          "apoyo": "Nombra a quien reina en cada jornada y el tema que propone; la primera y la novena son libres."
+        }
+      ],
+      "motivo": "Tal como estaba contradecía a A10: en la primera y la novena no hay tema fijado."
+    },
+    {
+      "id": "A10",
+      "veredicto": "confirmada",
+      "texto_final": "En la primera y en la novena jornada no hay tema obligado: cada narrador cuenta lo que quiere.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/enciclopedia/giovanni-boccaccio_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)/",
+        "https://dialnet.unirioja.es/descarga/articulo/4128842.pdf",
+        "https://dialnet.unirioja.es/descarga/articulo/6346619.pdf",
+        "https://www.treccani.it/enciclopedia/decameron/"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/6346619.pdf",
+          "titulo": "Del gentil conversador al discreto lector (J. R. Muñoz Sánchez), eHumanista 38",
+          "editor": "Dialnet",
+          "nivel": 2,
+          "consultada": "2027-01-02",
+          "apoyo": "El primer día cada uno habla de lo que quiera; en el noveno, Emilia elige tema libre."
+        }
+      ],
+      "motivo": null
+    },
+    {
+      "id": "A11",
+      "veredicto": "confirmada",
+      "texto_final": "A lo largo de las jornadas los temas recorren, entre otros, la fortuna, los amores desgraciados y felices, el ingenio, las burlas y, al final, las acciones generosas o caballerescas.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/enciclopedia/decameron/",
+        "https://dialnet.unirioja.es/descarga/articulo/4128842.pdf",
+        "https://www.treccani.it/enciclopedia/giovanni-boccaccio_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A12",
+      "veredicto": "corregida",
+      "texto_final": "Dioneo, uno de los tres narradores varones, obtiene al final de la primera jornada el privilegio de no ajustarse al tema y de contar siempre el último.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/magazine/lingua_italiana/articoli/percorsi/percorsi_470.html",
+        "https://dialnet.unirioja.es/descarga/articulo/4128842.pdf",
+        "https://dialnet.unirioja.es/descarga/articulo/6346619.pdf"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/6346619.pdf",
+          "titulo": "Del gentil conversador al discreto lector (J. R. Muñoz Sánchez), eHumanista 38",
+          "editor": "Dialnet",
+          "nivel": 2,
+          "consultada": "2027-01-02",
+          "apoyo": "Al final de la primera jornada Dioneo obtiene la prerrogativa de elegir asunto y de narrar siempre el último."
+        }
+      ],
+      "motivo": "El privilegio no rige desde el principio: lo obtiene al acabar la primera jornada."
+    },
+    {
+      "id": "A13",
+      "veredicto": "confirmada",
+      "texto_final": "Los jóvenes no cuentan historias los viernes ni los sábados, de modo que las diez jornadas de narración se reparten en unas dos semanas.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/magazine/lingua_italiana/articoli/percorsi/percorsi_470.html",
+        "https://www.larousse.fr/encyclopedie/personnage/Boccace/109210",
+        "https://dialnet.unirioja.es/descarga/articulo/4128842.pdf"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A14",
+      "veredicto": "corregida",
+      "texto_final": "Cada una de las diez jornadas termina con una balada cantada por uno de los jóvenes, de modo que el libro incluye diez baladas junto a los cuentos en prosa.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/magazine/lingua_italiana/articoli/percorsi/percorsi_549.html",
+        "https://dialnet.unirioja.es/descarga/articulo/10927101.pdf"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": "Las baladas son diez, pero no los únicos versos: algún cuento contiene otros poemas."
+    },
+    {
+      "id": "A15",
+      "veredicto": "corregida",
+      "texto_final": "El manuscrito de Berlín conocido como Hamilton 90 es una copia del Decamerón hecha de mano del propio Boccaccio en sus últimos años, hacia 1370.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/enciclopedia/giovanni-boccaccio_(Dizionario-Biografico)/",
+        "https://cvc.cervantes.es/literatura/aih/pdf/17/aih_17_2_034.pdf",
+        "https://www.treccani.it/enciclopedia/giovanni-boccaccio_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)/",
+        "https://www.cambridge.org/core/books/abs/boccaccio-decameron/decameron/BE19BC6EB7005755DC3041DB3793AC95",
+        "https://dialnet.unirioja.es/descarga/articulo/6346619.pdf",
+        "https://www.treccani.it/magazine/lingua_italiana/articoli/percorsi/percorsi_470.html"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-boccaccio_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)/",
+          "titulo": "Giovanni Boccaccio (Storia della civiltà europea)",
+          "editor": "Istituto della Enciclopedia Italiana (Treccani)",
+          "nivel": 2,
+          "consultada": "2027-01-02",
+          "apoyo": "Boccaccio dejó un manuscrito autógrafo del Decamerón; la última versión manuscrita es de 1370."
+        },
+        {
+          "url": "https://www.cambridge.org/core/books/abs/boccaccio-decameron/decameron/BE19BC6EB7005755DC3041DB3793AC95",
+          "titulo": "The Decameron (D. Wallace, Boccaccio: Decameron, cap. 2)",
+          "editor": "Cambridge University Press",
+          "nivel": 2,
+          "consultada": "2027-01-02",
+          "apoyo": "Llama al Hamilton 90 de Berlín manuscrito autógrafo y prueba de que Boccaccio escribió las rúbricas."
+        },
+        {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/6346619.pdf",
+          "titulo": "Del gentil conversador al discreto lector (J. R. Muñoz Sánchez), eHumanista 38",
+          "editor": "Dialnet",
+          "nivel": 2,
+          "consultada": "2027-01-02",
+          "apoyo": "El Hamilton 90 es un autógrafo transcrito por Boccaccio en su vejez, seguramente entre 1370 y 1372."
+        }
+      ],
+      "motivo": "La reserva procede de una voz de 1968; las fuentes posteriores abiertas lo dan por autógrafo sin salvedad."
+    },
+    {
+      "id": "A16",
+      "veredicto": "confirmada",
+      "texto_final": "Además de los cuentos, el libro lleva rúbricas o resúmenes: uno general, uno al frente de cada jornada y otro antes de cada uno de los cien relatos.",
+      "paginas_abiertas": [
+        "https://cvc.cervantes.es/literatura/aih/pdf/17/aih_17_2_034.pdf",
+        "https://www.treccani.it/enciclopedia/giovanni-boccaccio_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)/",
+        "https://dialnet.unirioja.es/descarga/articulo/6346619.pdf"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/6346619.pdf",
+          "titulo": "Del gentil conversador al discreto lector (J. R. Muñoz Sánchez), eHumanista 38",
+          "editor": "Dialnet",
+          "nivel": 2,
+          "consultada": "2027-01-02",
+          "apoyo": "Hay un encabezamiento general, rótulos al comienzo de cada jornada y resúmenes antes de cada relato."
+        }
+      ],
+      "motivo": null
+    },
+    {
+      "id": "A17",
+      "veredicto": "confirmada",
+      "texto_final": "La primera línea del libro le pone un segundo nombre, «príncipe Galeotto», por el personaje que ayudó a los amores de Lanzarote y Ginebra.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/magazine/lingua_italiana/articoli/parole/Modi_di_dire12.html",
+        "https://cvc.cervantes.es/literatura/aih/pdf/17/aih_17_2_034.pdf",
+        "https://dialnet.unirioja.es/descarga/articulo/6346619.pdf"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A18",
+      "veredicto": "confirmada",
+      "texto_final": "Boccaccio presenta sus cuentos como entretenimiento y consuelo para las mujeres enamoradas, a las que señala como sus principales lectoras.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/enciclopedia/giovanni-boccaccio_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)/",
+        "https://cvc.cervantes.es/literatura/aih/pdf/17/aih_17_2_034.pdf",
+        "https://dialnet.unirioja.es/descarga/articulo/6346619.pdf"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/6346619.pdf",
+          "titulo": "Del gentil conversador al discreto lector (J. R. Muñoz Sánchez), eHumanista 38",
+          "editor": "Dialnet",
+          "nivel": 2,
+          "consultada": "2027-01-02",
+          "apoyo": "El proemio dice que el libro busca consolar a quienes aman, sobre todo a las mujeres, su destinatario."
+        }
+      ],
+      "motivo": null
+    },
+    {
+      "id": "A19",
+      "veredicto": "corregida",
+      "texto_final": "Boccaccio cuenta que la peste de 1348 mató a más de 100.000 personas en Florencia. Las estimaciones posteriores no coinciden: van de cerca de la mitad de la población a unas tres cuartas partes.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/enciclopedia/firenze-la-peste-nera-del-1348_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)/",
+        "https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/article/epidemics-black-death-terror-in-florence-1348-by-giovanni-boccaccio-psychiatry-in-literature/CA63F01A2086089EFEEA022FCF31D30C",
+        "https://dialnet.unirioja.es/descarga/articulo/10927101.pdf",
+        "https://www.cambridge.org/core/books/abs/boccaccio-decameron/making-of-the-decameron/21FB65916E4B16C5B194BFBAAE365128",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2630035/"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://www.cambridge.org/core/books/abs/boccaccio-decameron/making-of-the-decameron/21FB65916E4B16C5B194BFBAAE365128",
+          "titulo": "The making of the Decameron (D. Wallace, Boccaccio: Decameron, cap. 1)",
+          "editor": "Cambridge University Press",
+          "nivel": 2,
+          "consultada": "2027-01-02",
+          "apoyo": "Las estimaciones de mortalidad en la Florencia de Boccaccio van del 45 al 75 por ciento."
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2630035/",
+          "titulo": "Epidemiology of the Black Death and Successive Waves of Plague (S. K. Cohn Jr.)",
+          "editor": "PubMed Central (NIH)",
+          "nivel": 2,
+          "consultada": "2027-01-02",
+          "apoyo": "Según registros fiscales, Florencia perdió tres cuartas partes o más de su población en el verano de 1348."
+        }
+      ],
+      "motivo": "La cifra de 45.000 solo consta en Treccani y otras estimaciones son bastante más altas; no puede darse como la realista."
+    },
+    {
+      "id": "A20",
+      "veredicto": "confirmada",
+      "texto_final": "El Decamerón no es solo un libro de historias picantes, como lo pintó su fama de obsceno: junto a relatos licenciosos hay otros trágicos y sentimentales, y el ingenio humano es uno de sus grandes temas.",
+      "paginas_abiertas": [
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/el-decamero",
+        "https://www.larousse.fr/encyclopedie/oeuvre/le_D%C3%A9cam%C3%A9ron/115876",
+        "https://www.larousse.fr/encyclopedie/personnage/Boccace/109210",
+        "https://www.treccani.it/enciclopedia/decameron/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A21",
+      "veredicto": "corregida",
+      "texto_final": "Con el Decamerón, Boccaccio se convirtió en el gran modelo del cuento o novela corta de corte realista, una forma que imitaron después otros autores europeos.",
+      "paginas_abiertas": [
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/conte",
+        "https://www.treccani.it/enciclopedia/novella_(Enciclopedia-Italiana)/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": "Las fuentes hablan de la «novella», el relato breve; «novela realista» se entendería como otro género."
+    },
+    {
+      "id": "A22",
+      "veredicto": "confirmada",
+      "texto_final": "En el siglo XVI Margarita de Navarra compuso el Heptamerón siguiendo el modelo del Decamerón.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/enciclopedia/novella_(Enciclopedia-Italiana)/",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/conte",
+        "https://essentiels.bnf.fr/fr/article/cf531582-22b6-44a0-b5bb-d8f13103e4b3-heptameron"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://essentiels.bnf.fr/fr/article/cf531582-22b6-44a0-b5bb-d8f13103e4b3-heptameron",
+          "titulo": "L'Heptaméron",
+          "editor": "Bibliothèque nationale de France",
+          "nivel": 1,
+          "consultada": "2027-01-02",
+          "apoyo": "Colección de relatos escrita sobre el modelo del Decamerón, inacabada al morir Margarita en 1549."
+        }
+      ],
+      "motivo": null
+    },
+    {
+      "id": "A23",
+      "veredicto": "corregida",
+      "texto_final": "La traducción catalana del Decamerón, de autor anónimo, está fechada en 1429 en Sant Cugat del Vallès.",
+      "paginas_abiertas": [
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/el-decamero",
+        "https://dialnet.unirioja.es/descarga/articulo/600190.pdf",
+        "https://cvc.cervantes.es/literatura/aiso/pdf/05/aiso_5_068.pdf",
+        "https://www.treccani.it/enciclopedia/novella_(Enciclopedia-Italiana)/"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": "1429 es la fecha del códice, en que se dio por acabada la versión, no necesariamente la de todo el trabajo."
+    },
+    {
+      "id": "A24",
+      "veredicto": "confirmada",
+      "texto_final": "En 1496 se imprimió en Sevilla la traducción castellana, con el título «Las cien novelas de Juan Bocacio», que se reeditó cuatro veces hasta mediados del siglo XVI.",
+      "paginas_abiertas": [
+        "https://dialnet.unirioja.es/descarga/articulo/6346469.pdf",
+        "https://dialnet.unirioja.es/descarga/articulo/600190.pdf",
+        "https://xn--revistadefilologiaespaola-uoc.revistas.csic.es/index.php/rfe/article/download/1289/1579/1590"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://xn--revistadefilologiaespaola-uoc.revistas.csic.es/index.php/rfe/article/download/1289/1579/1590",
+          "titulo": "El incunable del Decameron en castellano (Sevilla, 1496): todo problemas (D. González Ramírez)",
+          "editor": "Revista de Filología Española (CSIC)",
+          "nivel": 1,
+          "consultada": "2027-01-02",
+          "apoyo": "Las cien novelas salió en Sevilla en 1496 y se reeditó en 1524, 1539, 1543 y 1550."
+        }
+      ],
+      "motivo": null
+    },
+    {
+      "id": "A25",
+      "veredicto": "corregida",
+      "texto_final": "La edición castellana de 1496 no reprodujo fielmente la construcción del original: suprimió la división en jornadas y colocó los cuentos en otro orden.",
+      "paginas_abiertas": [
+        "https://dialnet.unirioja.es/descarga/articulo/6346469.pdf",
+        "https://cvc.cervantes.es/literatura/aiso/pdf/05/aiso_5_068.pdf",
+        "https://xn--revistadefilologiaespaola-uoc.revistas.csic.es/index.php/rfe/article/download/1289/1579/1590"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://xn--revistadefilologiaespaola-uoc.revistas.csic.es/index.php/rfe/article/download/1289/1579/1590",
+          "titulo": "El incunable del Decameron en castellano (Sevilla, 1496): todo problemas (D. González Ramírez)",
+          "editor": "Revista de Filología Española (CSIC)",
+          "nivel": 1,
+          "consultada": "2027-01-02",
+          "apoyo": "La edición sevillana no mantiene la división en jornadas y desordena los cuentos, pero conserva marco hasta el cuento 61."
+        }
+      ],
+      "motivo": "Que redujera el marco al mínimo se discute: el estudio del CSIC lo ve presente con regularidad hasta el cuento 61."
+    },
+    {
+      "id": "A26",
+      "veredicto": "confirmada",
+      "texto_final": "En 1559 la Inquisición española incluyó el Decamerón en el Índice de libros prohibidos del inquisidor Fernando de Valdés.",
+      "paginas_abiertas": [
+        "https://cvc.cervantes.es/lengua/anuario/anuario_13/alvar/p06.htm",
+        "https://dialnet.unirioja.es/descarga/articulo/6346469.pdf",
+        "https://xn--revistadefilologiaespaola-uoc.revistas.csic.es/index.php/rfe/article/download/1289/1579/1590",
+        "https://dialnet.unirioja.es/descarga/articulo/600190.pdf"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://xn--revistadefilologiaespaola-uoc.revistas.csic.es/index.php/rfe/article/download/1289/1579/1590",
+          "titulo": "El incunable del Decameron en castellano (Sevilla, 1496): todo problemas (D. González Ramírez)",
+          "editor": "Revista de Filología Española (CSIC)",
+          "nivel": 1,
+          "consultada": "2027-01-02",
+          "apoyo": "La traducción castellana se reeditó hasta que entró en el índice de libros prohibidos de 1559."
+        }
+      ],
+      "motivo": null
+    },
+    {
+      "id": "A27",
+      "veredicto": "confirmada",
+      "texto_final": "Un relato marco, en italiano «cornice», es una narración que enlaza y encuadra otras historias que se cuentan dentro de ella.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/vocabolario/cornice2/",
+        "https://dialnet.unirioja.es/descarga/articulo/4128842.pdf",
+        "https://dialnet.unirioja.es/descarga/articulo/6346619.pdf"
+      ],
+      "fuentes_nuevas": [
+        {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/6346619.pdf",
+          "titulo": "Del gentil conversador al discreto lector (J. R. Muñoz Sánchez), eHumanista 38",
+          "editor": "Dialnet",
+          "nivel": 2,
+          "consultada": "2027-01-02",
+          "apoyo": "El marco es la estructura que clasifica y cohesiona las novelas y les da unidad."
+        }
+      ],
+      "motivo": null
+    },
+    {
+      "id": "A28",
+      "veredicto": "confirmada",
+      "texto_final": "«Novella» es la palabra italiana para un relato breve, normalmente en prosa; en castellano equivale a cuento o novela corta.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/vocabolario/novella/",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/conte"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A29",
+      "veredicto": "confirmada",
+      "texto_final": "La peste negra fue la gran epidemia de peste que azotó Asia y Europa a mediados del siglo XIV.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/vocabolario/peste/",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/la-pesta-negra"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A30",
+      "veredicto": "confirmada",
+      "texto_final": "Una rúbrica es, en los manuscritos e impresos antiguos, el título o encabezamiento escrito en tinta roja.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/vocabolario/rubrica/",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/rubrica-5"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A31",
+      "veredicto": "confirmada",
+      "texto_final": "La balada medieval era un poema ligado al canto y al baile, con un estribillo que se repetía.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/vocabolario/ballata/",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/balada-3"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A32",
+      "veredicto": "confirmada",
+      "texto_final": "El Índice de libros prohibidos era la lista de obras que la Iglesia católica consideraba dañinas para la fe o la moral de los fieles y prohibía leer.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/enciclopedia/indice_(Enciclopedia-Italiana)/",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/index-de-llibres-prohibits"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    },
+    {
+      "id": "A33",
+      "veredicto": "confirmada",
+      "texto_final": "Expurgar un libro es quitarle o modificarle los pasajes que se consideran inaceptables.",
+      "paginas_abiertas": [
+        "https://www.treccani.it/vocabolario/espurgare/",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/expurgar"
+      ],
+      "fuentes_nuevas": [],
+      "motivo": null
+    }
+  ],
+  "neutralidad": {
+    "veredicto": "correcta",
+    "notas": [
+      "Tema no polémico. Las discrepancias entre fuentes (lugar de nacimiento, fechas de redacción, mortalidad de la peste) quedan dichas en el texto de A01, A03 y A19.",
+      "A19: no usar la cifra de 45.000 del campo «cifra» del dosier; solo la da una fuente y otras la superan con holgura.",
+      "A20 y A21 son valoraciones de las fuentes: la primera matiza la fama de obsceno del libro sin negar sus relatos licenciosos.",
+      "A26 y A32: se describe la prohibición sin juzgarla."
+    ]
+  }
+}

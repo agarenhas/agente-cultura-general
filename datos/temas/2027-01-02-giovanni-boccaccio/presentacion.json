@@ -1,0 +1,454 @@
+{
+  "tema_id": "2027-01-02-giovanni-boccaccio",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "Giovanni Boccaccio",
+      "gancho": "Cien cuentos ordenados como un reloj: así está hecho el Decamerón",
+      "imagen": "I1",
+      "afirmaciones": [
+        "A01",
+        "A03"
+      ],
+      "notas": ""
+    },
+    {
+      "tipo": "contexto",
+      "titulo": "Un escritor y su libro de cien cuentos",
+      "que_es": {
+        "texto": "El Decamerón es un libro de cien cuentos del italiano Giovanni Boccaccio.",
+        "afirmaciones": [
+          "A01",
+          "A03"
+        ]
+      },
+      "donde_y_cuando": {
+        "texto": "En Italia, a mediados del siglo XIV: Boccaccio lo escribió entre 1348 y 1353.",
+        "afirmaciones": [
+          "A01",
+          "A03"
+        ]
+      },
+      "por_que_importa": {
+        "texto": "Fue el gran modelo del cuento realista, que después imitaron otros autores de Europa.",
+        "afirmaciones": [
+          "A21"
+        ]
+      },
+      "afirmaciones": [
+        "A01",
+        "A02",
+        "A03",
+        "A21"
+      ],
+      "notas": "Giovanni Boccaccio fue un escritor italiano. Nació en 1313, probablemente en Florencia, y murió en Certaldo en 1375. Era hijo de un mercader y de joven lo enviaron a Nápoles para aprender el oficio. La obra de la que hablamos aquí, el Decamerón, reúne cien cuentos. Importa porque fijó un modelo de relato breve y realista que otros autores europeos imitaron."
+    },
+    {
+      "tipo": "idea_clave",
+      "titulo": "Los cuentos van dentro de otra historia",
+      "frases": [
+        {
+          "texto": "Una historia principal, la de diez jóvenes, envuelve y ordena todos los cuentos.",
+          "afirmaciones": [
+            "A08"
+          ]
+        },
+        {
+          "texto": "Durante diez jornadas, cada joven cuenta un cuento al día: cien en total.",
+          "afirmaciones": [
+            "A07"
+          ]
+        },
+        {
+          "texto": "En cada jornada manda un rey o una reina, que casi siempre fija el tema.",
+          "afirmaciones": [
+            "A09"
+          ]
+        }
+      ],
+      "afirmaciones": [
+        "A04",
+        "A07",
+        "A08",
+        "A09",
+        "A27"
+      ],
+      "notas": "Esta es la respuesta corta. El Decamerón es un relato marco: una narración que enlaza y encuadra otras historias contadas dentro de ella. Aquí, la historia de diez jóvenes envuelve y ordena los cien cuentos que ellos mismos narran. El título alude a los diez días en que se cuentan, porque procede de las palabras griegas para «diez días». Cada uno de esos días se llama jornada."
+    },
+    {
+      "tipo": "foto",
+      "titulo": "Todo empieza con una epidemia",
+      "imagen": "I2",
+      "texto": {
+        "texto": "La primera jornada se abre con la peste que asoló Florencia en 1348. De ella huyen quienes después contarán los cuentos.",
+        "afirmaciones": [
+          "A05"
+        ]
+      },
+      "afirmaciones": [
+        "A05",
+        "A19",
+        "A29"
+      ],
+      "notas": "Tras unas palabras iniciales del autor, la primera jornada arranca describiendo la peste de 1348 en Florencia. Era la llamada peste negra, la gran epidemia que azotó Asia y Europa a mediados del siglo XIV. Boccaccio cuenta que mató a más de 100.000 personas en la ciudad. Las estimaciones posteriores no coinciden: van de cerca de la mitad de la población a unas tres cuartas partes."
+    },
+    {
+      "tipo": "foto",
+      "titulo": "Siete mujeres y tres hombres se van al campo",
+      "imagen": "I3",
+      "texto": {
+        "texto": "Lejos de la ciudad enferma, los diez jóvenes pasan el tiempo contándose historias.",
+        "afirmaciones": [
+          "A06"
+        ]
+      },
+      "afirmaciones": [
+        "A05",
+        "A06",
+        "A18"
+      ],
+      "notas": "Para escapar de la peste, los diez jóvenes se retiran a las afueras de Florencia, donde se alojan sucesivamente en dos casas. Allí empiezan los cuentos. Boccaccio presenta sus relatos como entretenimiento y consuelo para las mujeres enamoradas, a las que señala como sus principales lectoras."
+    },
+    {
+      "tipo": "cifras",
+      "titulo": "El libro está armado en torno al diez",
+      "cifras": [
+        {
+          "valor": "10",
+          "afirmaciones": [
+            "A06"
+          ],
+          "contexto": "jóvenes narran las historias."
+        },
+        {
+          "valor": "10",
+          "afirmaciones": [
+            "A04",
+            "A07"
+          ],
+          "contexto": "jornadas de relatos, que dan nombre al libro."
+        },
+        {
+          "valor": "100",
+          "afirmaciones": [
+            "A07"
+          ],
+          "destacado": true,
+          "contexto": "cuentos en total."
+        },
+        {
+          "valor": "10",
+          "afirmaciones": [
+            "A14"
+          ],
+          "contexto": "baladas, una al final de cada jornada."
+        }
+      ],
+      "afirmaciones": [
+        "A04",
+        "A06",
+        "A07",
+        "A13",
+        "A14",
+        "A31"
+      ],
+      "notas": "Los números muestran el orden de la obra. Diez narradores cuentan un cuento cada uno durante diez jornadas, y así salen los cien. Además, cada jornada se cierra con una balada, un poema ligado al canto y al baile, con un estribillo que se repetía. No se cuentan historias los viernes ni los sábados, por lo que las diez jornadas se reparten en unas dos semanas."
+    },
+    {
+      "tipo": "comparativa",
+      "titulo": "Hay historias en dos niveles",
+      "columnas": [
+        "La historia marco",
+        "Los cien cuentos"
+      ],
+      "filas": [
+        {
+          "criterio": "Qué cuenta",
+          "valores": [
+            "La retirada al campo de diez jóvenes",
+            "Historias sobre la fortuna, el amor, el ingenio y las burlas, entre otros temas"
+          ],
+          "afirmaciones": [
+            "A06",
+            "A11"
+          ]
+        },
+        {
+          "criterio": "Cuántas son",
+          "valores": [
+            "Una sola, que envuelve a las demás",
+            "Cien, narradas por los propios jóvenes"
+          ],
+          "afirmaciones": [
+            "A07",
+            "A08"
+          ]
+        },
+        {
+          "criterio": "Papel en el libro",
+          "valores": [
+            "Ordena y une el conjunto",
+            "Son el contenido: uno por joven y jornada"
+          ],
+          "afirmaciones": [
+            "A07",
+            "A08"
+          ]
+        }
+      ],
+      "afirmaciones": [
+        "A06",
+        "A07",
+        "A08",
+        "A11",
+        "A16",
+        "A18",
+        "A27"
+      ],
+      "notas": "Conviene separar dos cosas. Por un lado está el marco, en italiano «cornice»: lo que les pasa a los diez jóvenes. Por otro, los cuentos que salen de su boca, con asuntos muy distintos. El marco los clasifica y los une, de modo que el libro no es un montón de relatos sueltos. El libro lleva además resúmenes: uno general, uno al frente de cada jornada y otro antes de cada relato."
+    },
+    {
+      "tipo": "proceso",
+      "titulo": "Cada jornada sigue unas reglas",
+      "pasos": [
+        {
+          "texto": "Un joven hace de rey o de reina y dirige al grupo durante el día.",
+          "afirmaciones": [
+            "A09"
+          ]
+        },
+        {
+          "texto": "Fija el tema. En la primera y la novena jornada, cada cual elige.",
+          "afirmaciones": [
+            "A09",
+            "A10"
+          ]
+        },
+        {
+          "texto": "Cada uno de los diez cuenta entonces un cuento al resto.",
+          "afirmaciones": [
+            "A07"
+          ]
+        },
+        {
+          "texto": "Dioneo, desde el segundo día, habla el último y sobre lo que quiere.",
+          "afirmaciones": [
+            "A12"
+          ],
+          "destacado": true
+        },
+        {
+          "texto": "Alguien canta una balada, un poema para cantar y bailar.",
+          "afirmaciones": [
+            "A14",
+            "A31"
+          ]
+        }
+      ],
+      "afirmaciones": [
+        "A07",
+        "A09",
+        "A10",
+        "A12",
+        "A14",
+        "A31"
+      ],
+      "notas": "Las reglas hacen que el libro avance con orden y, a la vez, con variedad. Quien reina dirige al grupo y propone el asunto. En la primera y la novena jornada no hay tema obligado. Dioneo, uno de los tres varones, consigue al final de la primera jornada el privilegio de saltarse el tema y hablar siempre el último. La balada cierra el día."
+    },
+    {
+      "tipo": "mito",
+      "titulo": "No es solo un libro de historias picantes",
+      "se_cree": {
+        "texto": "Que es un libro obsceno, hecho solo de historias subidas de tono.",
+        "afirmaciones": [
+          "A20"
+        ]
+      },
+      "se_sabe": {
+        "texto": "Junto a relatos atrevidos hay otros trágicos y sentimentales, y muchos celebran el ingenio.",
+        "afirmaciones": [
+          "A20"
+        ]
+      },
+      "afirmaciones": [
+        "A11",
+        "A20"
+      ],
+      "notas": "El Decamerón tuvo fama de obsceno, y es verdad que contiene relatos atrevidos. Pero quedarse en eso es ver solo una parte. A lo largo de las jornadas se pasa por la fortuna, los amores desgraciados y felices, el ingenio y las burlas, y al final por las acciones generosas o caballerescas. El ingenio humano es uno de sus grandes temas."
+    },
+    {
+      "tipo": "cronologia",
+      "titulo": "El libro viajó hasta España y fue prohibido",
+      "hitos": [
+        {
+          "cuando": "1348-1353",
+          "que": "Boccaccio escribe el Decamerón en italiano.",
+          "afirmaciones": [
+            "A03"
+          ]
+        },
+        {
+          "cuando": "Hacia 1370",
+          "que": "El propio autor lo copia a mano; ese ejemplar está en Berlín.",
+          "afirmaciones": [
+            "A15"
+          ]
+        },
+        {
+          "cuando": "1429",
+          "que": "Fecha de la traducción al catalán, en Sant Cugat del Vallès.",
+          "afirmaciones": [
+            "A23"
+          ]
+        },
+        {
+          "cuando": "1496",
+          "que": "Se imprime en Sevilla en castellano, sin las jornadas y con los cuentos en otro orden.",
+          "afirmaciones": [
+            "A24",
+            "A25"
+          ]
+        },
+        {
+          "cuando": "1559",
+          "que": "La Inquisición española lo incluye entre los libros prohibidos.",
+          "afirmaciones": [
+            "A26"
+          ],
+          "destacado": true
+        }
+      ],
+      "afirmaciones": [
+        "A03",
+        "A15",
+        "A23",
+        "A24",
+        "A25",
+        "A26",
+        "A32"
+      ],
+      "notas": "Boccaccio copió él mismo el libro hacia 1370, en el manuscrito de Berlín conocido como Hamilton 90. La obra llegó después a la península ibérica. La versión catalana, de autor anónimo, está fechada en 1429. La castellana se imprimió en Sevilla en 1496 con el título «Las cien novelas de Juan Bocacio», y no respetó la construcción original: quitó la división en jornadas y cambió el orden de los cuentos. Después, en 1559, la Inquisición española puso el Decamerón en su Índice, la lista de libros que la Iglesia católica prohibía leer."
+    },
+    {
+      "tipo": "fichas",
+      "titulo": "Su forma de contar se imitó",
+      "fichas": [
+        {
+          "nombre": "El Decamerón",
+          "imagen": "I6",
+          "texto": "Cien cuentos del siglo XIV: el gran modelo del relato breve y realista.",
+          "afirmaciones": [
+            "A03",
+            "A21"
+          ]
+        },
+        {
+          "nombre": "El Heptamerón",
+          "imagen": "I5",
+          "texto": "Margarita de Navarra lo compuso en el siglo XVI siguiendo el modelo de Boccaccio.",
+          "afirmaciones": [
+            "A22"
+          ]
+        }
+      ],
+      "afirmaciones": [
+        "A03",
+        "A21",
+        "A22",
+        "A28"
+      ],
+      "notas": "El Decamerón convirtió a Boccaccio en el gran modelo de la «novella», palabra italiana para un relato breve, normalmente en prosa. Esa forma la imitaron después otros autores europeos. Un ejemplo claro es Margarita de Navarra, que en el siglo XVI compuso el Heptamerón siguiendo el modelo del Decamerón."
+    },
+    {
+      "tipo": "resumen",
+      "titulo": "Cinco cosas para recordar",
+      "puntos": [
+        {
+          "texto": "Boccaccio, escritor italiano, escribió el Decamerón a mediados del siglo XIV.",
+          "afirmaciones": [
+            "A01",
+            "A03"
+          ]
+        },
+        {
+          "texto": "Diez jóvenes huyen de la peste de Florencia y se cuentan historias.",
+          "afirmaciones": [
+            "A05",
+            "A06"
+          ]
+        },
+        {
+          "texto": "Son diez jornadas con diez cuentos cada una: cien en total.",
+          "afirmaciones": [
+            "A07"
+          ]
+        },
+        {
+          "texto": "La historia de los jóvenes es el marco que ordena los cuentos.",
+          "afirmaciones": [
+            "A08"
+          ]
+        },
+        {
+          "texto": "Fue el gran modelo del relato breve en Europa.",
+          "afirmaciones": [
+            "A21"
+          ]
+        }
+      ],
+      "afirmaciones": [
+        "A01",
+        "A03",
+        "A05",
+        "A06",
+        "A07",
+        "A08",
+        "A09",
+        "A21"
+      ],
+      "notas": "La clave del Decamerón está en su construcción. Una historia grande, la de los jóvenes que huyen de la peste, sirve de marco para cien historias pequeñas. Unas reglas sencillas, con reyes, reinas, temas y baladas, ordenan el conjunto sin quitarle variedad. Ese modo de contar dejó huella en Europa."
+    }
+  ],
+  "imagenes": [
+    {
+      "clave": "I1",
+      "archivo": "medios/i1.jpg",
+      "alt": "Boccaccio de cuerpo entero, con túnica clara, capucha roja y un libro en las manos, pintado por Andrea del Castagno",
+      "autor": "Andrea del Castagno",
+      "licencia": "Dominio público",
+      "enlace": "https://commons.wikimedia.org/wiki/File:Andrea_del_Castagno_Giovanni_Boccaccio_c_1450.jpg"
+    },
+    {
+      "clave": "I2",
+      "archivo": "medios/i2.jpg",
+      "alt": "Miniatura medieval con una ciudad y varios grupos de personas, de un manuscrito del Decamerón",
+      "autor": "Miniatura del manuscrito BnF Français 239",
+      "licencia": "Dominio público",
+      "enlace": "https://commons.wikimedia.org/wiki/File:Decameron_-_BNF_Ms_239_-_D%C3%A9part_des_conteurs_du_Decameron_de_Florence_-_d%C3%A9tail.jpg"
+    },
+    {
+      "clave": "I3",
+      "archivo": "medios/i3.jpg",
+      "alt": "Grupo de jóvenes sentados en un jardín, en un cuadro de John William Waterhouse",
+      "autor": "John William Waterhouse",
+      "licencia": "Dominio público",
+      "enlace": "https://commons.wikimedia.org/wiki/File:1916-a-tale-from-the-decameron-.jpg"
+    },
+    {
+      "clave": "I5",
+      "archivo": "medios/i5.jpg",
+      "alt": "Primera página de un manuscrito de los relatos de Margarita de Navarra",
+      "autor": "Marguerite de Navarre (copiste anonyme)",
+      "licencia": "Dominio público",
+      "enlace": "https://commons.wikimedia.org/wiki/File:%22Comptes_de_la_royne_de_Navarre%22,_Premi%C3%A8re_page_du_Ms_Fr_1511_de_la_BNF.jpg"
+    },
+    {
+      "clave": "I6",
+      "archivo": "medios/i6.jpg",
+      "alt": "Cuadro de Winterhalter: un grupo de jóvenes reunidos en un jardín",
+      "autor": "Franz Xaver Winterhalter",
+      "licencia": "Dominio público",
+      "enlace": "https://commons.wikimedia.org/wiki/File:Franz_Xaver_Winterhalter_-_Decamerone.jpg"
+    }
+  ]
+}

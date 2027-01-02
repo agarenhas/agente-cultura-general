@@ -1,0 +1,216 @@
+{
+  "tema_id": "2027-01-02-giovanni-boccaccio",
+  "entidades": [
+    {
+      "clave": "E01",
+      "qid": "Q1402",
+      "nombre": "Giovanni Boccaccio",
+      "tipo": "persona"
+    },
+    {
+      "clave": "E02",
+      "qid": "Q16438",
+      "nombre": "Decamerón",
+      "tipo": "obra"
+    },
+    {
+      "clave": "E03",
+      "qid": "Q2044",
+      "nombre": "Florencia",
+      "tipo": "lugar",
+      "clase": "ciudad"
+    },
+    {
+      "clave": "E04",
+      "qid": "Q82646",
+      "nombre": "Certaldo",
+      "tipo": "lugar",
+      "clase": "ciudad"
+    },
+    {
+      "clave": "E05",
+      "qid": "Q2634",
+      "nombre": "Nápoles",
+      "tipo": "lugar",
+      "clase": "ciudad"
+    },
+    {
+      "clave": "E07",
+      "qid": "Q42005",
+      "nombre": "Peste negra",
+      "tipo": "hecho"
+    },
+    {
+      "clave": "E08",
+      "qid": "Q1425915",
+      "nombre": "Heptamerón",
+      "tipo": "obra"
+    },
+    {
+      "clave": "E09",
+      "qid": "Q190058",
+      "nombre": "Margarita de Navarra",
+      "tipo": "persona"
+    },
+    {
+      "clave": "E10",
+      "qid": null,
+      "nombre": "Las cien novelas de Juan Bocacio",
+      "tipo": "obra"
+    },
+    {
+      "clave": "E11",
+      "qid": "Q8717",
+      "nombre": "Sevilla",
+      "tipo": "lugar",
+      "clase": "ciudad"
+    },
+    {
+      "clave": "E12",
+      "qid": null,
+      "nombre": "Índice de libros prohibidos",
+      "tipo": "obra"
+    },
+    {
+      "clave": "E13",
+      "qid": "Q184725",
+      "nombre": "Inquisición española",
+      "tipo": "organizacion"
+    },
+    {
+      "clave": "E14",
+      "qid": null,
+      "nombre": "Hamilton 90",
+      "tipo": "obra"
+    },
+    {
+      "clave": "E15",
+      "qid": null,
+      "nombre": "Relato marco",
+      "tipo": "concepto"
+    },
+    {
+      "clave": "E16",
+      "qid": "Q149537",
+      "nombre": "Novella",
+      "tipo": "concepto"
+    },
+    {
+      "clave": "E17",
+      "qid": null,
+      "nombre": "Balada",
+      "tipo": "concepto"
+    },
+    {
+      "clave": "E18",
+      "qid": "Q1335351",
+      "nombre": "Rúbrica",
+      "tipo": "concepto"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "E01",
+      "tipo": "nacio_en",
+      "destino": "E03",
+      "afirmacion": "A01"
+    },
+    {
+      "origen": "E01",
+      "tipo": "murio_en",
+      "destino": "E04",
+      "afirmacion": "A01"
+    },
+    {
+      "origen": "E02",
+      "tipo": "escrito_por",
+      "destino": "E01",
+      "afirmacion": "A03"
+    },
+    {
+      "origen": "E01",
+      "tipo": "trabajo_en",
+      "destino": "E05",
+      "afirmacion": "A02"
+    },
+    {
+      "origen": "E07",
+      "tipo": "situado_en",
+      "destino": "E03",
+      "afirmacion": "A19"
+    },
+    {
+      "origen": "E02",
+      "tipo": "relacionado_con",
+      "destino": "E07",
+      "afirmacion": "A05"
+    },
+    {
+      "origen": "E08",
+      "tipo": "relacionado_con",
+      "destino": "E02",
+      "afirmacion": "A22"
+    },
+    {
+      "origen": "E08",
+      "tipo": "escrito_por",
+      "destino": "E09",
+      "afirmacion": "A22"
+    },
+    {
+      "origen": "E10",
+      "tipo": "creado_en",
+      "destino": "E11",
+      "afirmacion": "A24"
+    },
+    {
+      "origen": "E02",
+      "tipo": "relacionado_con",
+      "destino": "E12",
+      "afirmacion": "A26"
+    },
+    {
+      "origen": "E13",
+      "tipo": "relacionado_con",
+      "destino": "E02",
+      "afirmacion": "A26"
+    },
+    {
+      "origen": "E14",
+      "tipo": "escrito_por",
+      "destino": "E01",
+      "afirmacion": "A15"
+    },
+    {
+      "origen": "E14",
+      "tipo": "relacionado_con",
+      "destino": "E02",
+      "afirmacion": "A15"
+    },
+    {
+      "origen": "E02",
+      "tipo": "relacionado_con",
+      "destino": "E15",
+      "afirmacion": "A08"
+    },
+    {
+      "origen": "E02",
+      "tipo": "relacionado_con",
+      "destino": "E16",
+      "afirmacion": "A21"
+    },
+    {
+      "origen": "E17",
+      "tipo": "forma_parte_de",
+      "destino": "E02",
+      "afirmacion": "A14"
+    },
+    {
+      "origen": "E18",
+      "tipo": "forma_parte_de",
+      "destino": "E02",
+      "afirmacion": "A16"
+    }
+  ],
+  "conexiones": []
+}

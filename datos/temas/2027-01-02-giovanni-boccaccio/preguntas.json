@@ -1,0 +1,125 @@
+{
+  "tema_id": "2027-01-02-giovanni-boccaccio",
+  "preguntas": [
+    {
+      "id": "2027-01-02-P1",
+      "enunciado": "¿Cuál de estas obras escribió el italiano Giovanni Boccaccio?",
+      "opciones": [
+        "Los cuentos de Canterbury",
+        "El Decamerón",
+        "El conde Lucanor",
+        "El Heptamerón"
+      ],
+      "correcta": 1,
+      "explicacion": "Boccaccio escribió el Decamerón, una colección de cien cuentos, a mediados del siglo XIV. El Heptamerón puede confundir porque sigue su modelo, pero lo compuso Margarita de Navarra.",
+      "dificultad": "facil",
+      "afirmaciones": [
+        "A01",
+        "A03",
+        "A22"
+      ],
+      "diapositiva": 2,
+      "caduca": false,
+      "retirada": false
+    },
+    {
+      "id": "2027-01-02-P2",
+      "enunciado": "En el Decamerón de Boccaccio, ¿de qué huyen los jóvenes que se retiran al campo a contar historias?",
+      "opciones": [
+        "De una guerra",
+        "De una gran inundación del río",
+        "De una epidemia de peste",
+        "De un gran incendio"
+      ],
+      "correcta": 2,
+      "explicacion": "Los diez jóvenes dejan la ciudad para escapar de la peste que asoló Florencia en 1348. Una guerra puede parecer un motivo verosímil para huir, pero el libro arranca describiendo la epidemia.",
+      "dificultad": "facil",
+      "afirmaciones": [
+        "A05",
+        "A06"
+      ],
+      "diapositiva": 4,
+      "caduca": false,
+      "retirada": false
+    },
+    {
+      "id": "2027-01-02-P3",
+      "enunciado": "¿Cuántos cuentos reúne el Decamerón de Boccaccio?",
+      "opciones": [
+        "Cien",
+        "Cincuenta",
+        "Veinte",
+        "Mil"
+      ],
+      "correcta": 0,
+      "explicacion": "Son diez jóvenes que cuentan un cuento cada uno durante diez jornadas: cien en total. Veinte se queda corto porque serían solo dos jornadas de diez cuentos, y el libro tiene diez jornadas.",
+      "dificultad": "facil",
+      "afirmaciones": [
+        "A07"
+      ],
+      "diapositiva": 6,
+      "caduca": false,
+      "retirada": false
+    },
+    {
+      "id": "2027-01-02-P4",
+      "enunciado": "¿Cómo están unidos entre sí los cuentos del Decamerón de Boccaccio?",
+      "opciones": [
+        "Son cartas que se cruzan dos amigos",
+        "Son sueños de un mismo personaje",
+        "Son escenas de una larga obra de teatro",
+        "Van dentro de una historia principal"
+      ],
+      "correcta": 3,
+      "explicacion": "Es un relato marco: la historia de diez jóvenes envuelve y ordena los cuentos que ellos mismos narran. No son cartas entre dos amigos: quienes narran los cuentos son los propios jóvenes del grupo.",
+      "dificultad": "facil",
+      "afirmaciones": [
+        "A07",
+        "A08",
+        "A27"
+      ],
+      "diapositiva": 3,
+      "caduca": false,
+      "retirada": false
+    },
+    {
+      "id": "2027-01-02-P5",
+      "enunciado": "¿Quién compuso en el siglo XVI el Heptamerón, siguiendo el modelo del Decamerón de Boccaccio?",
+      "opciones": [
+        "María de Zayas",
+        "Margarita de Navarra",
+        "Cristina de Pizán",
+        "Victoria Colonna"
+      ],
+      "correcta": 1,
+      "explicacion": "Margarita de Navarra compuso el Heptamerón tomando como modelo el Decamerón. Entre las opciones hay otros nombres de mujer, pero la autora del Heptamerón es Margarita de Navarra.",
+      "dificultad": "media",
+      "afirmaciones": [
+        "A22"
+      ],
+      "diapositiva": 11,
+      "caduca": false,
+      "retirada": false
+    },
+    {
+      "id": "2027-01-02-P6",
+      "enunciado": "En el Decamerón, ¿qué privilegio consigue el narrador Dioneo al final de la primera jornada?",
+      "opciones": [
+        "Contar el primero y elegir el tema de todos",
+        "Reinar dos días seguidos y fijar sus temas",
+        "Contar el último y sin ceñirse al tema",
+        "Contar dos cuentos y librarse de la balada"
+      ],
+      "correcta": 2,
+      "explicacion": "Dioneo obtiene permiso para saltarse el tema del día y contar siempre el último. Fijar el tema para todos corresponde a quien reina en la jornada, salvo en las dos de tema libre.",
+      "dificultad": "dificil",
+      "afirmaciones": [
+        "A09",
+        "A12"
+      ],
+      "diapositiva": 8,
+      "caduca": false,
+      "retirada": false
+    }
+  ]
+}
